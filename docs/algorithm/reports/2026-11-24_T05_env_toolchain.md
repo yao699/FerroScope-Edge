@@ -107,3 +107,27 @@ T05 验收项全部满足：
   导出 ONNX opset 12 并记录尺寸，测试集只在最终评测使用。
 - T11/T21：若需 GPU 侧 ONNX 延迟，先安装匹配 CUDA 12.x 的 `onnxruntime-gpu` 并重跑 smoke；
   K230 侧依赖由 T11 单独锁定。
+
+## Preflight（治理激活后追溯补录，2026-11-24）
+
+> 本段按 D-005 于治理激活后补录，仅记录 T05 开工前的实际检查与决策，不改动上方任何结果，
+> 也未重跑测试。T05 原始证据时间戳见各命令输出与提交 `60ae78d`。
+
+- **任务板**：t5 由共享任务板派发，前置依赖仅 t1（已完成，commit `0078382`）；确认 t5 未被
+  他人认领、无重复任务、无进行中的同域 `writeScopes` 冲突。
+- **现有成果**：阅读根 `README.md`、`PROJECT_PLAN.md`、`AGENT_REPORTS.md` 的汇总规则与
+  `docs/pc/reports/2026-11-24_T01_scaffold.md`；用 glob/git log 确认 `algorithm/` 下仅有
+  `.gitkeep` 占位，没有可复用的训练/数据脚本，也无既有环境文档。
+- **复用判断**：不重写模型与训练代码——YOLO11n 使用 ultralytics 官方实现与官方 ONNX 导出；
+  Python 环境使用 uv + PyTorch 官方 cu124 轮子。自研 `convert_annotations.py` /
+  `validate_dataset.py` 的理由：ultralytics 只消费 YOLO txt，COCO/VOC 转换需显式类别顺序
+  （避免按 category_id 排序导致语义漂移），且项目需要背景图空标签、SHA-256 划分泄漏检测等
+  ultralytics 不提供的能力；属工具补齐，不涉及核心模型重复实现。
+- **文件范围**：仅写 `algorithm/**`、`dataset/README.md`、`docs/algorithm/**`；未触碰
+  `hardware/`、`esp32p4/`、`k230/`、`pc_host/`、`tests/` 及根文档。
+- **时间盒**：原任务描述未显式声明时间盒；实际执行区间约 11:31–11:53（含两次 venv 安装与
+  双路径验证），按 20 天计划节奏未超期。后续任务建议在任务描述中补明确时间盒。
+- **冲突检查**：`git status` 显示 hardware_agent 的未跟踪/已暂存文件；提交时使用 pathspec
+  仅提交本任务 14 个文件，未把他人的 staged rename 纳入提交，也未修改/删除他人文件。
+- **遗留说明**：T05 的 kind 为 `work`，未走原生 review 质量门；按 D-005，`completed` 不等于
+  `VERIFIED`，最终以 Lead 验收与 t34 抽查为准。
