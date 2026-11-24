@@ -1,0 +1,75 @@
+# =============================================================================
+# 工业视觉双平台项目 - 属性与 Git LFS 规则
+# 需要 git-lfs >= 3.x；首次克隆后执行：git lfs install --local
+# 说明：权重/固件类文件默认被 .gitignore 排除；确需入库时用 `git add -f`，
+#       此时由下列 LFS 规则接管，仓库中只保存指针。
+# =============================================================================
+
+# 文本归一化：仓库内统一 LF，检出时按平台处理
+* text=auto eol=lf
+
+*.py       text eol=lf
+*.md       text eol=lf
+*.txt      text eol=lf
+*.json     text eol=lf
+*.yml      text eol=lf
+*.yaml     text eol=lf
+*.toml     text eol=lf
+*.ini      text eol=lf
+*.cfg      text eol=lf
+*.c        text eol=lf
+*.h        text eol=lf
+*.cpp      text eol=lf
+*.hpp      text eol=lf
+*.sh       text eol=lf
+*.ps1      text eol=crlf
+*.bat      text eol=crlf
+*.cmd      text eol=crlf
+
+# 标记为二进制，禁止行尾转换与文本 diff
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.bmp  binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
+*.xlsx binary
+*.xls  binary
+*.docx binary
+*.pptx binary
+*.zip  binary
+
+# ---------- Git LFS：模型权重与导出模型 ----------
+*.pt      filter=lfs diff=lfs merge=lfs -text
+*.pth     filter=lfs diff=lfs merge=lfs -text
+*.ckpt    filter=lfs diff=lfs merge=lfs -text
+*.onnx    filter=lfs diff=lfs merge=lfs -text
+*.kmodel  filter=lfs diff=lfs merge=lfs -text
+*.tflite  filter=lfs diff=lfs merge=lfs -text
+*.espdl   filter=lfs diff=lfs merge=lfs -text
+*.rknn    filter=lfs diff=lfs merge=lfs -text
+*.engine  filter=lfs diff=lfs merge=lfs -text
+
+# ---------- Git LFS：固件与二进制产物（仅确需入库时） ----------
+*.bin     filter=lfs diff=lfs merge=lfs -text
+*.elf     filter=lfs diff=lfs merge=lfs -text
+*.hex     filter=lfs diff=lfs merge=lfs -text
+
+# ---------- Git LFS：参考资料与办公文档 ----------
+*.pdf     filter=lfs diff=lfs merge=lfs -text
+*.docx    filter=lfs diff=lfs merge=lfs -text
+*.xlsx    filter=lfs diff=lfs merge=lfs -text
+*.xls     filter=lfs diff=lfs merge=lfs -text
+*.pptx    filter=lfs diff=lfs merge=lfs -text
+
+# ---------- Git LFS：演示媒体 ----------
+*.mp4     filter=lfs diff=lfs merge=lfs -text
+*.avi     filter=lfs diff=lfs merge=lfs -text
+*.mov     filter=lfs diff=lfs merge=lfs -text
+*.mkv     filter=lfs diff=lfs merge=lfs -text
+*.zip     filter=lfs diff=lfs merge=lfs -text
+*.7z      filter=lfs diff=lfs merge=lfs -text
+
+# 报告与文档不参与语言统计，避免统计噪声
+docs/** linguist-documentation

@@ -1,0 +1,164 @@
+# =============================================================================
+# 工业视觉双平台项目 - 仓库忽略规则
+# 原则：源码 / 配置 / 文档 / 标注清单 入库；构建产物、模型权重、原始数据、
+#       临时日志、密钥 一律不入库。
+# 说明：平台专属忽略项（如 ESP-IDF / CanMV 生成物）由对应目录负责人按需追加，
+#       追加前先在任务中说明，避免误伤他人产物。
+# =============================================================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---------- 测试 / 静态检查缓存 ----------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+nosetests.xml
+
+# ---------- 构建产物（C/C++、CMake、ESP-IDF、CanMV） ----------
+build/
+build-*/
+cmake-build-*/
+out/
+*.o
+*.obj
+*.a
+*.lib
+*.d
+*.map
+*.elf
+*.bin
+*.hex
+sdkconfig.old
+compile_commands.json
+
+# ---------- 模型权重与导出模型（用 manifest + 外部存储，见 docs） ----------
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.kmodel
+*.tflite
+*.espdl
+*.rknn
+*.engine
+*.mlmodel
+*.h5
+*.pb
+*.pkl
+*.joblib
+
+# ---------- 原始数据 / 处理中间产物 / 结果导出 ----------
+dataset/raw/
+dataset/processed/
+dataset/interim/
+dataset/**/images/*.jpg
+dataset/**/images/*.png
+dataset/**/images/*.bmp
+data/raw/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wav
+*.bag
+*.pcap
+*.pcapng
+results/
+exports/
+pc_host/results/
+pc_host/exports/
+*.sqlite
+*.sqlite3
+*.db
+
+# ---------- 日志 / 临时文件 ----------
+logs/
+log/
+*.log
+*.log.*
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+~$*
+tmp/
+temp/
+.cache_tmp/
+*.trace
+*.prof
+
+# ---------- 密钥 / 凭据 / 本地环境 ----------
+.env
+.env.*
+!.env.example
+secrets/
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+wifi_credentials.*
+mqtt_credentials.*
+credentials.json
+token.txt
+id_rsa*
+*.crt
+
+# ---------- 编辑器 / 操作系统 ----------
+.idea/
+.vscode/settings.json
+.vscode/*.log
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- AgentTeams 运行时状态（由 agent_teams_* 工具维护，不入库） ----------
+.agent-teams/
+
+# ---------- 但保留：目录占位、报告与证据附件 ----------
+!.gitkeep
+!docs/**/reports/**
+!docs/**/assets/**
+!docs/**/evidence/**
