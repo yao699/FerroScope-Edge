@@ -1,0 +1,27 @@
+# Direct dependencies for the algorithm training environment (T05).
+#
+# This file is the human-edited source of truth. Install/upgrade flow:
+#   1. edit this file
+#   2. install into algorithm/.venv (CUDA) or algorithm/.venv-cpu (CPU)
+#   3. re-freeze to requirements-lock.txt / requirements-cpu-lock.txt
+#   4. run algorithm/scripts/smoke_test.py and record the result in docs
+#
+# Torch wheels come from the PyTorch index, everything else from PyPI:
+#   CUDA 12.4: --extra-index-url https://download.pytorch.org/whl/cu124
+#   CPU     : --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0
+torchvision==0.21.0
+ultralytics==8.4.218
+opencv-python==4.11.0.86
+# numpy stays <2 on purpose: K230/NNCase and several edge export tools still
+# assume the 1.x ABI; verify again before bumping in T08/T11.
+numpy==1.26.4
+onnx==1.23.2
+onnxruntime==1.32.0
+pyyaml==6.0.4
+pillow==13.0.0
+pandas==3.0.6
+matplotlib==3.11.2
+scipy==1.17.1
+tqdm==4.70.1
+pytest==9.2.0

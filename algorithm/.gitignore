@@ -1,0 +1,25 @@
+# Local-only artifacts of the algorithm workspace (never committed).
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Training / export / evaluation outputs
+runs/
+artifacts/
+exports/
+logs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.kmodel
+*.espdl
+*.tflite
+
+# Local dataset scratch space (real data lives under dataset/, outside this dir)
+data/
+tmp/
