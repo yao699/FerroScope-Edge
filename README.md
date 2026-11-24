@@ -27,7 +27,7 @@
 ## 2. 目录结构
 
 ```text
-industrial-monitoring/
+Industrial monitoring/        # 仓库根（本地路径 E:\Industrial monitoring）
 ├── README.md                 # 本文件：项目总览、结构与协作规范
 ├── PROJECT_PLAN.md           # 20 天计划、里程碑、任务依赖、质量门、风险
 ├── DAILY_TASKS.md            # 逐日任务与每日检查点
@@ -56,7 +56,8 @@ industrial-monitoring/
 └── docs/                     # 全部文档按域归档，报告写在 docs/<domain>/reports/
     ├── hardware/  algorithm/  esp32p4/  k230/  pc/
     └── integration/           # 协议、对比报告、评审记录
-        └── reviews/           # 5 道质量门的评审结论
+        ├── reviews/           # 5 道质量门的评审结论
+        └── rfc/               # 协议/接口变更的 RFC 提案
 ```
 
 > 约定：每个成员**只写自己域内目录**，跨目录修改先向 Lead 申请；
