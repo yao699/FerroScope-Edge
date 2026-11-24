@@ -2,7 +2,7 @@
 
 - 文档 ID：GOV-GATE-001
 - 版本：v1.0（RC1，2026-11-24）
-- 状态：**发布候选** — 由 t33（requirements）交付；Lead 验收 + t34 独立审计后生效
+- 状态：**ACTIVE（Lead 已验收；t34 最终审计）** — 由 t33（requirements）交付；t34 仍做最终独立审计
 - 维护：`pc_agent`（治理文档）；批准：Lead；最终审计：t34
 - 权威顺序：DSH 系统/开发者/用户直接指令 > `AGENTS.md` > 本规范 > 项目文档/任务描述
 - 依据：`AI_Agent_Constitution.md` V1.0（528 行，含 K230 修正）、`AGENTS.md`、`docs/governance/CONSTITUTION_ENFORCEMENT.md`、`docs/governance/CONSTITUTION_REVIEW_CHECKLIST.md`、`docs/DECISIONS.md`（D-001/D-002/D-003）、任务板实测 Schema（`.agent-teams/industrial-vision-dual-platform/team.json`）
@@ -405,7 +405,8 @@ BLOCKED: <一句话现象>
 
 | 日期 | 版本 | 变更 | 批准 |
 | --- | --- | --- | --- |
-| 2026-11-24 | v1.0 (RC1) | 初版：字段映射、五道门、现有 32 任务替代门、BLOCKED 映射、上报路径、能力声明 | 待 Lead 验收 + t34 审计 |
+| 2026-11-24 | v1.0 (RC1) | 初版：字段映射、五道门、现有 32 任务替代门、BLOCKED 映射、上报路径、能力声明 | Lead 已验收；t34 待审计 |
+| 2026-11-24 | v1.0 | Lead 验收 t33，状态改为 ACTIVE；t34 仍为最终独立审计 | Lead |
 
 维护规则：本文件属治理文档，修改需 Lead 批准；涉及任务板/团队配置的变更仍须用户批准；变更必须保留历史并记录批准人。
 
@@ -451,6 +452,7 @@ git diff --check
 ### A.3 Review
 
 - 评审人：t34（hardware_agent，独立审计）或 Lead 指定非作者；作者（pc_agent）不给出本规范的实现级 `pass`。
+- Lead 验收：2026-11-24，t33 文档通过存在性/结构/字段映射/证据检查；验收不等于 t34 审计，t34 仍须独立复核。
 - 本任务为 `requirements`，作者提交的 `verdict=pass` 仅表示“规范完整性自评”，不替代对实现的独立 Review（§4.6）。
 
 ### 状态
