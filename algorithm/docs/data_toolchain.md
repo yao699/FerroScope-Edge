@@ -9,21 +9,25 @@
 
 ```text
 dataset/
-├── dataset.yaml            # path / train / val / test / names（T07 产出，入库）
 ├── images/
 │   ├── train/              # 图片不入库（.gitignore: dataset/**/images/*.jpg|png|bmp）
 │   ├── val/
-│   └── test/               # 可选，只评不调参
+│   └── test/               # 只评不调参
 ├── labels/
 │   ├── train/              # 与图片同相对路径，扩展名 .txt（入库）
 │   ├── val/
 │   └── test/
-├── manifests/              # 数据来源、许可、采集批次、sha256 清单（T07 产出）
-└── stats.json              # validate_dataset.py 输出（T07 产出）
+├── splits/                 # train/val/test.txt + assignments.csv（T07 产出，入库）
+├── manifests/              # 来源、许可、采集批次、sha256 清单（T07 产出）
+├── dataset.yaml            # path / train / val / test / names（T07 产出，入库）
+├── stats.json              # validate_dataset.py 输出（T07 产出）
+└── DATA_CARD.md            # 数据卡；未冻结时显式标注 DRAFT — NOT FOR TRAINING
 ```
 
 原始素材放 `dataset/raw/`（不入库），中间格式放 `dataset/processed/`（不入库）。
 图片与标签**同名同相对路径**，空 `.txt` 表示已确认无目标的背景图（不是漏标）。
+**最终数据必须来自 t36 触发采集（产品进入检测区一次、采集一张）**；连续帧只能进
+`dataset/raw/non_trigger/`，不得作为最终训练集。
 
 `dataset.yaml` 示例（类别顺序全项目唯一，改动需在报告与 T08 训练配置中同步）：
 
@@ -31,8 +35,9 @@ dataset/
 path: dataset
 train: images/train
 val: images/val
-nc: 3
-names: {0: crack, 1: scratch, 2: dent}
+test: images/test
+nc: 4
+names: {0: scratch, 1: dent, 2: crack, 3: stain}
 ```
 
 ## 2. `convert_annotations.py`
@@ -53,7 +58,7 @@ names: {0: crack, 1: scratch, 2: dent}
 python algorithm/scripts/validate_dataset.py --root dataset --splits train,val `
   --data dataset/dataset.yaml --json dataset/stats.json
 # 单目录（转换器输出）：
-python algorithm/scripts/validate_dataset.py --images-dir out/images --labels-dir out/labels --classes "a,b"
+python algorithm/scripts/validate_dataset.py --images-dir out/images --labels-dir out/labels --names "a,b"
 ```
 
 检查项与错误码：
@@ -73,9 +78,35 @@ python algorithm/scripts/validate_dataset.py --images-dir out/images --labels-di
 `names_missing`（未提供类别名，按标签推断）。
 
 退出码：`0` 无错误（可有警告），`1` 有错误。`--json` 输出含每 split 图片/框/空标签数、
-类别分布、重复组与全部错误明细，供 T07 的 `stats.md` 引用。
+类别分布、重复组与全部错误明细，供 T07 的 `stats.json` 与数据卡引用。
 
-## 4. 数据卫生规则
+## 4. `split_dataset.py`（T07 划分构建器）
+
+```powershell
+$py = "algorithm\.venv\Scripts\python.exe"
+& $py algorithm\scripts\split_dataset.py `
+  --images dataset\raw\k230_ov5647\batch01\images `
+  --labels dataset\raw\k230_ov5647\batch01\labels `
+  --manifest dataset\raw\k230_ov5647\batch01\manifest.csv `
+  --out dataset --require-trigger --freeze --qc-pass `
+  --qc-note "10% 双人标注，抽样错误率 2%"
+```
+
+- **分组**：按 manifest 的 `batch` 整组进出，默认 `70/20/10`，`--seed 20261124`；
+  同一 `batch` 不允许映射多个 `scene`。
+- **防泄漏**：输入阶段拒绝任何重复 SHA-256；输出后再跑 `validate_dataset.validate`
+  （`split_leakage` 必须为 0）。
+- **触发门**：`--require-trigger` 拒绝 `trigger=false`；最终冻结必须
+  `--require-trigger --freeze --qc-pass` 同时满足，否则数据卡保持
+  `DRAFT — NOT FOR TRAINING`。t36 未完成前不得冻结。
+- **元数据门**：非 `k230_ov5647` 来源必须有 `license` + `url`；缺 manifest 行直接报错
+  （`--allow-missing-metadata` 只用于本地演练，不得用于交付）。
+- **输出**：`images/<split>`、`labels/<split>`、`splits/{train,val,test}.txt`、
+  `splits/assignments.csv`、`dataset.yaml`、`stats.json`、`manifests/build.json`、
+  `DATA_CARD.md`；`--overwrite` 只清理生成物，不动 `manifests/sources.md` 与文档。
+- 退出码：`0` 构建并校验通过；`1` 校验有错误；`2` 输入/门禁错误。
+
+## 5. 数据卫生规则
 
 1. 划分前先按 **采集批次/场景** 分组，再做 70/20/10 划分，禁止同图跨 split（校验器兜底）。
 2. 测试集只评不调参；调参只用 train/val（`PROJECT_PLAN.md` 指标口径）。

@@ -14,9 +14,11 @@ algorithm/
 │   ├── setup_env.ps1                # 一键建 venv + 安装锁定依赖 + smoke test
 │   ├── smoke_test.py                # 环境/ONNX/数据工具链冒烟测试
 │   ├── convert_annotations.py       # COCO / VOC → YOLO，YOLO → COCO
-│   └── validate_dataset.py          # 数据校验、划分泄漏检测、统计
+│   ├── validate_dataset.py          # 数据校验、划分泄漏检测、统计
+│   └── split_dataset.py             # T07：确定性分组划分 + 触发/许可门 + 数据卡
 ├── tests/
-│   └── test_datatools.py            # 转换器与校验器单元测试（pytest）
+│   ├── test_datatools.py            # 转换器与校验器单元测试（pytest）
+│   └── test_split_dataset.py        # 划分构建器单元测试（合成夹具，无需实机图）
 ├── docs/
 │   ├── env_report.md                # T05 环境核验报告（版本、GPU、ONNX、限制）
 │   └── data_toolchain.md            # 标注格式、目录约定与工具用法
@@ -63,21 +65,28 @@ $py = "algorithm\.venv\Scripts\python.exe"
 # COCO → YOLO（类别顺序必须显式给出，避免按 id 排序造成的类别语义漂移）
 & $py algorithm\scripts\convert_annotations.py coco2yolo `
   --annotations dataset\raw\coco\instances.json --images dataset\raw\images `
-  --classes "crack,scratch,dent" --copy-images copy --out dataset\processed\yolo
+  --classes "scratch,dent,crack,stain" --copy-images copy --out dataset\processed\yolo
 
 # Pascal VOC → YOLO
 & $py algorithm\scripts\convert_annotations.py voc2yolo `
   --annotations dataset\raw\voc --images dataset\raw\images `
-  --classes "crack,scratch,dent" --copy-images copy --out dataset\processed\yolo
+  --classes "scratch,dent,crack,stain" --copy-images copy --out dataset\processed\yolo
 
 # YOLO → COCO（交付/复核用）
 & $py algorithm\scripts\convert_annotations.py yolo2coco `
   --images dataset\processed\yolo\images --labels dataset\processed\yolo\labels `
-  --classes "crack,scratch,dent" --out dataset\processed\review.json
+  --classes "scratch,dent,crack,stain" --out dataset\processed\review.json
 
 # 数据校验（split 布局 + 类别名，输出机器可读 JSON）
-& $py algorithm\scripts\validate_dataset.py --root dataset --splits train,val `
+& $py algorithm\scripts\validate_dataset.py --root dataset --splits train,val,test `
   --data dataset\dataset.yaml --json dataset\stats.json
+
+# T07 划分构建（t36 触发采集完成后使用；未冻结时数据卡为 DRAFT）
+& $py algorithm\scripts\split_dataset.py `
+  --images dataset\raw\k230_ov5647\batch01\images `
+  --labels dataset\raw\k230_ov5647\batch01\labels `
+  --manifest dataset\raw\k230_ov5647\batch01\manifest.csv `
+  --out dataset --require-trigger --freeze --qc-pass
 ```
 
 ## 4. 约定
@@ -88,4 +97,5 @@ $py = "algorithm\.venv\Scripts\python.exe"
 - 训练/导出产物、`.venv`、数据集图片一律不入库（见根 `.gitignore` 与本目录 `.gitignore`）；
   模型交付物走 manifest + 外部存储（T08 定义）。
 - 随机种子固定（smoke test 用 `20261124`）；训练脚本的种子在 T08 落实。
-- 类别顺序全项目唯一，写进 `dataset/dataset.yaml` 的 `names`，转换时必须显式传入。
+- 类别顺序全项目唯一：`0 scratch`、`1 dent`、`2 crack`、`3 stain`，写进
+  `dataset/dataset.yaml` 的 `names`，转换时必须显式传入。
