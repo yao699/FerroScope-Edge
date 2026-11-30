@@ -2,18 +2,22 @@
 
 > 负责人：algorithm_agent　｜　构建任务：T07（依赖 T05 工具链；触发采集 t35→t36→t37）
 
-## 当前状态（2026-11-27）
+## 当前状态（2026-11-30）
 
 | 项目 | 状态 |
 | --- | --- |
-| 触发采集（t36） | **未完成**，尚无“一触发一图”的实机样张 |
+| 触发采集（t36/t37） | **未完成**，尚无“一触发一图”的实机样张 |
+| 当前样本 | **20 张 K230 手动采集**：scratch 10 + good 10；`trigger=false` |
 | 最终数据集 | **BLOCKED** — 不冻结、不用于训练 |
-| 已交付 | 目录/标注规范、采集 manifest 规范、确定性划分脚本、校验器、数据卡模板 |
+| 已交付 | 目录/标注规范、标注工具、manifest、确定性划分、校验器、数据卡（DRAFT） |
+| 标签状态 | good 10 张空标签（负样本）；scratch 10 张待标注；框总数 0 |
+| 类别覆盖 | scratch/good 有；dent/crack/stain 均为 0 |
 | 非触发数据 | 只允许放 `dataset/raw/non_trigger/`，不得进入最终训练集 |
 
-原因与解阻路径见 `docs/algorithm/reports/2026-11-27_T07_dataset_BLOCKED.md`。
-在 t36 完成并用触发图片重建之前，`dataset/DATA_CARD.md` 只能是
-`DRAFT — NOT FOR TRAINING`。
+当前 20 张图的来源、划分与限制见 [`DATA_CARD.md`](DATA_CARD.md)（`DRAFT — NOT FOR TRAINING`）。
+原因与解阻路径见 `docs/algorithm/reports/2026-11-27_T07_dataset_BLOCKED.md` 和
+`docs/algorithm/reports/2026-11-30_T07_dataset_v0.md`。在 t36 完成并用触发图片重建之前，
+`dataset/DATA_CARD.md` 只能是 `DRAFT — NOT FOR TRAINING`。
 
 ## 目录约定
 

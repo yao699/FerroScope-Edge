@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "test": {
+      "classes": {
+        "good": 1,
+        "scratch": 1
+      },
+      "images": 2
+    },
+    "train": {
+      "classes": {
+        "good": 7,
+        "scratch": 7
+      },
+      "images": 14
+    },
+    "val": {
+      "classes": {
+        "good": 2,
+        "scratch": 2
+      },
+      "images": 4
+    }
+  },
+  "group_key": "split_group",
+  "groups": 20,
+  "images": 20,
+  "label_status": "pending",
+  "ratios": {
+    "test": 0.1,
+    "train": 0.7,
+    "val": 0.2
+  },
+  "seed": 20261124,
+  "version": 1,
+  "warnings": [
+    "label_status is not complete: this is a split plan, not a trainable dataset",
+    "no trigger=true images: this batch is non-trigger / manual capture and is not a final dataset"
+  ]
+}

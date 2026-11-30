@@ -106,7 +106,52 @@ $py = "algorithm\.venv\Scripts\python.exe"
   `DATA_CARD.md`；`--overwrite` 只清理生成物，不动 `manifests/sources.md` 与文档。
 - 退出码：`0` 构建并校验通过；`1` 校验有错误；`2` 输入/门禁错误。
 
-## 5. 数据卫生规则
+## 5. `annotate_yolo.py`（人工画框与审计）
+
+```powershell
+$py = "algorithm\.venv\Scripts\python.exe"
+# 只审计：缺标签/坏标签会 exit 1，不开窗口
+& $py algorithm\scripts\annotate_yolo.py `
+  --images dataset\raw\k230_ov5647\batch_20261129_30_manual\images `
+  --labels dataset\raw\k230_ov5647\batch_20261129_30_manual\labels `
+  --summary
+
+# 交互画框（需要桌面；0..3 选类，拖动鼠标画框，n 保存下一张，k 跳过，q 退出）
+& $py algorithm\scripts\annotate_yolo.py `
+  --images dataset\raw\k230_ov5647\batch_20261129_30_manual\images `
+  --labels dataset\raw\k230_ov5647\batch_20261129_30_manual\labels `
+  --filter scratch --start scratch_001.png
+```
+
+- 空 `.txt` 表示**确认负样本**，不是漏标；工具在保存空标签时会打印警告。
+- `--check` 在存在 `unlabeled` 或 `invalid` 时 exit 1；`--summary` 输出
+  `images/labeled/unlabeled/empty_labels/boxes_by_class/invalid`。
+- 路径含中文时使用 `numpy.fromfile + cv2.imdecode` 读取，避免 Windows `cv2.imread` 的
+  非 ASCII 路径问题。
+- 画框规则见 `dataset/ANNOTATION_GUIDE.md`；当前 20 张图中 good 10 张为空标签，
+  scratch 10 张待标注。
+
+## 6. `split_manifest.py`（标注前划分计划）
+
+```powershell
+& $py algorithm\scripts\split_manifest.py `
+  --manifest dataset\manifests\scratch_good_v0.csv `
+  --out dataset\splits --label-status pending
+```
+
+- 输入 manifest 必须有 `file,class,width,height,sha256,split_group`；`class` 允许
+  `scratch|dent|crack|stain|good`（`good` 仅作负样本，不写入 `dataset.yaml` 的 `names`）。
+- 按 `split_group` 整组划分并按类别分层，默认 `70/20/10`，`--seed 20261124`；
+  一组只能含一个类别；重复 `file` 或 `sha256` 直接拒绝。
+- 输出 `train.txt/val.txt/test.txt`（行格式 `images/<file>`）、`assignments.csv`、
+  `split_manifest.json`；不复制图片、不写标签，可在标注进行中使用。
+- `--label-status` 不是 `complete` 时，`split_manifest.json` 会写
+  `label_status is not complete` 警告；无 `trigger=true` 时再写一条
+  “not a final dataset”警告。`--check` 只校验，`--dry-run` 打印摘要。
+- 该脚本只决定“哪张图进哪个 split”；真正生成 `dataset.yaml/stats.json/DATA_CARD.md`
+  仍由 `split_dataset.py` 在标签齐备后执行。
+
+## 7. 数据卫生规则
 
 1. 划分前先按 **采集批次/场景** 分组，再做 70/20/10 划分，禁止同图跨 split（校验器兜底）。
 2. 测试集只评不调参；调参只用 train/val（`PROJECT_PLAN.md` 指标口径）。

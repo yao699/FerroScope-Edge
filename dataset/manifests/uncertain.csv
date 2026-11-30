@@ -1,0 +1,15 @@
+file,class,issue,status,note
+good_003.png,good,strong_reflection_band,non_defect_per_user,用户确认反射带不是缺陷；保留为负样本，不画框
+good_007.png,good,strong_reflection_band,non_defect_per_user,用户确认反射带不是缺陷；保留为负样本，不画框
+good_006.png,good,red_dot_bottom_right,non_defect_per_user,用户确认右下角红点为非缺陷伪影；保留为负样本，不画框
+good_010.png,good,red_dot_bottom_right,non_defect_per_user,用户确认右下角红点为非缺陷伪影；保留为负样本，不画框
+scratch_001.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
+scratch_002.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
+scratch_003.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
+scratch_004.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
+scratch_005.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
+scratch_006.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
+scratch_007.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
+scratch_008.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
+scratch_009.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
+scratch_010.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框

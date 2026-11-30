@@ -1,0 +1,4 @@
+images/good_004.png
+images/good_007.png
+images/scratch_001.png
+images/scratch_009.png
