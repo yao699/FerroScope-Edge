@@ -29,7 +29,7 @@
 | 告警/来源事件 | PASS | `alerts.py`、`source_events.py` |
 | 统计/性能页 | PASS | 小时统计、延迟 p50/p95 |
 | 报表/CSV/小时导出 | PASS | Markdown/CSV |
-| 断线重连 | PASS | 杀 broker/重启，5/5 |
+| 断线重连 | PASS | 杀 broker/重启，5/5；10 帧掉线恢复 9/10 |
 | 测试 | PASS | `56 passed, 7 subtests` |
 
 ## 3. 模型（未最终验收）
@@ -51,6 +51,7 @@
 | 结果与证据 | PASS | `docs/RESULTS.md` |
 | 5 分钟稳定性报告 | PASS | `docs/pc/reports/2026-12-04_5min_soak.md` |
 | 10 分钟稳定性报告 | PASS | `docs/pc/reports/2026-12-06_10min_soak.md` |
+| Broker 掉线恢复报告 | PASS | `docs/pc/reports/2026-12-06_broker_recovery.md` |
 | GitHub 仓库 | PASS | `https://github.com/yao699/FerroScope-Edge`；commit `89712ad` |
 | 最终演示视频 | TODO | 需录屏/剪辑 |
 | 最终评审/质量门 | CONDITIONAL PASS | `docs/integration/reviews/final_quality_gate.md`；模型精度为阻断项；版本控制已在质量门后解决 |
