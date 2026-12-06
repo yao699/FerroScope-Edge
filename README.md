@@ -149,7 +149,8 @@ PC 端对消息执行 schema 校验、`message_id` 去重、状态归一化与�
 | PC 唯一帧 | **20/20** | `message_id` 唯一 |
 | MQTT QoS1 重复 | **2 条** | 已去重并计数 |
 | C5 本地 broker 长跑 | **31/31 有效** | 含 1 条窗口边界帧 |
-| 连续 T13 运行 | **30/30 成功** | 约 7 分 41 秒 |
+| 连续 T13 运行（5 min） | **30/30 成功** | 约 7 分 41 秒 |
+| 连续 T13 运行（10 min） | **40/40 成功** | 约 10 分 26 秒 |
 | K230 推理 p50 | **19 ms** | KPU，320 输入 |
 | 触发→采集 p50 | **11 ms** | GPIO 触发到 snapshot |
 | 端到端 p50 | **2212 ms** | 冷启动 stop+load 占主导 |
@@ -257,6 +258,7 @@ C5：esp32p4/comm/c5_mqtt_bridge
 | --- | --- |
 | 20 次硬件触发 → PC | `k230/docs/evidence/t13_gpio_20_pc_20261206.md` |
 | 5 分钟连续运行 | `docs/pc/reports/2026-12-04_5min_soak.md` |
+| 10 分钟连续运行 | `docs/pc/reports/2026-12-06_10min_soak.md` |
 | PC 去重与 QoS1 | `docs/pc/reports/2026-12-04_pc_dedup.md` |
 | 性能页与真实指标 | `docs/pc/reports/2026-12-04_performance_page.md` |
 | Web 上位机 | `docs/pc/WEB_HOST.md` |

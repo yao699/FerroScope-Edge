@@ -18,7 +18,7 @@
 | C5 → 本地 MQTT | PASS | 30 帧长跑 31/31 有效 |
 | PC 接收/存储 | PASS | 30/30 唯一帧；SQLite/JSONL |
 | PC 去重 | PASS | QoS1 重复 2 条，唯一入库 |
-| 连续运行 | PASS | 30/30，约 7 分 41 秒 |
+| 连续运行 | PASS | 30/30（约 7 分 41 秒）+ 40/40（约 10 分 26 秒） |
 
 ## 2. PC 上位机
 
@@ -50,8 +50,10 @@
 | 演示脚本 | PASS | `docs/DEMO_SCRIPT.md` |
 | 结果与证据 | PASS | `docs/RESULTS.md` |
 | 5 分钟稳定性报告 | PASS | `docs/pc/reports/2026-12-04_5min_soak.md` |
+| 10 分钟稳定性报告 | PASS | `docs/pc/reports/2026-12-06_10min_soak.md` |
+| GitHub 仓库 | PASS | `https://github.com/yao699/FerroScope-Edge`；commit `89712ad` |
 | 最终演示视频 | TODO | 需录屏/剪辑 |
-| 最终评审/质量门 | CONDITIONAL PASS | `docs/integration/reviews/final_quality_gate.md`；模型精度与版本控制为条件/阻断项 |
+| 最终评审/质量门 | CONDITIONAL PASS | `docs/integration/reviews/final_quality_gate.md`；模型精度为阻断项；版本控制已在质量门后解决 |
 | 简历描述 | TODO | 后期整理 |
 
 ## 5. 当前阻塞
