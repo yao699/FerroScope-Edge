@@ -177,16 +177,26 @@ PC 端对消息执行 schema 校验、`message_id` 去重、状态归一化与�
 
 ## 6. 快速开始
 
-### 6.1 PC Web 上位机
+### 6.1 PC Web 上位机（一键启动）
 
 ```powershell
 cd "E:\Industrial monitoring"
+.\pc_host\app\start_web.ps1
+```
+
+脚本会：
+
+- 检查 `pc_host\.venv`；
+- 若本地 `1883` 未监听，自动启动 aedes；
+- 启动 `pc_host/web/server.py --auth`；
+- 打开 `http://127.0.0.1:8000/login`；
+- 退出时只停止由本次脚本启动的进程。
+
+手动启动方式（可选）：
+
+```powershell
 .\pc_host\.venv\Scripts\python.exe -m pip install -r pc_host\requirements-web.txt
-
-# 启动本地 MQTT broker（若未运行）
 aedes start --host 0.0.0.0 --port 1883
-
-# 启动 Web 上位机
 .\pc_host\.venv\Scripts\python.exe pc_host\web\server.py `
   --host 0.0.0.0 --port 8000 `
   --broker 127.0.0.1 --mqtt-port 1883 --auth

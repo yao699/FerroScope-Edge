@@ -5,6 +5,16 @@
 
 ## 启动
 
+一键启动（推荐）：
+
+```powershell
+.\pc_host\app\start_web.ps1
+```
+
+脚本会检查 venv、必要时启动 aedes、启动带登录的 Web host，并打开浏览器。
+
+手动启动：
+
 ```powershell
 & 'E:\Industrial monitoring\pc_host\.venv\Scripts\python.exe' `
   pc_host/web/server.py --host 127.0.0.1 --port 8000
