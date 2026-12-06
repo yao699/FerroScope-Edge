@@ -1,0 +1,5 @@
+{
+  "onnx": "algorithm\\train\\exports\\t08_full_v9b_3class_320.onnx",
+  "roi": "dataset\\raw\\_tmp_roi_103410.jpg",
+  "note": "board_geometry_RGB is what the K230 kmodel should receive"
+}

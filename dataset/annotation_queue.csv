@@ -1,0 +1,69 @@
+order,file,class,split,label_status,priority,image_path,notes
+1,scratch_002.png,scratch,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/scratch_002.png,annotation_pending
+2,scratch_004.png,scratch,train,uncertain,review,dataset/raw/k230_ov5647/v1_20261130/images/scratch_004.png,low_visibility_suspected_mislabel; pending_user_confirmation
+3,scratch_005.png,scratch,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/scratch_005.png,annotation_pending
+4,scratch_006.png,scratch,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/scratch_006.png,annotation_pending
+5,scratch_007.png,scratch,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/scratch_007.png,annotation_pending
+6,scratch_008.png,scratch,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/scratch_008.png,annotation_pending
+7,scratch_010.png,scratch,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/scratch_010.png,annotation_pending
+8,scratch_001.png,scratch,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/scratch_001.png,annotation_pending
+9,scratch_009.png,scratch,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/scratch_009.png,annotation_pending
+10,scratch_003.png,scratch,test,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/scratch_003.png,annotation_pending
+11,dent_001.png,dent,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/dent_001.png,visual_review_pending
+12,dent_002.png,dent,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/dent_002.png,visual_review_pending
+13,dent_003.png,dent,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/dent_003.png,visual_review_pending
+14,dent_005.png,dent,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/dent_005.png,visual_review_pending
+15,dent_006.png,dent,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/dent_006.png,visual_review_pending
+16,dent_009.png,dent,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/dent_009.png,visual_review_pending
+17,dent_010.png,dent,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/dent_010.png,visual_review_pending
+18,dent_004.png,dent,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/dent_004.png,visual_review_pending
+19,dent_007.png,dent,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/dent_007.png,visual_review_pending
+20,dent_008.png,dent,test,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/dent_008.png,visual_review_pending
+21,crack_002.png,crack,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/crack_002.png,visual_review_pending
+22,crack_003.png,crack,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/crack_003.png,visual_review_pending
+23,crack_004.png,crack,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/crack_004.png,visual_review_pending
+24,crack_007.png,crack,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/crack_007.png,visual_review_pending
+25,crack_008.png,crack,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/crack_008.png,visual_review_pending
+26,crack_009.png,crack,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/crack_009.png,visual_review_pending
+27,crack_010.png,crack,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/crack_010.png,visual_review_pending
+28,crack_001.png,crack,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/crack_001.png,visual_review_pending
+29,crack_006.png,crack,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/crack_006.png,visual_review_pending
+30,crack_005.png,crack,test,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/crack_005.png,visual_review_pending
+31,stain_001.png,stain,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/stain_001.png,visual_review_pending; stain_has_8_of_10_unique
+32,stain_002.png,stain,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/stain_002.png,visual_review_pending; stain_has_8_of_10_unique
+33,stain_006.png,stain,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/stain_006.png,visual_review_pending; stain_has_8_of_10_unique
+34,stain_007.png,stain,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/stain_007.png,visual_review_pending; stain_has_8_of_10_unique
+35,stain_008.png,stain,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/stain_008.png,visual_review_pending; stain_has_8_of_10_unique
+36,stain_004.png,stain,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/stain_004.png,visual_review_pending; stain_has_8_of_10_unique
+37,stain_005.png,stain,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/stain_005.png,visual_review_pending; stain_has_8_of_10_unique
+38,stain_003.png,stain,test,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/stain_003.png,visual_review_pending; stain_has_8_of_10_unique
+39,good_crack_002.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_crack_002.png,derived_from=k230/datasets/raw/crack_good/crack_002.png
+40,good_crack_003.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_crack_003.png,derived_from=k230/datasets/raw/crack_good/crack_003.png
+41,good_crack_004.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_crack_004.png,derived_from=k230/datasets/raw/crack_good/crack_004.png
+42,good_crack_006.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_crack_006.png,derived_from=k230/datasets/raw/crack_good/crack_006.png
+43,good_crack_007.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_crack_007.png,derived_from=k230/datasets/raw/crack_good/crack_007.png
+44,good_crack_008.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_crack_008.png,derived_from=k230/datasets/raw/crack_good/crack_008.png
+45,good_dent_003.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_dent_003.png,derived_from=k230/datasets/raw/dent_good/dent_003.png
+46,good_dent_004.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_dent_004.png,derived_from=k230/datasets/raw/dent_good/dent_004.png
+47,good_dent_005.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_dent_005.png,derived_from=k230/datasets/raw/dent_good/dent_005.png
+48,good_dent_006.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_dent_006.png,derived_from=k230/datasets/raw/dent_good/dent_006.png
+49,good_dent_008.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_dent_008.png,derived_from=k230/datasets/raw/dent_good/dent_008.png
+50,good_dent_010.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_dent_010.png,derived_from=k230/datasets/raw/dent_good/dent_010.png
+51,good_scratch_001.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_scratch_001.png,derived_from=k230/datasets/raw/scratch_good/good_001.png
+52,good_scratch_002.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_scratch_002.png,derived_from=k230/datasets/raw/scratch_good/good_002.png
+53,good_scratch_003.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_scratch_003.png,strong_reflection_band; non_defect_per_user; derived_from=k230/datasets/raw/scratch_good/good_003.png
+54,good_scratch_004.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_scratch_004.png,derived_from=k230/datasets/raw/scratch_good/good_004.png
+55,good_scratch_005.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_scratch_005.png,derived_from=k230/datasets/raw/scratch_good/good_005.png
+56,good_scratch_007.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_scratch_007.png,strong_reflection_band; non_defect_per_user; derived_from=k230/datasets/raw/scratch_good/good_007.png
+57,good_scratch_008.png,good,train,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_scratch_008.png,derived_from=k230/datasets/raw/scratch_good/good_008.png
+58,good_scratch_009.png,good,train,uncertain,review,dataset/raw/k230_ov5647/v1_20261130/images/good_scratch_009.png,red_dot_bottom_right; pending_fixed_interference_confirmation; derived_from=k230/datasets/raw/scratch_good/good_009.png
+59,good_scratch_010.png,good,train,uncertain,review,dataset/raw/k230_ov5647/v1_20261130/images/good_scratch_010.png,red_dot_bottom_right; pending_fixed_interference_confirmation; derived_from=k230/datasets/raw/scratch_good/good_010.png
+60,good_crack_001.png,good,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_crack_001.png,derived_from=k230/datasets/raw/crack_good/crack_001.png
+61,good_crack_005.png,good,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_crack_005.png,derived_from=k230/datasets/raw/crack_good/crack_005.png
+62,good_crack_010.png,good,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_crack_010.png,derived_from=k230/datasets/raw/crack_good/crack_010.png
+63,good_dent_001.png,good,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_dent_001.png,derived_from=k230/datasets/raw/dent_good/dent_001.png
+64,good_dent_007.png,good,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_dent_007.png,derived_from=k230/datasets/raw/dent_good/dent_007.png
+65,good_dent_009.png,good,val,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_dent_009.png,derived_from=k230/datasets/raw/dent_good/dent_009.png
+66,good_crack_009.png,good,test,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_crack_009.png,derived_from=k230/datasets/raw/crack_good/crack_009.png
+67,good_dent_002.png,good,test,unlabelled,normal,dataset/raw/k230_ov5647/v1_20261130/images/good_dent_002.png,derived_from=k230/datasets/raw/dent_good/dent_002.png
+68,good_scratch_006.png,good,test,uncertain,review,dataset/raw/k230_ov5647/v1_20261130/images/good_scratch_006.png,red_dot_bottom_right; pending_fixed_interference_confirmation; derived_from=k230/datasets/raw/scratch_good/good_006.png

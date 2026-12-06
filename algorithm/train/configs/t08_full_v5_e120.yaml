@@ -1,0 +1,41 @@
+# T08 v5: v4 dataset + 10 new K230 scratch frames from a freshly scratched object.
+# The new boxes are bootstrapped from v4 crack detections and re-labelled as
+# scratch after user confirmation; old crack data is retained.
+model: algorithm/train/weights/yolo11n.pt
+data: algorithm/artifacts/full_v5_dataset/data.yaml
+epochs: 120
+imgsz: 320
+batch: 16
+workers: 0
+device: "0"
+seed: 20261202
+deterministic: true
+amp: true
+patience: 30
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+weight_decay: 0.0005
+warmup_epochs: 3.0
+cos_lr: true
+close_mosaic: 20
+mosaic: 1.0
+scale: 0.5
+translate: 0.1
+fliplr: 0.5
+flipud: 0.0
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+degrees: 0.0
+shear: 0.0
+perspective: 0.0
+cache: false
+plots: true
+save: true
+save_period: -1
+project: algorithm/train/runs
+name: t08_full_v5_e120
+exist_ok: true
+verbose: true
+val: true

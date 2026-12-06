@@ -2,30 +2,39 @@
   "counts": {
     "test": {
       "classes": {
-        "good": 1,
-        "scratch": 1
+        "crack": 1,
+        "dent": 1,
+        "good": 3,
+        "scratch": 1,
+        "stain": 1
       },
-      "images": 2
+      "images": 7
     },
     "train": {
       "classes": {
-        "good": 7,
-        "scratch": 7
+        "crack": 7,
+        "dent": 7,
+        "good": 21,
+        "scratch": 7,
+        "stain": 5
       },
-      "images": 14
+      "images": 47
     },
     "val": {
       "classes": {
-        "good": 2,
-        "scratch": 2
+        "crack": 2,
+        "dent": 2,
+        "good": 6,
+        "scratch": 2,
+        "stain": 2
       },
-      "images": 4
+      "images": 14
     }
   },
   "group_key": "split_group",
-  "groups": 20,
-  "images": 20,
-  "label_status": "pending",
+  "groups": 68,
+  "images": 68,
+  "label_status": "unlabelled",
   "ratios": {
     "test": 0.1,
     "train": 0.7,

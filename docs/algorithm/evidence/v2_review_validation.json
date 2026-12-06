@@ -1,0 +1,17 @@
+{
+  "images": 180,
+  "labels": 180,
+  "errors": [],
+  "class_counts": {
+    "1": 45,
+    "0": 50,
+    "2": 40
+  },
+  "boxes_per_folder": {
+    "dent": 45,
+    "scratch": 50,
+    "stain": 40
+  },
+  "defect_images_without_box": [],
+  "good_images_with_boxes": []
+}

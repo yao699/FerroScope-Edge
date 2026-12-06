@@ -1,0 +1,43 @@
+T56 build metadata and artifact identity
+TIME=2026-12-02T11:31:13+08:00
+
+P4 p4_k230_bridge
+  PROJECT=esp32p4/comm/p4_k230_bridge
+  IDF=ESP-IDF 5.4-dirty (D:\espidf\Espressif5.4\frameworks\esp-idf-v5.4)
+  BUILD_LOG=esp32p4/comm/docs/evidence/10_p4_bridge_rebuild.txt
+  BUILD_EXIT=0
+  BIN_BYTES=283808
+  BIN_SHA256=991F66FB78CA6F1933301FA236915AA183F9630473888D1FFC03A83EFFAF08B5
+  BOOTLOADER_BYTES=22256
+  BOOTLOADER_SHA256=FCFB0C29915C91C699EF67923B4802D5558E7D7ABB0675E6495CC9C65610D6BA
+  SDKCONFIG_SHA256=981B0C958C42F4BB32917FD6F43DA277EB3B74B07D00B40066A23932991AD9C0
+  FLASH_OFFSETS=0x2000 bootloader, 0x8000 partition-table, 0x10000 app (per build/flash_args)
+
+C5 c5_mqtt_bridge
+  PROJECT=esp32p4/comm/c5_mqtt_bridge
+  IDF=ESP-IDF 5.4-dirty (preview target esp32c5)
+  BUILD_LOG=esp32p4/comm/docs/evidence/09_c5_bridge_rebuild.txt
+  BUILD_EXIT=0
+  BIN_BYTES=185600
+  BIN_SHA256=DB2BD42AD3BAE70DB1412BCEED5F59CCE1109D0C1AD9E4187ED528402DFB1BF1
+  BOOTLOADER_BYTES=21440
+  BOOTLOADER_SHA256=A16D38A7274D4C6B53D55267F67F00A9DF5E493F499C3E6096201718EE32F3E3
+  SDKCONFIG_SHA256=539F84BAC24FC4A7C83151CA4AFEBA51A813FC1592336C42A7D7D844F48860F5
+  FLASH_OFFSETS=0x2000 bootloader, 0x8000 partition-table, 0x10000 app (per build/flash_args)
+  FLASH_SIZE=4MB, PARTITION=single app 0x10000..0x110000
+  C5_CHIP=ESP32-C5HF4 rev v1.0, MAC d0:cf:13:ff:fe:e1:f3:50, 4MB embedded flash, no PSRAM
+  IDF_LOCAL_PATCH=ESP32C5_REV_MAX_FULL changed 99 -> 100 in
+    D:\espidf\Espressif5.4\frameworks\esp-idf-v5.4\components\esp_hw_support\port\esp32c5\Kconfig.hw_support
+    (backup: %TEMP%\Kconfig.hw_support.esp32c5.t56.bak); needed only because IDF 5.4.4 preview
+    does not officially list C5 rev v1.0. The patch changes image max-rev metadata only.
+
+C5 boot observations
+  BOOTLOADER=accepted image, loaded app from 0x10000
+  APP_STARTUP=esp_perip_clk_init() warning, then TG1 watchdog reset at ~268 ms
+  APP_LOG_MARKERS=C5_BRIDGE_READY / C5_BRIDGE_CONFIG NOT observed before reset
+  STATUS=BUILD_PASSED + FLASHED; C5 APP RUNTIME BLOCKED (UNVERIFIED)
+
+HOST TESTS
+  COMMAND=python test_bridge_protocol.py (from esp32p4/comm/tools)
+  RESULT=13 tests, OK
+  EVIDENCE=docs/esp32p4/evidence/08_host_bridge_tests.txt

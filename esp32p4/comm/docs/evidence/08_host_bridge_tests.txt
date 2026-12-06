@@ -1,0 +1,32 @@
+T19 host-side bridge protocol tests
+STARTED=2026-12-02 11:09:11+0800
+COMMAND=C:\Espressif\tools\python\python.exe -m unittest esp32p4.comm.tools.test_bridge_protocol -v
+PYTHON=3.11.15 (main, Apr 14 2026, 14:31:26) [MSC v.1944 64 bit (AMD64)]
+PLATFORM=Windows-10-10.0.26200-SP0
+CWD=E:\Industrial monitoring
+
+test_ack_ok_on_first_attempt (esp32p4.comm.tools.test_bridge_protocol.AckAndRetryTests.test_ack_ok_on_first_attempt) ... ok
+test_ack_round_trip (esp32p4.comm.tools.test_bridge_protocol.AckAndRetryTests.test_ack_round_trip) ... ok
+test_bad_ack_is_rejected (esp32p4.comm.tools.test_bridge_protocol.AckAndRetryTests.test_bad_ack_is_rejected) ... ok
+test_duplicate_publish_is_acknowledged_without_republish (esp32p4.comm.tools.test_bridge_protocol.AckAndRetryTests.test_duplicate_publish_is_acknowledged_without_republish) ... ok
+test_lost_ack_is_retried_same_seq (esp32p4.comm.tools.test_bridge_protocol.AckAndRetryTests.test_lost_ack_is_retried_same_seq) ... ok
+test_retry_budget_exhausted (esp32p4.comm.tools.test_bridge_protocol.AckAndRetryTests.test_retry_budget_exhausted) ... ok
+test_crc_mismatch_is_rejected (esp32p4.comm.tools.test_bridge_protocol.BridgeFrameTests.test_crc_mismatch_is_rejected) ... ok
+test_fixture_is_valid_v1 (esp32p4.comm.tools.test_bridge_protocol.BridgeFrameTests.test_fixture_is_valid_v1) ... ok
+test_invalid_device_id_is_rejected (esp32p4.comm.tools.test_bridge_protocol.BridgeFrameTests.test_invalid_device_id_is_rejected) ... ok
+test_oversize_payload_is_rejected (esp32p4.comm.tools.test_bridge_protocol.BridgeFrameTests.test_oversize_payload_is_rejected) ... ok
+test_round_trip_preserves_bytes (esp32p4.comm.tools.test_bridge_protocol.BridgeFrameTests.test_round_trip_preserves_bytes) ... ok
+test_stream_split_at_every_boundary (esp32p4.comm.tools.test_bridge_protocol.BridgeFrameTests.test_stream_split_at_every_boundary) ... ok
+test_topic_matches_protocol (esp32p4.comm.tools.test_bridge_protocol.BridgeFrameTests.test_topic_matches_protocol) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.038s
+
+OK
+
+TESTS_RUN=13
+FAILURES=0
+ERRORS=0
+EXIT_CODE=0
+ELAPSED_S=0.039
+SCOPE=host frame codec, ACK/retry/duplicate model and fixture only; no P4/C5 UART or MQTT traffic

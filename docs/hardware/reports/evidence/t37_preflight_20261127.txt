@@ -1,0 +1,41 @@
+﻿T37 光电触发采集实机验证 - 预检证据
+timestamp: 2026-11-27T13:51:02.7060683+08:00
+host: LAPTOP-ONU0NS2U
+
+CMD: [System.IO.Ports.SerialPort]::GetPortNames()
+COM10, COM14, COM3, COM4, COM8, COM9
+
+CMD: Get-PnpDevice -PresentOnly -Class Ports
+
+Status FriendlyName       InstanceId                                                                                   
+------ ------------       ----------                                                                                   
+OK     蓝牙链接上的标准串行 (COM9)  BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&000105D6_PID&000A\7&1F8B301F&0&B0F00C3E...
+OK     蓝牙链接上的标准串行 (COM3)  BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&000105D6_PID&000A\7&1F8B301F&0&B0F00C70...
+OK     蓝牙链接上的标准串行 (COM10) BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\7&1F8B301F&0&00251200D4C4_C00...
+OK     蓝牙链接上的标准串行 (COM4)  BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_000...
+OK     蓝牙链接上的标准串行 (COM14) BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_000...
+OK     蓝牙链接上的标准串行 (COM8)  BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_000...
+
+
+
+CMD: Get-PnpDevice -PresentOnly -Class USB
+
+Status FriendlyName                                                    InstanceId                                      
+------ ------------                                                    ----------                                      
+OK     USB Root Hub (USB 3.0)                                          USB\ROOT_HUB30\4&244AB50&0&0                    
+OK     USB Composite Device                                            USB\VID_3554&PID_FB3E\526605796617              
+OK     USB Composite Device                                            USB\VID_5986&PID_118A\0001                      
+OK     Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft) PCI\VEN_8086&DEV_7A60&SUBSYS_3D6017AA&REV_11\...
+
+
+
+CMD: python -m mpremote connect COM16 exec "print(1)"
+exit_code: 1
+python.exe : mpremote: failed to access COM16 (it may be in use by another program)
+所在位置 行:1 字符: 1081
++ ... d); $out = (& python -m mpremote connect COM16 exec "print(1)" 2>&1 | ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (mpremote: faile...nother program):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+interpretation: COM16 is not enumerated; only Bluetooth virtual serial ports are present. No K230 USB CDC / CH342K device.

@@ -1,4 +1,14 @@
-images/good_004.png
-images/good_007.png
+images/crack_001.png
+images/crack_006.png
+images/dent_004.png
+images/dent_007.png
+images/good_crack_001.png
+images/good_crack_005.png
+images/good_crack_010.png
+images/good_dent_001.png
+images/good_dent_007.png
+images/good_dent_009.png
 images/scratch_001.png
 images/scratch_009.png
+images/stain_004.png
+images/stain_005.png

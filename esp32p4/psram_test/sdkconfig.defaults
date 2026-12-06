@@ -1,0 +1,31 @@
+# ---------------------------------------------------------------------------
+# ESP32-P4 (WTDKP4C5-S1, WT01P4C5-S1-N16R16 / N16R32) PSRAM validation defaults
+# The PSRAM is in-package HEX PSRAM; there are no external PSRAM pins.
+# ---------------------------------------------------------------------------
+CONFIG_IDF_TARGET="esp32p4"
+
+# 16 MB flash on both N16R16 and N16R32 core boards (hardware/docs/baseline.md).
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="16MB"
+
+# PSRAM: 16-line HEX mode.  200 MHz is experimental on P4 in IDF v5.3.1 and is
+# only selectable after CONFIG_IDF_EXPERIMENTAL_FEATURES is enabled.
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_HEX=y
+CONFIG_IDF_EXPERIMENTAL_FEATURES=y
+CONFIG_SPIRAM_SPEED_200M=y
+CONFIG_SPIRAM_BOOT_INIT=y
+CONFIG_SPIRAM_USE_MALLOC=y
+CONFIG_SPIRAM_MEMTEST=y
+
+# Benchmark-grade build: -O2, no assertions disabled, keep logs at INFO.
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+
+# app_main stack: the bandwidth test uses heap buffers, but keep room for logs.
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+
+# Console on UART0 (GPIO37 TX / GPIO38 RX per hardware/docs/baseline.md).
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_ESP_CONSOLE_UART_NUM=0
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=115200

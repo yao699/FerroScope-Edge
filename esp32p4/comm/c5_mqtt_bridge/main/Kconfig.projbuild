@@ -1,0 +1,87 @@
+menu "C5 MQTT bridge"
+
+    config COMM_C5_WIFI_SSID
+        string "Wi-Fi SSID"
+        default ""
+        help
+            Leave empty until a real 2.4 GHz network is available.  The
+            firmware logs C5_WIFI status=BLOCKED and keeps the UART receiver
+            running; it never pretends to be connected with a placeholder.
+            Set the real value locally with idf.py menuconfig.
+
+    config COMM_C5_WIFI_PASSWORD
+        string "Wi-Fi password (empty for open network)"
+        default ""
+
+    config COMM_C5_WIFI_RETRY_MIN_MS
+        int "Initial Wi-Fi reconnect backoff (ms)"
+        default 1000
+        range 200 10000
+
+    config COMM_C5_WIFI_RETRY_MAX_MS
+        int "Maximum Wi-Fi reconnect backoff (ms)"
+        default 30000
+        range 1000 120000
+
+    config COMM_C5_MQTT_URI
+        string "MQTT broker URI"
+        default "mqtt://test.mosquitto.org:1883"
+        help
+            Scheme + host, optionally with a port.  The public test broker is
+            only for a smoke run; production credentials must stay local and
+            must not be committed.
+
+    config COMM_C5_MQTT_PORT
+        int "MQTT broker port override (0 = use URI)"
+        default 0
+        range 0 65535
+
+    config COMM_C5_MQTT_USERNAME
+        string "MQTT username (empty = anonymous)"
+        default ""
+
+    config COMM_C5_MQTT_PASSWORD
+        string "MQTT password (empty = anonymous)"
+        default ""
+
+    config COMM_C5_MQTT_CLIENT_ID
+        string "MQTT client ID (empty = c5-bridge-<mac tail>)"
+        default ""
+
+    config COMM_C5_TOPIC_PREFIX
+        string "MQTT topic prefix"
+        default "industrial/k230"
+
+    config COMM_C5_UART_TX_GPIO
+        int "C5 UART1 TX GPIO (to P4 RX)"
+        default 5
+        range 0 28
+        help
+            WTDKP4C5-S1: C5_IO5 is J2-17.  This is the default UART1 TX pin
+            for the P4 bridge.  The previous 27/26 pair is kept in the board
+            documentation only for reference; do not mix the two wirings.
+
+    config COMM_C5_UART_RX_GPIO
+        int "C5 UART1 RX GPIO (from P4 TX)"
+        default 4
+        range 0 28
+        help
+            WTDKP4C5-S1: C5_IO4 is J2-15.  This is the default UART1 RX pin
+            for the P4 bridge.
+
+    config COMM_C5_UART_BAUD
+        int "C5 <-> P4 UART baud rate"
+        default 115200
+        range 9600 921600
+
+    config COMM_C5_MAX_JSON_BYTES
+        int "Maximum accepted detection JSON (bytes)"
+        default 16384
+        range 1024 32768
+
+    config COMM_C5_STATS_PERIOD_MS
+        int "Bridge statistics period (ms)"
+        default 10000
+        range 1000 60000
+
+endmenu

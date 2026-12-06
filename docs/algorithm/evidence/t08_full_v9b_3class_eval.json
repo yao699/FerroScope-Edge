@@ -1,0 +1,100 @@
+{
+  "test": {
+    "map50": 0.7835419685990338,
+    "map50_95": 0.593595366167649,
+    "per_class": {
+      "scratch": {
+        "p": 1.0,
+        "r": 0.6862024127522188,
+        "map50": 0.7989999999999999,
+        "map50_95": 0.5436365384615384
+      },
+      "dent": {
+        "p": 0.9630722669281383,
+        "r": 0.7142857142857143,
+        "map50": 0.7566259057971014,
+        "map50_95": 0.5021495600414079
+      },
+      "stain": {
+        "p": 0.8698892981343238,
+        "r": 0.8,
+        "map50": 0.795,
+        "map50_95": 0.7350000000000001
+      }
+    }
+  },
+  "new_data": {
+    "conf_0.25": {
+      "dent": {
+        "images": 30,
+        "boxes": 60,
+        "with_boxes": 30,
+        "classes": {
+          "dent": 50,
+          "stain": 10
+        }
+      },
+      "good": {
+        "images": 60,
+        "boxes": 2,
+        "with_boxes": 2,
+        "classes": {
+          "dent": 2
+        }
+      },
+      "scratch": {
+        "images": 50,
+        "boxes": 57,
+        "with_boxes": 50,
+        "classes": {
+          "scratch": 50,
+          "dent": 7
+        }
+      },
+      "stain": {
+        "images": 40,
+        "boxes": 65,
+        "with_boxes": 40,
+        "classes": {
+          "stain": 50,
+          "dent": 15
+        }
+      }
+    },
+    "conf_0.50": {
+      "dent": {
+        "images": 30,
+        "boxes": 33,
+        "with_boxes": 30,
+        "classes": {
+          "dent": 33
+        }
+      },
+      "good": {
+        "images": 60,
+        "boxes": 1,
+        "with_boxes": 1,
+        "classes": {
+          "dent": 1
+        }
+      },
+      "scratch": {
+        "images": 50,
+        "boxes": 50,
+        "with_boxes": 50,
+        "classes": {
+          "scratch": 50
+        }
+      },
+      "stain": {
+        "images": 40,
+        "boxes": 42,
+        "with_boxes": 40,
+        "classes": {
+          "stain": 41,
+          "dent": 1
+        }
+      }
+    }
+  }
+}

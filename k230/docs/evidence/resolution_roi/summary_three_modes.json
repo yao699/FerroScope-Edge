@@ -1,0 +1,130 @@
+{
+  "stamp": "20250101_095906",
+  "rows": [
+    {
+      "measured": true,
+      "elapsed_ms": 994,
+      "simulated": false,
+      "exposure_range_us": [
+        33008.09,
+        55.616
+      ],
+      "image_file": "mode_800x480.jpg",
+      "supported": true,
+      "image_height": 480,
+      "image_sha256": "c900843a715fec9ca3af8d5c8ce862a2a6a44445ea33b739d05bca6702e8189f",
+      "image_width": 800,
+      "snapshot_ms": 1,
+      "pixels": 384000,
+      "mem_free_after": 3965408,
+      "gain_db": null,
+      "frame_ms_p50": 33,
+      "frame_ms_p95": 34,
+      "save_ms": 90,
+      "mode": "800x480",
+      "pixformat": "rgb565",
+      "frames": 30,
+      "exposure_us": 30004.83,
+      "fps_30": 29.175,
+      "mem_free_before": 3966560,
+      "image_bytes": 36314
+    },
+    {
+      "measured": true,
+      "elapsed_ms": 993,
+      "simulated": false,
+      "exposure_range_us": [
+        33008.09,
+        55.616
+      ],
+      "image_file": "mode_1280x720.jpg",
+      "supported": true,
+      "image_height": 720,
+      "image_sha256": "465e367cca57f9eec6295e735aad822e11f44d633413fa5f4c00ceaa04c542a5",
+      "image_width": 1280,
+      "snapshot_ms": 0,
+      "pixels": 921600,
+      "mem_free_after": 3965248,
+      "gain_db": null,
+      "frame_ms_p50": 33,
+      "frame_ms_p95": 34,
+      "save_ms": 71,
+      "mode": "1280x720",
+      "pixformat": "gray",
+      "frames": 30,
+      "exposure_us": 30004.83,
+      "fps_30": 29.204,
+      "mem_free_before": 3966496,
+      "image_bytes": 35066
+    },
+    {
+      "measured": true,
+      "elapsed_ms": 992,
+      "simulated": false,
+      "exposure_range_us": [
+        33008.09,
+        55.616
+      ],
+      "image_file": "mode_1920x1080.jpg",
+      "supported": true,
+      "image_height": 1080,
+      "image_sha256": "4f5cc9a718838239a2e7262fbf65d816b7d53ab6c45775804271b4685e43fde9",
+      "image_width": 1920,
+      "snapshot_ms": 1,
+      "pixels": 2073600,
+      "mem_free_after": 3965440,
+      "gain_db": null,
+      "frame_ms_p50": 33,
+      "frame_ms_p95": 34,
+      "save_ms": 134,
+      "mode": "1920x1080",
+      "pixformat": "gray",
+      "frames": 30,
+      "exposure_us": 30004.83,
+      "fps_30": 29.234,
+      "mem_free_before": 3966592,
+      "image_bytes": 64134
+    }
+  ],
+  "supported_modes": [
+    "800x480",
+    "1280x720",
+    "1920x1080"
+  ],
+  "simulated": false,
+  "roi_width": 400,
+  "roi_height": 300,
+  "task": "T39",
+  "board": {
+    "width": 800,
+    "manual_exposure_us": null,
+    "manual_gain_db": null,
+    "pixformat": "RGB565",
+    "display_mode": "ST7701",
+    "to_ide": false,
+    "vflip": false,
+    "firmware_asset": "k230_canmv_micropython_sdcard_v1.6_nncase_v2.8.3.img.gz",
+    "simulated": false,
+    "sensor_expected": "OV5647 (onboard, CSI2/I2C4; verified 2026-11-26: find sensor ov5647_csi2, Sensor(id=2))",
+    "lcd_expected": "3.5in 800x480 ST7701S, 2-lane MIPI-DSI, J1 31P",
+    "task": "T04",
+    "height": 480,
+    "firmware_target": "CanMV MicroPython v1.0 image (SDK v1.6, nncase v2.8.3); board observed running v1.8-85 on 2026-11-26",
+    "camera_id": 2,
+    "hmirror": false,
+    "board": "01Studio CanMV-K230-LP4-V3.0"
+  },
+  "frames_per_mode": 30,
+  "model_inputs": [
+    320,
+    416,
+    512
+  ],
+  "modes_requested": [
+    "800x480",
+    "1280x720",
+    "1920x1080"
+  ],
+  "unsupported_modes": [],
+  "note": "three separate board runs merged; 800x480 RGB565, 1280x720/1920x1080 grayscale"
+}

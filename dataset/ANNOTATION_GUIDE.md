@@ -10,9 +10,12 @@
 > 只能作为临时调试数据，目录与 manifest 必须标 `trigger=false`，不得进入最终划分。
 > 在 t36 触发采集完成前，本规范用于准备与试标，不代表数据集已冻结。
 >
-> **当前批次（2026-11-30，v0-draft）**：20 张 K230 640×480 PNG，其中 scratch 10 张
-> （待画框）、good 10 张（空标签负样本）；手动采集、`trigger=false`。它只用于验证
-> 工具链和标注试点，不是最终数据集。明细见 `dataset/DATA_CARD.md`。
+> **当前批次（2026-11-30，v1-draft）**：用户交付 80 张 K230 640×480 PNG；逐字节去重后
+> 采用 68 张（scratch 10、dent 10、crack 10、stain 8、good 30），排除 10 张
+> `stain_good` 错拷和 2 张 stain 重复帧。全部为手动采集、`trigger=false`；
+> **68 张均未标注**，不把未标注图当空标签负样本。它只用于验证工具链、标注试点与
+> 划分计划，不是最终数据集。明细见 `dataset/DATA_CARD.md` 和
+> `dataset/manifests/excluded_v1.csv`。`scratch_004` 疑似无缺陷，待用户确认后再画框。
 
 ## 1. 类别定义与边界
 
@@ -30,11 +33,11 @@
 
 ## 2. 框的规则
 
-1. **紧贴**缺陷可见外轮廓的轴对齐矩形；四周留白不超过 2 px（按原图 800×480 计）。
+1. **紧贴**缺陷可见外轮廓的轴对齐矩形；四周留白不超过 2 px（按原图 640×480 计）。
 2. 包含缺陷整体；分支裂纹用一个框包住整个连通裂纹网络，独立裂纹分别成框。
 3. 缺陷被图像边界截断时，框裁到边界内，但必须在 manifest 标 `truncated=true`；
    可见部分小于最小尺寸（见下）则不标，记 `skipped_small`。
-4. 最小框：任一边 ≥4 px 且面积 ≥16 px²（800×480 原图）。更小的点状缺陷不标，
+4. 最小框：任一边 ≥4 px 且面积 ≥16 px²（640×480 原图）。更小的点状缺陷不标，
    避免把噪声当目标；若项目需要微缺陷，先由 Lead 决定是否提高采集分辨率。
 5. 遮挡：只标可见部分，框仍紧贴可见轮廓；可见面积 <30% 且类别无法确认时不标。
 6. 一图多个同类缺陷：每个独立实例一个框；密集重叠且无法分离时合并为一个框，
@@ -63,24 +66,34 @@ dataset/raw/k230_ov5647/<batch_id>/
   公开数据必须填 `license` 与 `url`，否则拒绝入库。
 - 连续帧/录像抽帧放 `dataset/raw/non_trigger/`，manifest 标 `trigger=false`；
   构建脚本在 `--require-trigger` 下会拒绝这些行。
+- v1 把 30 张唯一 good 图统一到 `k230/datasets/raw/good/`（硬链接，不复制字节）：
+  `good_scratch_001..010`、`good_dent_001..010`、`good_crack_001..010`。
+  `stain_good/` 的 10 张与 `crack_good/` 逐字节相同，已整体排除，不得改名后混入。
 
 ## 4. 标注流程与质量门
 
 1. **预标**：可用模型预标加速，但每个框必须人工确认/修正；预标模型版本写入
    manifest 的 `prelabel_model` 列（可空）。
 2. **一标**：按第 2 节规则画框；不确定项写入 `dataset/manifests/uncertain.csv`
-   （`file,reason,annotator`），不写入标签。
-3. **二核**：随机抽 10% 图片由第二人复核；类别/框 IoU<0.5 视为不一致，进入裁决。
-4. **全检**：`validate_dataset.py` 必须 0 error；`split_leakage=0`。
-5. **抽查**：按 `PROJECT_PLAN.md` 要求随机抽 5% 图片人工检查，错误率 ≤5%。
+   （`file,reason,annotator`），不写入标签。没有人工框的图在 manifest 标
+   `label_status=unlabelled`；待裁决图标 `uncertain`，不得用空框/整图框冒充标签。
+   标注按 `dataset/annotation_queue.csv` 顺序进行，`priority=review` 的先裁决。
+3. **模板**：LabelImg 选 YOLO 格式，`classes.txt` 取自 `dataset/labelimg/classes.txt`
+   （`scratch,dent,crack,stain`，`good` 不是画框类别）；该目录不预置任何标签。
+4. **二核**：随机抽 10% 图片由第二人复核；类别/框 IoU<0.5 视为不一致，进入裁决。
+5. **全检**：`validate_dataset.py` 必须 0 error；`split_leakage=0`。
+6. **抽查**：按 `PROJECT_PLAN.md` 要求随机抽 5% 图片人工检查，错误率 ≤5%。
    错误率 = 错标/漏标图片数 ÷ 抽查图片数；记录到数据卡。
-6. **冻结**：只有 t36 触发采集完成、`--require-trigger --freeze --qc-pass` 通过、抽查达标后，
+7. **冻结**：只有 t36 触发采集完成、`--require-trigger --freeze --qc-pass` 通过、抽查达标后，
    才能把数据卡状态改为 `FROZEN` 并交给 T08。
 
 ## 5. 划分规则
 
 - 先按 `batch_id`（采集批次/场景/光照/试样）分组，再按组做 70/20/10 划分；
   同一批次（含同一试样的不同帧）只能落在一个 split。
+- v1 例外：用户交付的 80 张没有试样/工位 ID，`split_group` 只能设为单张图；
+  因此当前划分只能保证 **SHA-256 逐字节重复不跨 split**，不能排除同一试样不同角度
+  的泄漏。冻结前必须补 sample ID，或改按真实批次整组重划。
 - 固定随机种子 `20261124`；划分脚本输出 `splits/assignments.csv` 记录
   `split,group,file,sha256,trigger,source,batch,scene,width,height`，任何人可复现。
 - 测试集只评不调参；验证集用于选模型/阈值。测试集冻结后不得再改标签，

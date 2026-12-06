@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://industrial-monitoring.local/schemas/k230.detection.v1.json",
+  "title": "k230.detection.v1 — K230 单次触发检测结果",
+  "description": "K230（CanMV，KPU）向 Python 上位机 / 通信桥输出的单次触发检测结果。P4/C5 不产生视觉结果（D-006），C5 只做 MQTT 转发。语义规则（状态与字段一致性、bbox 越界、类别标签匹配、count/max_score 一致性）由 pc_host/protocol/k230_detection.py 校验，本文档是结构契约。详见 docs/integration/protocol.md。",
+  "type": "object",
+  "required": ["schema", "message_id", "device", "model", "capture", "timing_ms", "result", "detections", "error"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "k230.detection.v1" },
+    "message_id": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[A-Za-z0-9._:-]+$" },
+    "device": {
+      "type": "object",
+      "required": ["device_id"],
+      "additionalProperties": false,
+      "properties": {
+        "device_id": { "type": "string", "pattern": "^[A-Za-z0-9._-]{1,64}$" },
+        "board": { "type": "string", "maxLength": 64 },
+        "firmware": { "type": "string", "maxLength": 64 },
+        "run_id": { "type": "string", "maxLength": 64 }
+      }
+    },
+    "model": {
+      "type": "object",
+      "required": ["class_names"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "maxLength": 64 },
+        "version": { "type": "string", "maxLength": 64 },
+        "class_names": {
+          "type": "array", "minItems": 1, "maxItems": 32, "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}$" }
+        },
+        "input_size": {
+          "type": "array", "minItems": 2, "maxItems": 2,
+          "items": { "type": "integer", "minimum": 32, "maximum": 4096 }
+        },
+        "quantization": { "enum": ["uint8", "int8", "float32"] }
+      }
+    },
+    "capture": {
+      "type": "object",
+      "required": ["trigger_source", "trigger_id", "trigger_timestamp", "capture_latency_ms", "image_sha256", "image_bytes", "roi"],
+      "additionalProperties": false,
+      "properties": {
+        "trigger_source": { "enum": ["gpio", "software"] },
+        "trigger_id": { "type": ["integer", "null"], "minimum": 1 },
+        "trigger_timestamp": { "type": ["string", "null"] },
+        "clock_synced": { "type": "boolean" },
+        "capture_latency_ms": { "type": ["number", "null"], "minimum": 0, "maximum": 60000 },
+        "conf_threshold": { "type": "number", "minimum": 0, "maximum": 1 },
+        "nms_iou": { "type": "number", "minimum": 0, "maximum": 1 },
+        "image_sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" },
+        "image_bytes": { "type": ["integer", "null"], "minimum": 1 },
+        "image_path": { "type": ["string", "null"], "maxLength": 160 },
+        "roi": {
+          "type": "array", "minItems": 2, "maxItems": 2,
+          "items": { "type": "integer", "minimum": 1, "maximum": 4096 }
+        }
+      }
+    },
+    "timing_ms": {
+      "type": "object",
+      "required": ["inference", "total"],
+      "additionalProperties": { "type": "number", "minimum": 0 },
+      "properties": {
+        "load": { "type": "number", "minimum": 0 },
+        "preprocess": { "type": "number", "minimum": 0 },
+        "inference": { "type": "number", "minimum": 0 },
+        "postprocess": { "type": "number", "minimum": 0 },
+        "save": { "type": "number", "minimum": 0 },
+        "trigger_to_capture": { "type": "number", "minimum": 0 },
+        "total": { "type": "number", "minimum": 0 }
+      }
+    },
+    "result": {
+      "type": "object",
+      "required": ["status", "count", "is_defect"],
+      "additionalProperties": false,
+      "properties": {
+        "status": { "enum": ["ok", "no_detection", "timeout", "error"] },
+        "count": { "type": "integer", "minimum": 0, "maximum": 1000 },
+        "max_score": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "is_defect": { "type": "boolean" }
+      }
+    },
+    "detections": {
+      "type": "array",
+      "maxItems": 1000,
+      "items": {
+        "type": "object",
+        "required": ["class_id", "label", "score", "bbox"],
+        "additionalProperties": false,
+        "properties": {
+          "class_id": { "type": "integer", "minimum": 0, "maximum": 31 },
+          "label": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,31}$" },
+          "score": { "type": "number", "minimum": 0, "maximum": 1 },
+          "bbox": {
+            "type": "array", "minItems": 4, "maxItems": 4,
+            "description": "[x, y, w, h]，单位像素；坐标空间见 bbox_space（默认 roi）",
+            "items": { "type": "number", "minimum": 0 }
+          },
+          "bbox_space": { "enum": ["roi", "model"] }
+        }
+      }
+    },
+    "error": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "required": ["code", "message"],
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "enum": [
+                "K230_TRIGGER_TIMEOUT",
+                "K230_DEBOUNCE_REJECT",
+                "K230_CAMERA_FAIL",
+                "K230_MODEL_LOAD_FAIL",
+                "K230_INFERENCE_FAIL",
+                "K230_STORAGE_FAIL",
+                "K230_USB_WRITE_FAIL",
+                "K230_UNKNOWN"
+              ]
+            },
+            "message": { "type": "string", "minLength": 1, "maxLength": 200 }
+          }
+        }
+      ]
+    }
+  },
+  "examples": [
+    {
+      "schema": "k230.detection.v1",
+      "message_id": "k230-lp4-01:1",
+      "device": { "device_id": "k230-lp4-01", "board": "01Studio CanMV-K230-LP4-V3.0", "run_id": "20261201_153000_000001" },
+      "model": { "name": "yolo11n-k230-uint8", "version": "t08-v1", "class_names": ["scratch", "dent", "crack", "stain"], "input_size": [320, 320], "quantization": "uint8" },
+      "capture": {
+        "trigger_source": "gpio", "trigger_id": 7,
+        "trigger_timestamp": "2026-12-01T15:30:00.123+08:00", "clock_synced": true,
+        "capture_latency_ms": 11.2, "conf_threshold": 0.25, "nms_iou": 0.45,
+        "image_sha256": "63a4dd5b13b5321f3b2a4e9cc41901846e266a0836c3f8bd7faf4805f89e91f2",
+        "image_bytes": 26388, "image_path": "/sdcard/kpu_pipeline/runs/roi.jpg", "roi": [400, 300]
+      },
+      "timing_ms": { "load": 742, "preprocess": 1, "inference": 20, "postprocess": 1, "save": 46, "trigger_to_capture": 11, "total": 1856 },
+      "result": { "status": "ok", "count": 1, "max_score": 0.4126, "is_defect": true },
+      "detections": [
+        { "class_id": 2, "label": "crack", "score": 0.4126, "bbox": [232.0, 156.0, 26.0, 26.0], "bbox_space": "roi" }
+      ],
+      "error": null
+    }
+  ]
+}

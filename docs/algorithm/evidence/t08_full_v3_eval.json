@@ -1,0 +1,66 @@
+{
+  "weights": "E:\\Industrial monitoring\\algorithm\\train\\runs\\t08_full_v3_e120\\weights\\best.pt",
+  "conf": 0.25,
+  "test": {
+    "map50": 0.4975,
+    "map50_95": 0.18656250000000002,
+    "per_class": {
+      "scratch": {
+        "p": 0.4462219788626722,
+        "r": 1.0,
+        "map50": 0.995,
+        "map50_95": 0.24874999999999997
+      },
+      "dent": {
+        "p": 0.0,
+        "r": 0.0,
+        "map50": 0.0,
+        "map50_95": 0.0
+      },
+      "crack": {
+        "p": 1.0,
+        "r": 1.0,
+        "map50": 0.995,
+        "map50_95": 0.49749999999999994
+      },
+      "stain": {
+        "p": 1.0,
+        "r": 0.0,
+        "map50": 0.0,
+        "map50_95": 0.0
+      }
+    }
+  },
+  "good": {
+    "images": 0,
+    "boxes": 0,
+    "class_counts": {},
+    "per_image": {}
+  },
+  "per_class_folders": {
+    "scratch": {
+      "images": 0,
+      "boxes": 0,
+      "class_counts": {},
+      "per_image": {}
+    },
+    "dent": {
+      "images": 0,
+      "boxes": 0,
+      "class_counts": {},
+      "per_image": {}
+    },
+    "crack": {
+      "images": 0,
+      "boxes": 0,
+      "class_counts": {},
+      "per_image": {}
+    },
+    "stain": {
+      "images": 0,
+      "boxes": 0,
+      "class_counts": {},
+      "per_image": {}
+    }
+  }
+}

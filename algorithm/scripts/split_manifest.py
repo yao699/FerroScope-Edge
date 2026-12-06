@@ -297,7 +297,11 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--seed", type=int, default=20261124)
     parser.add_argument("--ratios", type=_parse_ratios, default=(0.7, 0.2, 0.1))
     parser.add_argument("--image-prefix", default="images")
-    parser.add_argument("--label-status", choices=("pending", "partial", "complete"), default="pending")
+    parser.add_argument(
+        "--label-status",
+        choices=("unlabelled", "uncertain", "pending", "partial", "complete"),
+        default="pending",
+    )
     parser.add_argument("--check", action="store_true", help="validate only; do not write output")
     parser.add_argument("--dry-run", action="store_true", help="print summary; do not write output")
     return parser

@@ -135,8 +135,8 @@ $py = "algorithm\.venv\Scripts\python.exe"
 
 ```powershell
 & $py algorithm\scripts\split_manifest.py `
-  --manifest dataset\manifests\scratch_good_v0.csv `
-  --out dataset\splits --label-status pending
+  --manifest dataset\manifests\k230_80_v1.csv `
+  --out dataset\splits --label-status unlabelled
 ```
 
 - 输入 manifest 必须有 `file,class,width,height,sha256,split_group`；`class` 允许
@@ -150,6 +150,23 @@ $py = "algorithm\.venv\Scripts\python.exe"
   “not a final dataset”警告。`--check` 只校验，`--dry-run` 打印摘要。
 - 该脚本只决定“哪张图进哪个 split”；真正生成 `dataset.yaml/stats.json/DATA_CARD.md`
   仍由 `split_dataset.py` 在标签齐备后执行。
+
+### 6.1 `prepare_annotation.py`（回写状态 + 队列 + LabelImg 模板）
+
+```powershell
+& $py algorithm\scripts\prepare_annotation.py `
+  --manifest dataset\manifests\k230_80_v1.csv `
+  --assignments dataset\splits\assignments.csv `
+  --out-manifest dataset\manifests\k230_80_v1.csv `
+  --queue dataset\annotation_queue.csv --labelimg-dir dataset\labelimg `
+  --uncertain "scratch_004.png,good_scratch_006.png,good_scratch_009.png,good_scratch_010.png"
+```
+
+- 读取 manifest 与 `assignments.csv`，给每行写 `split` 与 `label_status`；
+  `--uncertain` 中的文件标 `uncertain`，其余标 `unlabelled`。
+- 生成 `annotation_queue.csv`（顺序、优先级、图片路径、备注）和
+  `labelimg/classes.txt`；`good` 不是画框类别。
+- **不写任何 `.txt` 标签**；空标签/整图框不能当作已标注。缺行/重复/未知文件直接 exit 2。
 
 ## 7. 数据卫生规则
 

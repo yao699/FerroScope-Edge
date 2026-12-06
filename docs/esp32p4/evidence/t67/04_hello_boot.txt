@@ -1,0 +1,126 @@
+ESP-ROM:esp32c5-eco2-20250121
+Build:Jan 21 2025
+rst:0x1 (POWERON),boot:0x38 (SPI_FAST_FLASH_BOOT)
+SPI mode:DIO, clock div:1
+load:0x408556b0,len:0x170c
+load:0x4084bba0,len:0xd70
+load:0x4084e5a0,len:0x30a4
+entry 0x4084bbaa
+I (23) boot: ESP-IDF v5.5-dirty 2nd stage bootloader
+I (23) boot: compile time Dec  2 2026 12:08:53
+I (24) boot: chip revision: v1.0
+I (25) boot: efuse block revision: v0.3
+I (27) boot.esp32c5: SPI Speed      : 80MHz
+I (31) boot.esp32c5: SPI Mode       : DIO
+I (35) boot.esp32c5: SPI Flash Size : 2MB
+I (39) boot: Enabling RNG early entropy source...
+I (43) boot: Partition Table:
+I (46) boot: ## Label            Usage          Type ST Offset   Length
+I (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (59) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (65) boot:  2 factory          factory app      00 00 00010000 00100000
+I (72) boot: End of partition table
+I (75) esp_image: segment 0: paddr=00010020 vaddr=42020020 size=072d4h ( 29396) map
+I (88) esp_image: segment 1: paddr=000172fc vaddr=40800000 size=08d1ch ( 36124) load
+I (97) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=13154h ( 78164) map
+I (111) esp_image: segment 3: paddr=0003317c vaddr=40808d1c size=00fdch (  4060) load
+I (113) esp_image: segment 4: paddr=00034160 vaddr=40809d00 size=0149ch (  5276) load
+I (119) boot: Loaded app from partition at offset 0x10000
+I (120) boot: Disabling RNG early entropy source...
+I (136) cpu_start: Unicore app
+W (145) clk: esp_perip_clk_init() has not been implemented yet
+I (150) cpu_start: Pro cpu start user code
+I (150) cpu_start: cpu freq: 240000000 Hz
+I (151) app_init: Application information:
+I (151) app_init: Project name:     hello_world
+I (155) app_init: App version:      1
+I (158) app_init: Compile time:     Dec  2 2026 12:06:48
+I (163) app_init: ELF file SHA256:  66fd8a139...
+I (168) app_init: ESP-IDF:          v5.5-dirty
+I (172) efuse_init: Min chip rev:     v1.0
+I (175) efuse_init: Max chip rev:     v1.99 
+I (179) efuse_init: Chip rev:         v1.0
+I (183) heap_init: Initializing. RAM available for dynamic allocation:
+I (190) heap_init: At 4080C050 len 00050550 (321 KiB): RAM
+I (195) heap_init: At 4085C5A0 len 00002F58 (11 KiB): RAM
+I (200) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM
+I (206) spi_flash: detected chip: generic
+I (209) spi_flash: flash io: dio
+W (212) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+I (224) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (230) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (237) main_task: Started on CPU0
+I (237) main_task: Calling app_main()
+Hello world!
+This is esp32c5 chip with 1 CPU core(s), WiFi/BLE, 802.15.4 (Zigbee/Thread), silicon revision v1.0, 2MB external flash
+Minimum free heap size: 347732 bytes
+Restarting in 10 seconds...
+Restarting in 9 seconds...
+Restarting in 8 seconds...
+Restarting in 7 seconds...
+Restarting in 6 seconds...
+Restarting in 5 seconds...
+Restarting in 4 seconds...
+Restarting in 3 seconds...
+Restarting in 2 seconds...
+Restarting in 1 seconds...
+Restarting in 0 seconds...
+Restarting now.
+ESP-ROM:esp32c5-eco2-20250121
+Build:Jan 21 2025
+rst:0xc (SW_CPU),boot:0x38 (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x40800848
+SPI mode:DIO, clock div:1
+load:0x408556b0,len:0x170c
+load:0x4084bba0,len:0xd70
+load:0x4084e5a0,len:0x30a4
+entry 0x4084bbaa
+I (27) boot: ESP-IDF v5.5-dirty 2nd stage bootloader
+I (28) boot: compile time Dec  2 2026 12:08:53
+I (29) boot: chip revision: v1.0
+I (29) boot: efuse block revision: v0.3
+I (32) boot.esp32c5: SPI Speed      : 80MHz
+I (35) boot.esp32c5: SPI Mode       : DIO
+I (39) boot.esp32c5: SPI Flash Size : 2MB
+I (43) boot: Enabling RNG early entropy source...
+I (47) boot: Partition Table:
+I (50) boot: ## Label            Usage          Type ST Offset   Length
+I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (69) boot:  2 factory          factory app      00 00 00010000 00100000
+I (76) boot: End of partition table
+I (79) esp_image: segment 0: paddr=00010020 vaddr=42020020 size=072d4h ( 29396) map
+I (94) esp_image: segment 1: paddr=000172fc vaddr=40800000 size=08d1ch ( 36124) load
+I (104) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=13154h ( 78164) map
+I (121) esp_image: segment 3: paddr=0003317c vaddr=40808d1c size=00fdch (  4060) load
+I (123) esp_image: segment 4: paddr=00034160 vaddr=40809d00 size=0149ch (  5276) load
+I (130) boot: Loaded app from partition at offset 0x10000
+I (131) boot: Disabling RNG early entropy source...
+I (146) cpu_start: Unicore app
+W (155) clk: esp_perip_clk_init() has not been implemented yet
+I (160) cpu_start: Pro cpu start user code
+I (161) cpu_start: cpu freq: 240000000 Hz
+I (161) app_init: Application information:
+I (161) app_init: Project name:     hello_world
+I (165) app_init: App version:      1
+I (168) app_init: Compile time:     Dec  2 2026 12:06:48
+I (173) app_init: ELF file SHA256:  66fd8a139...
+I (178) app_init: ESP-IDF:          v5.5-dirty
+I (182) efuse_init: Min chip rev:     v1.0
+I (186) efuse_init: Max chip rev:     v1.99 
+I (190) efuse_init: Chip rev:         v1.0
+I (193) heap_init: Initializing. RAM available for dynamic allocation:
+I (200) heap_init: At 4080C050 len 00050550 (321 KiB): RAM
+I (205) heap_init: At 4085C5A0 len 00002F58 (11 KiB): RAM
+I (210) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM
+I (216) spi_flash: detected chip: generic
+I (219) spi_flash: flash io: dio
+W (222) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+I (234) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (240) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (247) main_task: Started on CPU0
+I (247) main_task: Calling app_main()
+Hello world!
+This is esp32c5 chip with 1 CPU core(s), WiFi/BLE, 802.15.4 (Zigbee/Thread), silicon revision v1.0, 2MB external flash
+Minimum free heap size: 347732 bytes
+Restarting in 10 seconds...

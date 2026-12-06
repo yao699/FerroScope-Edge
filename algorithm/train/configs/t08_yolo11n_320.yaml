@@ -1,0 +1,41 @@
+# T08 v1 baseline: YOLO11n @ 320, RTX 4060 Laptop 8 GiB.
+# Data: T07 v1 68 images / 38 boxes / 30 good, split train 47 / val 14 / test 7.
+# BASELINE ONLY: stain has 8 images, all trigger=false, no sample_id.
+model: algorithm/train/weights/yolo11n.pt
+data: algorithm/artifacts/t08_dataset/data.yaml
+epochs: 300
+imgsz: 320
+batch: 16
+workers: 0
+device: "0"
+seed: 20261124
+deterministic: true
+amp: true
+patience: 60
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+weight_decay: 0.0005
+warmup_epochs: 3.0
+cos_lr: true
+close_mosaic: 20
+mosaic: 1.0
+scale: 0.5
+translate: 0.1
+fliplr: 0.5
+flipud: 0.0
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+degrees: 0.0
+shear: 0.0
+perspective: 0.0
+cache: false
+plots: true
+save: true
+save_period: -1
+project: algorithm/train/runs
+name: t08_yolo11n_320_e300
+exist_ok: true
+verbose: true
+val: true

@@ -1,0 +1,21 @@
+# T13 v4 scratch 全幅 10 帧板端测试
+
+- 日期：2026-12-02
+- 板卡：01Studio CanMV-K230-LP4-V3.0，COM16
+- 模型：`/sdcard/kpu_pipeline/models/t08_full_v4_320_uint8.kmodel`
+  - 3,069,096 B
+  - SHA-256 `09F509D4DDE8E5DA604CFDFFF0D2CEEFE8FCAEBB28D8E1C7E43D1E53C0A5263`
+- 触发：`software_bench`
+- 样件：划痕样件，用户放置
+- 输入：全幅 640×480 RGB888（remote `t13_pipeline.py` 已从 400×300 改为 640×480）
+- 结果：10/10 `status=ok`，每帧均有检测，**全部 label=crack，0 个 scratch**
+  - 每帧框数：3, 3, 2, 2, 4, 1, 3, 2, 2, 2
+  - 合计 24 个 crack 框；score 约 0.26–0.48
+- 对照：把其中一帧 `v4_scratch_full_01.jpg` 在 PC 上用 v4 float `best.pt` 推理：
+  - imgsz 320 / conf 0.25：0 框
+  - imgsz 640 / conf 0.01：1 个 scratch，score 0.0232
+  - 与板端“3 个 crack、0.4”不一致，说明板端量化模型或预处理与 PC 不一致，不能把板端结果当模型精度结论。
+- 时间：每帧 total 2046–2062 ms；stop 988–991 ms；load 736–742 ms；inference 19 ms
+- 原始控制台：`docs/k230/evidence/t13_v4_scratch_full_10frames_console.txt`
+- 图像：`docs/k230/evidence/v4_scratch_full_01.jpg`
+- 结论：v4 good 0/10；scratch 全判 crack；板端与 PC 不一致，需先修板端预处理/量化或确认样件画面，再谈四类精度。

@@ -1,0 +1,2095 @@
+{
+  "root": "k230/datasets/raw",
+  "items": [
+    {
+      "path": "k230/datasets/raw/scratch/scratch_001.png",
+      "class": "scratch",
+      "name": "scratch_001.png",
+      "mean": [
+        78.0,
+        101.1,
+        107.9
+      ],
+      "std": [
+        51.0,
+        56.4,
+        58.3
+      ],
+      "lap_var": 664.73,
+      "red_frac": 0.0,
+      "dark_frac": 0.1496,
+      "bright_frac": 0.0203
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_002.png",
+      "class": "scratch",
+      "name": "scratch_002.png",
+      "mean": [
+        83.5,
+        108.5,
+        119.0
+      ],
+      "std": [
+        48.8,
+        52.0,
+        50.5
+      ],
+      "lap_var": 905.87,
+      "red_frac": 0.0,
+      "dark_frac": 0.085,
+      "bright_frac": 0.0198
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_003.png",
+      "class": "scratch",
+      "name": "scratch_003.png",
+      "mean": [
+        84.9,
+        111.5,
+        121.3
+      ],
+      "std": [
+        52.2,
+        57.8,
+        57.0
+      ],
+      "lap_var": 808.7,
+      "red_frac": 0.0,
+      "dark_frac": 0.0753,
+      "bright_frac": 0.0464
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_004.png",
+      "class": "scratch",
+      "name": "scratch_004.png",
+      "mean": [
+        78.4,
+        104.6,
+        111.3
+      ],
+      "std": [
+        58.9,
+        64.3,
+        65.1
+      ],
+      "lap_var": 794.84,
+      "red_frac": 0.0,
+      "dark_frac": 0.1428,
+      "bright_frac": 0.0718
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_005.png",
+      "class": "scratch",
+      "name": "scratch_005.png",
+      "mean": [
+        74.0,
+        98.0,
+        108.1
+      ],
+      "std": [
+        53.1,
+        59.3,
+        59.4
+      ],
+      "lap_var": 814.02,
+      "red_frac": 0.0,
+      "dark_frac": 0.1602,
+      "bright_frac": 0.0362
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_006.png",
+      "class": "scratch",
+      "name": "scratch_006.png",
+      "mean": [
+        76.5,
+        103.7,
+        117.1
+      ],
+      "std": [
+        52.3,
+        58.2,
+        59.1
+      ],
+      "lap_var": 658.92,
+      "red_frac": 0.0,
+      "dark_frac": 0.1443,
+      "bright_frac": 0.0179
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_007.png",
+      "class": "scratch",
+      "name": "scratch_007.png",
+      "mean": [
+        73.5,
+        99.8,
+        108.7
+      ],
+      "std": [
+        57.2,
+        63.3,
+        64.2
+      ],
+      "lap_var": 520.05,
+      "red_frac": 0.0,
+      "dark_frac": 0.1815,
+      "bright_frac": 0.0449
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_008.png",
+      "class": "scratch",
+      "name": "scratch_008.png",
+      "mean": [
+        74.7,
+        100.0,
+        108.6
+      ],
+      "std": [
+        59.7,
+        65.8,
+        65.5
+      ],
+      "lap_var": 607.75,
+      "red_frac": 0.0,
+      "dark_frac": 0.1918,
+      "bright_frac": 0.0672
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_009.png",
+      "class": "scratch",
+      "name": "scratch_009.png",
+      "mean": [
+        76.7,
+        98.3,
+        108.9
+      ],
+      "std": [
+        57.7,
+        61.9,
+        60.7
+      ],
+      "lap_var": 608.88,
+      "red_frac": 0.0,
+      "dark_frac": 0.1774,
+      "bright_frac": 0.031
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_010.png",
+      "class": "scratch",
+      "name": "scratch_010.png",
+      "mean": [
+        77.7,
+        97.6,
+        105.0
+      ],
+      "std": [
+        57.6,
+        63.1,
+        64.2
+      ],
+      "lap_var": 420.95,
+      "red_frac": 0.000251,
+      "dark_frac": 0.2014,
+      "bright_frac": 0.0334
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_001.png",
+      "class": "scratch_good",
+      "name": "good_001.png",
+      "mean": [
+        67.5,
+        95.3,
+        102.4
+      ],
+      "std": [
+        62.8,
+        68.6,
+        69.8
+      ],
+      "lap_var": 451.67,
+      "red_frac": 0.0,
+      "dark_frac": 0.3024,
+      "bright_frac": 0.0641
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_002.png",
+      "class": "scratch_good",
+      "name": "good_002.png",
+      "mean": [
+        66.1,
+        87.2,
+        95.3
+      ],
+      "std": [
+        67.6,
+        76.0,
+        75.6
+      ],
+      "lap_var": 352.53,
+      "red_frac": 0.0,
+      "dark_frac": 0.3652,
+      "bright_frac": 0.0896
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_003.png",
+      "class": "scratch_good",
+      "name": "good_003.png",
+      "mean": [
+        65.2,
+        87.6,
+        93.2
+      ],
+      "std": [
+        66.3,
+        74.2,
+        74.6
+      ],
+      "lap_var": 370.08,
+      "red_frac": 0.0,
+      "dark_frac": 0.3547,
+      "bright_frac": 0.0791
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_004.png",
+      "class": "scratch_good",
+      "name": "good_004.png",
+      "mean": [
+        72.5,
+        97.9,
+        106.3
+      ],
+      "std": [
+        58.1,
+        65.8,
+        66.2
+      ],
+      "lap_var": 651.83,
+      "red_frac": 0.0,
+      "dark_frac": 0.2255,
+      "bright_frac": 0.0403
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_005.png",
+      "class": "scratch_good",
+      "name": "good_005.png",
+      "mean": [
+        76.8,
+        103.3,
+        112.6
+      ],
+      "std": [
+        58.1,
+        64.6,
+        63.7
+      ],
+      "lap_var": 732.18,
+      "red_frac": 0.0,
+      "dark_frac": 0.1809,
+      "bright_frac": 0.0378
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_006.png",
+      "class": "scratch_good",
+      "name": "good_006.png",
+      "mean": [
+        67.3,
+        93.4,
+        101.1
+      ],
+      "std": [
+        62.6,
+        70.5,
+        71.2
+      ],
+      "lap_var": 629.42,
+      "red_frac": 4.6e-05,
+      "dark_frac": 0.3264,
+      "bright_frac": 0.051
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_007.png",
+      "class": "scratch_good",
+      "name": "good_007.png",
+      "mean": [
+        67.7,
+        95.5,
+        100.9
+      ],
+      "std": [
+        62.6,
+        66.9,
+        67.5
+      ],
+      "lap_var": 712.42,
+      "red_frac": 0.0,
+      "dark_frac": 0.2892,
+      "bright_frac": 0.0611
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_008.png",
+      "class": "scratch_good",
+      "name": "good_008.png",
+      "mean": [
+        65.1,
+        90.3,
+        97.1
+      ],
+      "std": [
+        61.3,
+        67.3,
+        66.5
+      ],
+      "lap_var": 619.39,
+      "red_frac": 0.0,
+      "dark_frac": 0.311,
+      "bright_frac": 0.062
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_009.png",
+      "class": "scratch_good",
+      "name": "good_009.png",
+      "mean": [
+        67.0,
+        92.7,
+        98.8
+      ],
+      "std": [
+        59.5,
+        67.4,
+        68.5
+      ],
+      "lap_var": 672.2,
+      "red_frac": 0.0,
+      "dark_frac": 0.3243,
+      "bright_frac": 0.0429
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_010.png",
+      "class": "scratch_good",
+      "name": "good_010.png",
+      "mean": [
+        73.2,
+        101.5,
+        110.5
+      ],
+      "std": [
+        57.8,
+        62.2,
+        61.9
+      ],
+      "lap_var": 634.39,
+      "red_frac": 0.0,
+      "dark_frac": 0.2095,
+      "bright_frac": 0.0323
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_001.png",
+      "class": "dent",
+      "name": "dent_001.png",
+      "mean": [
+        62.1,
+        80.2,
+        86.5
+      ],
+      "std": [
+        74.0,
+        77.0,
+        73.6
+      ],
+      "lap_var": 345.39,
+      "red_frac": 0.0,
+      "dark_frac": 0.4534,
+      "bright_frac": 0.1
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_002.png",
+      "class": "dent",
+      "name": "dent_002.png",
+      "mean": [
+        62.1,
+        79.4,
+        83.9
+      ],
+      "std": [
+        74.2,
+        75.0,
+        70.3
+      ],
+      "lap_var": 222.9,
+      "red_frac": 0.0,
+      "dark_frac": 0.4469,
+      "bright_frac": 0.1036
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_003.png",
+      "class": "dent",
+      "name": "dent_003.png",
+      "mean": [
+        61.0,
+        78.3,
+        80.7
+      ],
+      "std": [
+        75.1,
+        74.7,
+        70.2
+      ],
+      "lap_var": 185.28,
+      "red_frac": 0.0,
+      "dark_frac": 0.4842,
+      "bright_frac": 0.1032
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_004.png",
+      "class": "dent",
+      "name": "dent_004.png",
+      "mean": [
+        65.3,
+        82.7,
+        86.4
+      ],
+      "std": [
+        71.7,
+        72.2,
+        67.7
+      ],
+      "lap_var": 235.73,
+      "red_frac": 0.0,
+      "dark_frac": 0.4131,
+      "bright_frac": 0.0808
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_005.png",
+      "class": "dent",
+      "name": "dent_005.png",
+      "mean": [
+        62.9,
+        81.7,
+        87.4
+      ],
+      "std": [
+        74.1,
+        73.7,
+        69.3
+      ],
+      "lap_var": 210.22,
+      "red_frac": 0.0,
+      "dark_frac": 0.4373,
+      "bright_frac": 0.0973
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_006.png",
+      "class": "dent",
+      "name": "dent_006.png",
+      "mean": [
+        70.1,
+        89.8,
+        109.6
+      ],
+      "std": [
+        59.8,
+        60.2,
+        57.4
+      ],
+      "lap_var": 234.64,
+      "red_frac": 0.0,
+      "dark_frac": 0.2289,
+      "bright_frac": 0.038
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_007.png",
+      "class": "dent",
+      "name": "dent_007.png",
+      "mean": [
+        73.8,
+        94.6,
+        105.9
+      ],
+      "std": [
+        56.4,
+        56.2,
+        53.8
+      ],
+      "lap_var": 291.38,
+      "red_frac": 0.0,
+      "dark_frac": 0.1607,
+      "bright_frac": 0.0385
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_008.png",
+      "class": "dent",
+      "name": "dent_008.png",
+      "mean": [
+        67.9,
+        85.3,
+        94.7
+      ],
+      "std": [
+        65.0,
+        64.5,
+        62.1
+      ],
+      "lap_var": 151.25,
+      "red_frac": 0.0,
+      "dark_frac": 0.3124,
+      "bright_frac": 0.0529
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_009.png",
+      "class": "dent",
+      "name": "dent_009.png",
+      "mean": [
+        62.2,
+        83.5,
+        93.1
+      ],
+      "std": [
+        63.0,
+        64.1,
+        61.9
+      ],
+      "lap_var": 377.65,
+      "red_frac": 0.0,
+      "dark_frac": 0.4279,
+      "bright_frac": 0.0382
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_010.png",
+      "class": "dent",
+      "name": "dent_010.png",
+      "mean": [
+        74.4,
+        95.7,
+        106.5
+      ],
+      "std": [
+        58.4,
+        58.7,
+        55.5
+      ],
+      "lap_var": 390.36,
+      "red_frac": 0.0,
+      "dark_frac": 0.1717,
+      "bright_frac": 0.0342
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_001.png",
+      "class": "dent_good",
+      "name": "dent_001.png",
+      "mean": [
+        57.6,
+        74.0,
+        80.1
+      ],
+      "std": [
+        78.3,
+        80.2,
+        76.8
+      ],
+      "lap_var": 495.09,
+      "red_frac": 0.0,
+      "dark_frac": 0.5095,
+      "bright_frac": 0.1379
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_002.png",
+      "class": "dent_good",
+      "name": "dent_002.png",
+      "mean": [
+        56.2,
+        74.6,
+        78.6
+      ],
+      "std": [
+        73.7,
+        75.8,
+        72.4
+      ],
+      "lap_var": 289.71,
+      "red_frac": 0.0,
+      "dark_frac": 0.4813,
+      "bright_frac": 0.1122
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_003.png",
+      "class": "dent_good",
+      "name": "dent_003.png",
+      "mean": [
+        60.3,
+        76.6,
+        80.9
+      ],
+      "std": [
+        74.8,
+        78.0,
+        75.5
+      ],
+      "lap_var": 526.58,
+      "red_frac": 0.0,
+      "dark_frac": 0.4604,
+      "bright_frac": 0.1206
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_004.png",
+      "class": "dent_good",
+      "name": "dent_004.png",
+      "mean": [
+        80.0,
+        99.7,
+        106.0
+      ],
+      "std": [
+        54.7,
+        54.1,
+        50.7
+      ],
+      "lap_var": 560.59,
+      "red_frac": 3e-06,
+      "dark_frac": 0.1749,
+      "bright_frac": 0.0064
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_005.png",
+      "class": "dent_good",
+      "name": "dent_005.png",
+      "mean": [
+        69.8,
+        90.7,
+        96.9
+      ],
+      "std": [
+        67.7,
+        67.6,
+        63.5
+      ],
+      "lap_var": 488.09,
+      "red_frac": 0.0,
+      "dark_frac": 0.2824,
+      "bright_frac": 0.0697
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_006.png",
+      "class": "dent_good",
+      "name": "dent_006.png",
+      "mean": [
+        71.5,
+        94.7,
+        114.7
+      ],
+      "std": [
+        54.6,
+        47.9,
+        38.2
+      ],
+      "lap_var": 96.74,
+      "red_frac": 0.0,
+      "dark_frac": 0.0011,
+      "bright_frac": 0.0104
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_007.png",
+      "class": "dent_good",
+      "name": "dent_007.png",
+      "mean": [
+        77.8,
+        99.4,
+        103.8
+      ],
+      "std": [
+        54.7,
+        55.5,
+        52.9
+      ],
+      "lap_var": 662.73,
+      "red_frac": 0.0,
+      "dark_frac": 0.1524,
+      "bright_frac": 0.0405
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_008.png",
+      "class": "dent_good",
+      "name": "dent_008.png",
+      "mean": [
+        79.3,
+        101.5,
+        105.9
+      ],
+      "std": [
+        50.7,
+        50.1,
+        48.4
+      ],
+      "lap_var": 564.48,
+      "red_frac": 0.0,
+      "dark_frac": 0.1297,
+      "bright_frac": 0.0229
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_009.png",
+      "class": "dent_good",
+      "name": "dent_009.png",
+      "mean": [
+        66.4,
+        89.2,
+        95.5
+      ],
+      "std": [
+        59.5,
+        60.0,
+        57.6
+      ],
+      "lap_var": 1071.25,
+      "red_frac": 0.0,
+      "dark_frac": 0.2597,
+      "bright_frac": 0.0503
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_010.png",
+      "class": "dent_good",
+      "name": "dent_010.png",
+      "mean": [
+        72.4,
+        95.0,
+        104.2
+      ],
+      "std": [
+        57.6,
+        56.3,
+        52.5
+      ],
+      "lap_var": 599.14,
+      "red_frac": 0.0,
+      "dark_frac": 0.1481,
+      "bright_frac": 0.055
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_001.png",
+      "class": "crack",
+      "name": "crack_001.png",
+      "mean": [
+        74.6,
+        97.9,
+        104.6
+      ],
+      "std": [
+        63.0,
+        66.6,
+        66.1
+      ],
+      "lap_var": 860.49,
+      "red_frac": 0.0,
+      "dark_frac": 0.2152,
+      "bright_frac": 0.0841
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_002.png",
+      "class": "crack",
+      "name": "crack_002.png",
+      "mean": [
+        71.6,
+        96.3,
+        101.0
+      ],
+      "std": [
+        64.1,
+        71.4,
+        72.7
+      ],
+      "lap_var": 727.33,
+      "red_frac": 0.0,
+      "dark_frac": 0.3005,
+      "bright_frac": 0.0612
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_003.png",
+      "class": "crack",
+      "name": "crack_003.png",
+      "mean": [
+        86.6,
+        106.7,
+        113.3
+      ],
+      "std": [
+        53.6,
+        52.6,
+        50.1
+      ],
+      "lap_var": 1099.4,
+      "red_frac": 0.0,
+      "dark_frac": 0.1076,
+      "bright_frac": 0.0277
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_004.png",
+      "class": "crack",
+      "name": "crack_004.png",
+      "mean": [
+        68.9,
+        90.0,
+        97.0
+      ],
+      "std": [
+        65.4,
+        68.6,
+        68.1
+      ],
+      "lap_var": 565.46,
+      "red_frac": 0.0,
+      "dark_frac": 0.2899,
+      "bright_frac": 0.0832
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_005.png",
+      "class": "crack",
+      "name": "crack_005.png",
+      "mean": [
+        68.0,
+        88.7,
+        94.6
+      ],
+      "std": [
+        62.6,
+        68.6,
+        69.8
+      ],
+      "lap_var": 764.13,
+      "red_frac": 0.0,
+      "dark_frac": 0.3049,
+      "bright_frac": 0.0677
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_006.png",
+      "class": "crack",
+      "name": "crack_006.png",
+      "mean": [
+        81.2,
+        105.1,
+        114.9
+      ],
+      "std": [
+        56.2,
+        58.4,
+        58.5
+      ],
+      "lap_var": 1345.48,
+      "red_frac": 0.0,
+      "dark_frac": 0.1159,
+      "bright_frac": 0.048
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_007.png",
+      "class": "crack",
+      "name": "crack_007.png",
+      "mean": [
+        74.5,
+        99.7,
+        111.2
+      ],
+      "std": [
+        57.8,
+        61.2,
+        60.7
+      ],
+      "lap_var": 1217.49,
+      "red_frac": 0.0,
+      "dark_frac": 0.1632,
+      "bright_frac": 0.062
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_008.png",
+      "class": "crack",
+      "name": "crack_008.png",
+      "mean": [
+        62.5,
+        80.6,
+        87.8
+      ],
+      "std": [
+        71.5,
+        74.4,
+        75.2
+      ],
+      "lap_var": 453.1,
+      "red_frac": 0.0,
+      "dark_frac": 0.4248,
+      "bright_frac": 0.099
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_009.png",
+      "class": "crack",
+      "name": "crack_009.png",
+      "mean": [
+        79.8,
+        104.7,
+        114.2
+      ],
+      "std": [
+        53.5,
+        52.4,
+        52.3
+      ],
+      "lap_var": 1274.6,
+      "red_frac": 0.0,
+      "dark_frac": 0.1025,
+      "bright_frac": 0.0449
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_010.png",
+      "class": "crack",
+      "name": "crack_010.png",
+      "mean": [
+        62.7,
+        85.0,
+        94.0
+      ],
+      "std": [
+        73.0,
+        73.6,
+        73.8
+      ],
+      "lap_var": 740.35,
+      "red_frac": 0.0,
+      "dark_frac": 0.4205,
+      "bright_frac": 0.1005
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_001.png",
+      "class": "crack_good",
+      "name": "crack_001.png",
+      "mean": [
+        70.3,
+        98.8,
+        104.1
+      ],
+      "std": [
+        60.9,
+        64.7,
+        66.0
+      ],
+      "lap_var": 718.87,
+      "red_frac": 0.0,
+      "dark_frac": 0.2745,
+      "bright_frac": 0.0435
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_002.png",
+      "class": "crack_good",
+      "name": "crack_002.png",
+      "mean": [
+        75.6,
+        96.2,
+        100.8
+      ],
+      "std": [
+        64.2,
+        67.2,
+        64.8
+      ],
+      "lap_var": 744.9,
+      "red_frac": 0.000365,
+      "dark_frac": 0.2416,
+      "bright_frac": 0.0489
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_003.png",
+      "class": "crack_good",
+      "name": "crack_003.png",
+      "mean": [
+        72.0,
+        97.6,
+        104.0
+      ],
+      "std": [
+        61.4,
+        66.6,
+        64.8
+      ],
+      "lap_var": 860.81,
+      "red_frac": 2e-05,
+      "dark_frac": 0.2613,
+      "bright_frac": 0.0375
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_004.png",
+      "class": "crack_good",
+      "name": "crack_004.png",
+      "mean": [
+        63.0,
+        86.2,
+        91.3
+      ],
+      "std": [
+        66.2,
+        73.9,
+        74.4
+      ],
+      "lap_var": 428.3,
+      "red_frac": 0.0,
+      "dark_frac": 0.4162,
+      "bright_frac": 0.0726
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_005.png",
+      "class": "crack_good",
+      "name": "crack_005.png",
+      "mean": [
+        69.6,
+        91.7,
+        95.6
+      ],
+      "std": [
+        58.2,
+        63.3,
+        62.6
+      ],
+      "lap_var": 744.25,
+      "red_frac": 0.0,
+      "dark_frac": 0.2655,
+      "bright_frac": 0.0476
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_006.png",
+      "class": "crack_good",
+      "name": "crack_006.png",
+      "mean": [
+        69.3,
+        94.0,
+        98.9
+      ],
+      "std": [
+        60.9,
+        66.2,
+        64.7
+      ],
+      "lap_var": 708.21,
+      "red_frac": 0.0,
+      "dark_frac": 0.2617,
+      "bright_frac": 0.0575
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_007.png",
+      "class": "crack_good",
+      "name": "crack_007.png",
+      "mean": [
+        76.4,
+        99.4,
+        103.1
+      ],
+      "std": [
+        60.7,
+        66.2,
+        65.1
+      ],
+      "lap_var": 882.91,
+      "red_frac": 0.000212,
+      "dark_frac": 0.2333,
+      "bright_frac": 0.0488
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_008.png",
+      "class": "crack_good",
+      "name": "crack_008.png",
+      "mean": [
+        75.3,
+        95.5,
+        100.6
+      ],
+      "std": [
+        58.3,
+        57.4,
+        54.4
+      ],
+      "lap_var": 840.6,
+      "red_frac": 0.00029,
+      "dark_frac": 0.1959,
+      "bright_frac": 0.0397
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_009.png",
+      "class": "crack_good",
+      "name": "crack_009.png",
+      "mean": [
+        82.4,
+        104.3,
+        113.3
+      ],
+      "std": [
+        48.3,
+        46.0,
+        42.5
+      ],
+      "lap_var": 862.23,
+      "red_frac": 0.0,
+      "dark_frac": 0.0543,
+      "bright_frac": 0.018
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_010.png",
+      "class": "crack_good",
+      "name": "crack_010.png",
+      "mean": [
+        82.4,
+        100.9,
+        106.1
+      ],
+      "std": [
+        52.0,
+        51.0,
+        49.5
+      ],
+      "lap_var": 778.17,
+      "red_frac": 0.0,
+      "dark_frac": 0.1248,
+      "bright_frac": 0.0293
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_001.png",
+      "class": "stain",
+      "name": "stain_001.png",
+      "mean": [
+        76.4,
+        91.6,
+        104.7
+      ],
+      "std": [
+        68.5,
+        68.9,
+        65.5
+      ],
+      "lap_var": 781.65,
+      "red_frac": 0.0,
+      "dark_frac": 0.2702,
+      "bright_frac": 0.068
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_002.png",
+      "class": "stain",
+      "name": "stain_002.png",
+      "mean": [
+        73.7,
+        95.4,
+        122.0
+      ],
+      "std": [
+        65.0,
+        61.6,
+        56.7
+      ],
+      "lap_var": 817.53,
+      "red_frac": 1.6e-05,
+      "dark_frac": 0.1693,
+      "bright_frac": 0.0397
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_003.png",
+      "class": "stain",
+      "name": "stain_003.png",
+      "mean": [
+        81.2,
+        97.9,
+        106.7
+      ],
+      "std": [
+        66.3,
+        65.0,
+        59.2
+      ],
+      "lap_var": 903.25,
+      "red_frac": 0.0,
+      "dark_frac": 0.2319,
+      "bright_frac": 0.0144
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_004.png",
+      "class": "stain",
+      "name": "stain_004.png",
+      "mean": [
+        82.5,
+        103.2,
+        118.6
+      ],
+      "std": [
+        53.1,
+        48.1,
+        42.6
+      ],
+      "lap_var": 1222.36,
+      "red_frac": 0.0,
+      "dark_frac": 0.0992,
+      "bright_frac": 0.0009
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_005.png",
+      "class": "stain",
+      "name": "stain_005.png",
+      "mean": [
+        82.1,
+        98.5,
+        111.3
+      ],
+      "std": [
+        59.0,
+        51.0,
+        43.0
+      ],
+      "lap_var": 1447.89,
+      "red_frac": 0.000273,
+      "dark_frac": 0.1095,
+      "bright_frac": 0.035
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_006.png",
+      "class": "stain",
+      "name": "stain_006.png",
+      "mean": [
+        80.8,
+        103.8,
+        109.5
+      ],
+      "std": [
+        57.5,
+        65.0,
+        65.6
+      ],
+      "lap_var": 753.59,
+      "red_frac": 0.0,
+      "dark_frac": 0.1871,
+      "bright_frac": 0.0526
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_007.png",
+      "class": "stain",
+      "name": "stain_007.png",
+      "mean": [
+        82.2,
+        104.2,
+        109.9
+      ],
+      "std": [
+        52.4,
+        57.0,
+        60.4
+      ],
+      "lap_var": 1199.88,
+      "red_frac": 0.0,
+      "dark_frac": 0.1864,
+      "bright_frac": 0.0196
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_008.png",
+      "class": "stain",
+      "name": "stain_008.png",
+      "mean": [
+        82.2,
+        105.9,
+        114.1
+      ],
+      "std": [
+        49.2,
+        50.2,
+        48.8
+      ],
+      "lap_var": 1087.04,
+      "red_frac": 0.0,
+      "dark_frac": 0.0993,
+      "bright_frac": 0.0131
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_009.png",
+      "class": "stain",
+      "name": "stain_009.png",
+      "mean": [
+        76.4,
+        91.6,
+        104.7
+      ],
+      "std": [
+        68.5,
+        68.9,
+        65.5
+      ],
+      "lap_var": 781.65,
+      "red_frac": 0.0,
+      "dark_frac": 0.2702,
+      "bright_frac": 0.068
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_010.png",
+      "class": "stain",
+      "name": "stain_010.png",
+      "mean": [
+        73.7,
+        95.4,
+        122.0
+      ],
+      "std": [
+        65.0,
+        61.6,
+        56.7
+      ],
+      "lap_var": 817.53,
+      "red_frac": 1.6e-05,
+      "dark_frac": 0.1693,
+      "bright_frac": 0.0397
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_001.png",
+      "class": "stain_good",
+      "name": "crack_001.png",
+      "mean": [
+        70.3,
+        98.8,
+        104.1
+      ],
+      "std": [
+        60.9,
+        64.7,
+        66.0
+      ],
+      "lap_var": 718.87,
+      "red_frac": 0.0,
+      "dark_frac": 0.2745,
+      "bright_frac": 0.0435
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_002.png",
+      "class": "stain_good",
+      "name": "crack_002.png",
+      "mean": [
+        75.6,
+        96.2,
+        100.8
+      ],
+      "std": [
+        64.2,
+        67.2,
+        64.8
+      ],
+      "lap_var": 744.9,
+      "red_frac": 0.000365,
+      "dark_frac": 0.2416,
+      "bright_frac": 0.0489
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_003.png",
+      "class": "stain_good",
+      "name": "crack_003.png",
+      "mean": [
+        72.0,
+        97.6,
+        104.0
+      ],
+      "std": [
+        61.4,
+        66.6,
+        64.8
+      ],
+      "lap_var": 860.81,
+      "red_frac": 2e-05,
+      "dark_frac": 0.2613,
+      "bright_frac": 0.0375
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_004.png",
+      "class": "stain_good",
+      "name": "crack_004.png",
+      "mean": [
+        63.0,
+        86.2,
+        91.3
+      ],
+      "std": [
+        66.2,
+        73.9,
+        74.4
+      ],
+      "lap_var": 428.3,
+      "red_frac": 0.0,
+      "dark_frac": 0.4162,
+      "bright_frac": 0.0726
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_005.png",
+      "class": "stain_good",
+      "name": "crack_005.png",
+      "mean": [
+        69.6,
+        91.7,
+        95.6
+      ],
+      "std": [
+        58.2,
+        63.3,
+        62.6
+      ],
+      "lap_var": 744.25,
+      "red_frac": 0.0,
+      "dark_frac": 0.2655,
+      "bright_frac": 0.0476
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_006.png",
+      "class": "stain_good",
+      "name": "crack_006.png",
+      "mean": [
+        69.3,
+        94.0,
+        98.9
+      ],
+      "std": [
+        60.9,
+        66.2,
+        64.7
+      ],
+      "lap_var": 708.21,
+      "red_frac": 0.0,
+      "dark_frac": 0.2617,
+      "bright_frac": 0.0575
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_007.png",
+      "class": "stain_good",
+      "name": "crack_007.png",
+      "mean": [
+        76.4,
+        99.4,
+        103.1
+      ],
+      "std": [
+        60.7,
+        66.2,
+        65.1
+      ],
+      "lap_var": 882.91,
+      "red_frac": 0.000212,
+      "dark_frac": 0.2333,
+      "bright_frac": 0.0488
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_008.png",
+      "class": "stain_good",
+      "name": "crack_008.png",
+      "mean": [
+        75.3,
+        95.5,
+        100.6
+      ],
+      "std": [
+        58.3,
+        57.4,
+        54.4
+      ],
+      "lap_var": 840.6,
+      "red_frac": 0.00029,
+      "dark_frac": 0.1959,
+      "bright_frac": 0.0397
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_009.png",
+      "class": "stain_good",
+      "name": "crack_009.png",
+      "mean": [
+        82.4,
+        104.3,
+        113.3
+      ],
+      "std": [
+        48.3,
+        46.0,
+        42.5
+      ],
+      "lap_var": 862.23,
+      "red_frac": 0.0,
+      "dark_frac": 0.0543,
+      "bright_frac": 0.018
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_010.png",
+      "class": "stain_good",
+      "name": "crack_010.png",
+      "mean": [
+        82.4,
+        100.9,
+        106.1
+      ],
+      "std": [
+        52.0,
+        51.0,
+        49.5
+      ],
+      "lap_var": 778.17,
+      "red_frac": 0.0,
+      "dark_frac": 0.1248,
+      "bright_frac": 0.0293
+    },
+    {
+      "path": "k230/datasets/raw/good/good_crack_001.png",
+      "class": "good",
+      "name": "good_crack_001.png",
+      "mean": [
+        70.3,
+        98.8,
+        104.1
+      ],
+      "std": [
+        60.9,
+        64.7,
+        66.0
+      ],
+      "lap_var": 718.87,
+      "red_frac": 0.0,
+      "dark_frac": 0.2745,
+      "bright_frac": 0.0435
+    },
+    {
+      "path": "k230/datasets/raw/good/good_crack_002.png",
+      "class": "good",
+      "name": "good_crack_002.png",
+      "mean": [
+        75.6,
+        96.2,
+        100.8
+      ],
+      "std": [
+        64.2,
+        67.2,
+        64.8
+      ],
+      "lap_var": 744.9,
+      "red_frac": 0.000365,
+      "dark_frac": 0.2416,
+      "bright_frac": 0.0489
+    },
+    {
+      "path": "k230/datasets/raw/good/good_crack_003.png",
+      "class": "good",
+      "name": "good_crack_003.png",
+      "mean": [
+        72.0,
+        97.6,
+        104.0
+      ],
+      "std": [
+        61.4,
+        66.6,
+        64.8
+      ],
+      "lap_var": 860.81,
+      "red_frac": 2e-05,
+      "dark_frac": 0.2613,
+      "bright_frac": 0.0375
+    },
+    {
+      "path": "k230/datasets/raw/good/good_crack_004.png",
+      "class": "good",
+      "name": "good_crack_004.png",
+      "mean": [
+        63.0,
+        86.2,
+        91.3
+      ],
+      "std": [
+        66.2,
+        73.9,
+        74.4
+      ],
+      "lap_var": 428.3,
+      "red_frac": 0.0,
+      "dark_frac": 0.4162,
+      "bright_frac": 0.0726
+    },
+    {
+      "path": "k230/datasets/raw/good/good_crack_005.png",
+      "class": "good",
+      "name": "good_crack_005.png",
+      "mean": [
+        69.6,
+        91.7,
+        95.6
+      ],
+      "std": [
+        58.2,
+        63.3,
+        62.6
+      ],
+      "lap_var": 744.25,
+      "red_frac": 0.0,
+      "dark_frac": 0.2655,
+      "bright_frac": 0.0476
+    },
+    {
+      "path": "k230/datasets/raw/good/good_crack_006.png",
+      "class": "good",
+      "name": "good_crack_006.png",
+      "mean": [
+        69.3,
+        94.0,
+        98.9
+      ],
+      "std": [
+        60.9,
+        66.2,
+        64.7
+      ],
+      "lap_var": 708.21,
+      "red_frac": 0.0,
+      "dark_frac": 0.2617,
+      "bright_frac": 0.0575
+    },
+    {
+      "path": "k230/datasets/raw/good/good_crack_007.png",
+      "class": "good",
+      "name": "good_crack_007.png",
+      "mean": [
+        76.4,
+        99.4,
+        103.1
+      ],
+      "std": [
+        60.7,
+        66.2,
+        65.1
+      ],
+      "lap_var": 882.91,
+      "red_frac": 0.000212,
+      "dark_frac": 0.2333,
+      "bright_frac": 0.0488
+    },
+    {
+      "path": "k230/datasets/raw/good/good_crack_008.png",
+      "class": "good",
+      "name": "good_crack_008.png",
+      "mean": [
+        75.3,
+        95.5,
+        100.6
+      ],
+      "std": [
+        58.3,
+        57.4,
+        54.4
+      ],
+      "lap_var": 840.6,
+      "red_frac": 0.00029,
+      "dark_frac": 0.1959,
+      "bright_frac": 0.0397
+    },
+    {
+      "path": "k230/datasets/raw/good/good_crack_009.png",
+      "class": "good",
+      "name": "good_crack_009.png",
+      "mean": [
+        82.4,
+        104.3,
+        113.3
+      ],
+      "std": [
+        48.3,
+        46.0,
+        42.5
+      ],
+      "lap_var": 862.23,
+      "red_frac": 0.0,
+      "dark_frac": 0.0543,
+      "bright_frac": 0.018
+    },
+    {
+      "path": "k230/datasets/raw/good/good_crack_010.png",
+      "class": "good",
+      "name": "good_crack_010.png",
+      "mean": [
+        82.4,
+        100.9,
+        106.1
+      ],
+      "std": [
+        52.0,
+        51.0,
+        49.5
+      ],
+      "lap_var": 778.17,
+      "red_frac": 0.0,
+      "dark_frac": 0.1248,
+      "bright_frac": 0.0293
+    },
+    {
+      "path": "k230/datasets/raw/good/good_dent_001.png",
+      "class": "good",
+      "name": "good_dent_001.png",
+      "mean": [
+        57.6,
+        74.0,
+        80.1
+      ],
+      "std": [
+        78.3,
+        80.2,
+        76.8
+      ],
+      "lap_var": 495.09,
+      "red_frac": 0.0,
+      "dark_frac": 0.5095,
+      "bright_frac": 0.1379
+    },
+    {
+      "path": "k230/datasets/raw/good/good_dent_002.png",
+      "class": "good",
+      "name": "good_dent_002.png",
+      "mean": [
+        56.2,
+        74.6,
+        78.6
+      ],
+      "std": [
+        73.7,
+        75.8,
+        72.4
+      ],
+      "lap_var": 289.71,
+      "red_frac": 0.0,
+      "dark_frac": 0.4813,
+      "bright_frac": 0.1122
+    },
+    {
+      "path": "k230/datasets/raw/good/good_dent_003.png",
+      "class": "good",
+      "name": "good_dent_003.png",
+      "mean": [
+        60.3,
+        76.6,
+        80.9
+      ],
+      "std": [
+        74.8,
+        78.0,
+        75.5
+      ],
+      "lap_var": 526.58,
+      "red_frac": 0.0,
+      "dark_frac": 0.4604,
+      "bright_frac": 0.1206
+    },
+    {
+      "path": "k230/datasets/raw/good/good_dent_004.png",
+      "class": "good",
+      "name": "good_dent_004.png",
+      "mean": [
+        80.0,
+        99.7,
+        106.0
+      ],
+      "std": [
+        54.7,
+        54.1,
+        50.7
+      ],
+      "lap_var": 560.59,
+      "red_frac": 3e-06,
+      "dark_frac": 0.1749,
+      "bright_frac": 0.0064
+    },
+    {
+      "path": "k230/datasets/raw/good/good_dent_005.png",
+      "class": "good",
+      "name": "good_dent_005.png",
+      "mean": [
+        69.8,
+        90.7,
+        96.9
+      ],
+      "std": [
+        67.7,
+        67.6,
+        63.5
+      ],
+      "lap_var": 488.09,
+      "red_frac": 0.0,
+      "dark_frac": 0.2824,
+      "bright_frac": 0.0697
+    },
+    {
+      "path": "k230/datasets/raw/good/good_dent_006.png",
+      "class": "good",
+      "name": "good_dent_006.png",
+      "mean": [
+        71.5,
+        94.7,
+        114.7
+      ],
+      "std": [
+        54.6,
+        47.9,
+        38.2
+      ],
+      "lap_var": 96.74,
+      "red_frac": 0.0,
+      "dark_frac": 0.0011,
+      "bright_frac": 0.0104
+    },
+    {
+      "path": "k230/datasets/raw/good/good_dent_007.png",
+      "class": "good",
+      "name": "good_dent_007.png",
+      "mean": [
+        77.8,
+        99.4,
+        103.8
+      ],
+      "std": [
+        54.7,
+        55.5,
+        52.9
+      ],
+      "lap_var": 662.73,
+      "red_frac": 0.0,
+      "dark_frac": 0.1524,
+      "bright_frac": 0.0405
+    },
+    {
+      "path": "k230/datasets/raw/good/good_dent_008.png",
+      "class": "good",
+      "name": "good_dent_008.png",
+      "mean": [
+        79.3,
+        101.5,
+        105.9
+      ],
+      "std": [
+        50.7,
+        50.1,
+        48.4
+      ],
+      "lap_var": 564.48,
+      "red_frac": 0.0,
+      "dark_frac": 0.1297,
+      "bright_frac": 0.0229
+    },
+    {
+      "path": "k230/datasets/raw/good/good_dent_009.png",
+      "class": "good",
+      "name": "good_dent_009.png",
+      "mean": [
+        66.4,
+        89.2,
+        95.5
+      ],
+      "std": [
+        59.5,
+        60.0,
+        57.6
+      ],
+      "lap_var": 1071.25,
+      "red_frac": 0.0,
+      "dark_frac": 0.2597,
+      "bright_frac": 0.0503
+    },
+    {
+      "path": "k230/datasets/raw/good/good_dent_010.png",
+      "class": "good",
+      "name": "good_dent_010.png",
+      "mean": [
+        72.4,
+        95.0,
+        104.2
+      ],
+      "std": [
+        57.6,
+        56.3,
+        52.5
+      ],
+      "lap_var": 599.14,
+      "red_frac": 0.0,
+      "dark_frac": 0.1481,
+      "bright_frac": 0.055
+    },
+    {
+      "path": "k230/datasets/raw/good/good_scratch_001.png",
+      "class": "good",
+      "name": "good_scratch_001.png",
+      "mean": [
+        67.5,
+        95.3,
+        102.4
+      ],
+      "std": [
+        62.8,
+        68.6,
+        69.8
+      ],
+      "lap_var": 451.67,
+      "red_frac": 0.0,
+      "dark_frac": 0.3024,
+      "bright_frac": 0.0641
+    },
+    {
+      "path": "k230/datasets/raw/good/good_scratch_002.png",
+      "class": "good",
+      "name": "good_scratch_002.png",
+      "mean": [
+        66.1,
+        87.2,
+        95.3
+      ],
+      "std": [
+        67.6,
+        76.0,
+        75.6
+      ],
+      "lap_var": 352.53,
+      "red_frac": 0.0,
+      "dark_frac": 0.3652,
+      "bright_frac": 0.0896
+    },
+    {
+      "path": "k230/datasets/raw/good/good_scratch_003.png",
+      "class": "good",
+      "name": "good_scratch_003.png",
+      "mean": [
+        65.2,
+        87.6,
+        93.2
+      ],
+      "std": [
+        66.3,
+        74.2,
+        74.6
+      ],
+      "lap_var": 370.08,
+      "red_frac": 0.0,
+      "dark_frac": 0.3547,
+      "bright_frac": 0.0791
+    },
+    {
+      "path": "k230/datasets/raw/good/good_scratch_004.png",
+      "class": "good",
+      "name": "good_scratch_004.png",
+      "mean": [
+        72.5,
+        97.9,
+        106.3
+      ],
+      "std": [
+        58.1,
+        65.8,
+        66.2
+      ],
+      "lap_var": 651.83,
+      "red_frac": 0.0,
+      "dark_frac": 0.2255,
+      "bright_frac": 0.0403
+    },
+    {
+      "path": "k230/datasets/raw/good/good_scratch_005.png",
+      "class": "good",
+      "name": "good_scratch_005.png",
+      "mean": [
+        76.8,
+        103.3,
+        112.6
+      ],
+      "std": [
+        58.1,
+        64.6,
+        63.7
+      ],
+      "lap_var": 732.18,
+      "red_frac": 0.0,
+      "dark_frac": 0.1809,
+      "bright_frac": 0.0378
+    },
+    {
+      "path": "k230/datasets/raw/good/good_scratch_006.png",
+      "class": "good",
+      "name": "good_scratch_006.png",
+      "mean": [
+        67.3,
+        93.4,
+        101.1
+      ],
+      "std": [
+        62.6,
+        70.5,
+        71.2
+      ],
+      "lap_var": 629.42,
+      "red_frac": 4.6e-05,
+      "dark_frac": 0.3264,
+      "bright_frac": 0.051
+    },
+    {
+      "path": "k230/datasets/raw/good/good_scratch_007.png",
+      "class": "good",
+      "name": "good_scratch_007.png",
+      "mean": [
+        67.7,
+        95.5,
+        100.9
+      ],
+      "std": [
+        62.6,
+        66.9,
+        67.5
+      ],
+      "lap_var": 712.42,
+      "red_frac": 0.0,
+      "dark_frac": 0.2892,
+      "bright_frac": 0.0611
+    },
+    {
+      "path": "k230/datasets/raw/good/good_scratch_008.png",
+      "class": "good",
+      "name": "good_scratch_008.png",
+      "mean": [
+        65.1,
+        90.3,
+        97.1
+      ],
+      "std": [
+        61.3,
+        67.3,
+        66.5
+      ],
+      "lap_var": 619.39,
+      "red_frac": 0.0,
+      "dark_frac": 0.311,
+      "bright_frac": 0.062
+    },
+    {
+      "path": "k230/datasets/raw/good/good_scratch_009.png",
+      "class": "good",
+      "name": "good_scratch_009.png",
+      "mean": [
+        67.0,
+        92.7,
+        98.8
+      ],
+      "std": [
+        59.5,
+        67.4,
+        68.5
+      ],
+      "lap_var": 672.2,
+      "red_frac": 0.0,
+      "dark_frac": 0.3243,
+      "bright_frac": 0.0429
+    },
+    {
+      "path": "k230/datasets/raw/good/good_scratch_010.png",
+      "class": "good",
+      "name": "good_scratch_010.png",
+      "mean": [
+        73.2,
+        101.5,
+        110.5
+      ],
+      "std": [
+        57.8,
+        62.2,
+        61.9
+      ],
+      "lap_var": 634.39,
+      "red_frac": 0.0,
+      "dark_frac": 0.2095,
+      "bright_frac": 0.0323
+    }
+  ]
+}

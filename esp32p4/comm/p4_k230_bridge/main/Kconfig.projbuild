@@ -1,0 +1,58 @@
+menu "P4 K230 -> C5 bridge"
+
+    config COMM_P4_K230_RX_GPIO
+        int "P4 UART2 RX GPIO (K230 JSON input)"
+        default 23
+        range 0 54
+        help
+            DRAFT: P4 GPIO23 on J2-38.  This pin is listed as an alarm/status
+            output candidate in hardware/wtdk/IO_PIN_MAP_WTDKP4C5-S1.md; it is
+            not allocated to an approved peripheral yet.  Do not connect until
+            hardware/Lead approves the allocation.
+
+    config COMM_P4_K230_BAUD
+        int "K230 UART baud rate"
+        default 115200
+        range 9600 921600
+
+    config COMM_P4_C5_TX_GPIO
+        int "P4 UART1 TX GPIO (to C5 RX)"
+        default 10
+        range 0 54
+
+    config COMM_P4_C5_RX_GPIO
+        int "P4 UART1 RX GPIO (from C5 TX)"
+        default 11
+        range 0 54
+
+    config COMM_P4_C5_BAUD
+        int "P4 <-> C5 UART baud rate"
+        default 115200
+        range 9600 921600
+
+    config COMM_P4_RETRY_COUNT
+        int "Retries after the first KDET attempt"
+        default 2
+        range 0 5
+        help
+            Number of retransmissions of the same sequence number when C5 does
+            not answer KACK within COMM_P4_ACK_TIMEOUT_MS.  C5 acknowledges a
+            duplicate published sequence with KACK ... DUP, so a retry is
+            idempotent on the MQTT side.
+
+    config COMM_P4_ACK_TIMEOUT_MS
+        int "KACK wait timeout (ms)"
+        default 1000
+        range 100 5000
+
+    config COMM_P4_MAX_JSON_BYTES
+        int "Maximum accepted detection JSON line (bytes)"
+        default 16384
+        range 1024 32768
+
+    config COMM_P4_STATS_PERIOD_MS
+        int "Bridge statistics period (ms)"
+        default 10000
+        range 1000 60000
+
+endmenu

@@ -1,0 +1,1303 @@
+{
+  "root": "k230/datasets/raw",
+  "total_files": 80,
+  "class_counts": {
+    "scratch": 10,
+    "scratch_good": 10,
+    "dent": 10,
+    "dent_good": 10,
+    "crack": 10,
+    "crack_good": 10,
+    "stain": 10,
+    "stain_good": 10
+  },
+  "unique_sha256": 68,
+  "duplicates": [
+    {
+      "sha256": "3f0369e587706fba058e79f8f3ff85aae8c23e6b0447a82e1cdc59dfb951790b",
+      "files": [
+        "crack_good/crack_001.png",
+        "stain_good/crack_001.png"
+      ]
+    },
+    {
+      "sha256": "314d2497b11523fe291413a88e0f81a5f997ac77c35d823f807b5ab7d6979e1d",
+      "files": [
+        "crack_good/crack_002.png",
+        "stain_good/crack_002.png"
+      ]
+    },
+    {
+      "sha256": "f11c8ccde300387abce83062b73df4d14899de99a6e13a712254ac063ed5c9f8",
+      "files": [
+        "crack_good/crack_003.png",
+        "stain_good/crack_003.png"
+      ]
+    },
+    {
+      "sha256": "87d9f05807a06bf06f7edc5cfae53e5031c13c6e9f9b312c1c83a28bb9b79db9",
+      "files": [
+        "crack_good/crack_004.png",
+        "stain_good/crack_004.png"
+      ]
+    },
+    {
+      "sha256": "dc6df2b65fc383a0c4983087f931085da594d7864aac4a082f8ffd58cab2e38e",
+      "files": [
+        "crack_good/crack_005.png",
+        "stain_good/crack_005.png"
+      ]
+    },
+    {
+      "sha256": "c043b1f06ddd8656196ccabe2a450cd5238f8c9a2b2fb7df3c63680735dc75ab",
+      "files": [
+        "crack_good/crack_006.png",
+        "stain_good/crack_006.png"
+      ]
+    },
+    {
+      "sha256": "a4410b45075647ffbdd0fb1417345a1f167e1150c93348de1dff628b0c500f94",
+      "files": [
+        "crack_good/crack_007.png",
+        "stain_good/crack_007.png"
+      ]
+    },
+    {
+      "sha256": "f7b43f9132cb383fc8efabfc005fb440aa9147ba226c0039c3dd14d77031f3b0",
+      "files": [
+        "crack_good/crack_008.png",
+        "stain_good/crack_008.png"
+      ]
+    },
+    {
+      "sha256": "63d832933abed8ce654131fd5ee1e7095559d5034c3aefd88367d07a8b769a08",
+      "files": [
+        "crack_good/crack_009.png",
+        "stain_good/crack_009.png"
+      ]
+    },
+    {
+      "sha256": "206f4a665f54a0a63043ba983c80d8abd97cdeea12a5baede93a78bf1f31171f",
+      "files": [
+        "crack_good/crack_010.png",
+        "stain_good/crack_010.png"
+      ]
+    },
+    {
+      "sha256": "fdcc7e427f552ef0de28135116540ef3d3aa5f55e5636186787c9898a5f04303",
+      "files": [
+        "stain/stain_001.png",
+        "stain/stain_009.png"
+      ]
+    },
+    {
+      "sha256": "4b70d412edac307414d577e50166a4ad8d45821a4fdc9682b3a0833d2169060d",
+      "files": [
+        "stain/stain_002.png",
+        "stain/stain_010.png"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "path": "k230/datasets/raw/scratch/scratch_001.png",
+      "class": "scratch",
+      "name": "scratch_001.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 453172,
+      "sha256": "931453f98bd3576a484f39b4a2dd5608105945ef801e43e7289f3e676aef479b",
+      "mean_rgb": [
+        78.0,
+        101.1,
+        107.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_002.png",
+      "class": "scratch",
+      "name": "scratch_002.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 498165,
+      "sha256": "892d8e769d28e25e0236b6627d59cdea326df4bba07400eaff43fe7542c434e6",
+      "mean_rgb": [
+        83.5,
+        108.5,
+        119.0
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_003.png",
+      "class": "scratch",
+      "name": "scratch_003.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 468247,
+      "sha256": "49029906efa0fc6d2d3cd0269cafc41f48d665272fafa1834397591932e62852",
+      "mean_rgb": [
+        84.9,
+        111.5,
+        121.3
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_004.png",
+      "class": "scratch",
+      "name": "scratch_004.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 447753,
+      "sha256": "87a3a23f154d1d9d7815528571cd9d90c3c512ebf600ba8ccc65f30fa6f7e3f5",
+      "mean_rgb": [
+        78.4,
+        104.6,
+        111.3
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_005.png",
+      "class": "scratch",
+      "name": "scratch_005.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 482019,
+      "sha256": "53c356d47ec84a66ef7c7076f198fcd2ce47957cb3e1e26c5e8d5c5c9ac92397",
+      "mean_rgb": [
+        74.0,
+        98.0,
+        108.1
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_006.png",
+      "class": "scratch",
+      "name": "scratch_006.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 462303,
+      "sha256": "3f0c40c5ed6cea88a9e8029c2accdd36d5aa0a0d0701d8409ca3ca58a10bcd3e",
+      "mean_rgb": [
+        76.5,
+        103.6,
+        117.1
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_007.png",
+      "class": "scratch",
+      "name": "scratch_007.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 427765,
+      "sha256": "d14bf6059c5097d64baeffdfc323334a196bc03e88bd0b07dcb7b0b58ea1aae3",
+      "mean_rgb": [
+        73.5,
+        99.8,
+        108.7
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_008.png",
+      "class": "scratch",
+      "name": "scratch_008.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 442787,
+      "sha256": "8f01cde42095848910b3a08d0804c51b5c216c662ec2f8b0984cd501da3135ae",
+      "mean_rgb": [
+        74.7,
+        100.0,
+        108.6
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_009.png",
+      "class": "scratch",
+      "name": "scratch_009.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 457441,
+      "sha256": "c14f1452133576c26af0e7da251f16a835710af6145a717f4fc842800a982a66",
+      "mean_rgb": [
+        76.7,
+        98.3,
+        108.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch/scratch_010.png",
+      "class": "scratch",
+      "name": "scratch_010.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 399274,
+      "sha256": "710c634064fd26bd22f4d70bc2589febabe6a6689c35f8a2607ccb88d2fad88e",
+      "mean_rgb": [
+        77.7,
+        97.6,
+        105.0
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_001.png",
+      "class": "scratch_good",
+      "name": "good_001.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 397123,
+      "sha256": "c78709ab6dc3d75ad29d567c27660aac1393eb351e9139c4c1351eeda28c0a1c",
+      "mean_rgb": [
+        67.5,
+        95.3,
+        102.4
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_002.png",
+      "class": "scratch_good",
+      "name": "good_002.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 363632,
+      "sha256": "ca2e7b1f38c30774fa6fd95b0db40e682b3281dd16ccc8a12dd0a9d2b3acd161",
+      "mean_rgb": [
+        66.1,
+        87.3,
+        95.3
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_003.png",
+      "class": "scratch_good",
+      "name": "good_003.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 351070,
+      "sha256": "acdbe23c7b8a6dc728df4b6caec483ee61e9438c339fa37274bb1ed9f55b600c",
+      "mean_rgb": [
+        65.2,
+        87.6,
+        93.3
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_004.png",
+      "class": "scratch_good",
+      "name": "good_004.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 432662,
+      "sha256": "32a19a8c26c36f9513125030c75f26876dfe5521d4b959977774c7b432a07257",
+      "mean_rgb": [
+        72.5,
+        97.9,
+        106.3
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_005.png",
+      "class": "scratch_good",
+      "name": "good_005.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 456634,
+      "sha256": "24aea94b180f8698340011946c841193c272cdb9057ccdf3ef36f56823e112c1",
+      "mean_rgb": [
+        76.8,
+        103.3,
+        112.6
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_006.png",
+      "class": "scratch_good",
+      "name": "good_006.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 414848,
+      "sha256": "bd39d45b9657975155c5b52286d5222d15200b28e8d140bb540e7db3b71fbf47",
+      "mean_rgb": [
+        67.3,
+        93.4,
+        101.1
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_007.png",
+      "class": "scratch_good",
+      "name": "good_007.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 445782,
+      "sha256": "700ba8bdd984bc4df418339a0ec6648e5f4ab6469242bcad07c01d59b58a4aaf",
+      "mean_rgb": [
+        67.7,
+        95.5,
+        100.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_008.png",
+      "class": "scratch_good",
+      "name": "good_008.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 439486,
+      "sha256": "c0d5d04b893ec8f201f0d9d5ae32647ca84198909d3a99717c87bb47dc9b9543",
+      "mean_rgb": [
+        65.1,
+        90.3,
+        97.1
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_009.png",
+      "class": "scratch_good",
+      "name": "good_009.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 436394,
+      "sha256": "b5356bae6faabeafc34bda1f726b9025b90148821bcc90b082fbc0e927eb542e",
+      "mean_rgb": [
+        67.1,
+        92.7,
+        98.8
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/scratch_good/good_010.png",
+      "class": "scratch_good",
+      "name": "good_010.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 450461,
+      "sha256": "1e022ba295ed436814391246f63a8a1683b9143afc19970fb2bff8835a02bb37",
+      "mean_rgb": [
+        73.2,
+        101.5,
+        110.5
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_001.png",
+      "class": "dent",
+      "name": "dent_001.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 389968,
+      "sha256": "406f8fcb79c4649074e387931eb0c438f57f60e2f3ec7a31e470ba1de262f87a",
+      "mean_rgb": [
+        62.2,
+        80.2,
+        86.5
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_002.png",
+      "class": "dent",
+      "name": "dent_002.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 383783,
+      "sha256": "a965d009a78f69dcb3dd46ee96084995af4725cc26040514fc683114041e9313",
+      "mean_rgb": [
+        62.1,
+        79.4,
+        83.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_003.png",
+      "class": "dent",
+      "name": "dent_003.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 363474,
+      "sha256": "feeadf41152a01306ecad8346a767f64b2fa6c5c3e879772610b8f90efdc9645",
+      "mean_rgb": [
+        61.0,
+        78.3,
+        80.7
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_004.png",
+      "class": "dent",
+      "name": "dent_004.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 409084,
+      "sha256": "b7b6441ae0fe1fdb1084842d1978b8cea8bcd33ad62e2ab79babee050c419ff6",
+      "mean_rgb": [
+        65.3,
+        82.7,
+        86.4
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_005.png",
+      "class": "dent",
+      "name": "dent_005.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 391825,
+      "sha256": "59d384ccd1cce75fec62c87aeb56cc5437119d9ccab3a73f7f364941a0ba6441",
+      "mean_rgb": [
+        62.9,
+        81.7,
+        87.4
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_006.png",
+      "class": "dent",
+      "name": "dent_006.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 401760,
+      "sha256": "c57506e28e108ba6df0b63ab030ceedc98bbbeef694fefc919d17b2210d65ec8",
+      "mean_rgb": [
+        70.1,
+        89.8,
+        109.6
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_007.png",
+      "class": "dent",
+      "name": "dent_007.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 453584,
+      "sha256": "beba64414254cea0f3a32033b4f83b8046f8a618d74fa19814fd409266f6c795",
+      "mean_rgb": [
+        73.8,
+        94.6,
+        105.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_008.png",
+      "class": "dent",
+      "name": "dent_008.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 385381,
+      "sha256": "27cf41e07883f5b93e0c2a459e2cc8df5a9c012882d9e43f707b2fc44ff844d2",
+      "mean_rgb": [
+        67.9,
+        85.3,
+        94.7
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_009.png",
+      "class": "dent",
+      "name": "dent_009.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 412035,
+      "sha256": "23fa4efdfa1e92900e071b234e515f1ebcc1beea341ec1d6abbf3731d37be060",
+      "mean_rgb": [
+        62.3,
+        83.5,
+        93.1
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent/dent_010.png",
+      "class": "dent",
+      "name": "dent_010.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 480597,
+      "sha256": "c8935491b0d02aa74d9cf72e30c65b443a7fc4c06cb688a3d83e0d2a9251d62c",
+      "mean_rgb": [
+        74.4,
+        95.7,
+        106.5
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_001.png",
+      "class": "dent_good",
+      "name": "dent_001.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 398587,
+      "sha256": "2fb1fce06d2b47ff2255be25b97d884b49bd376c4d35a405524904e772f6f786",
+      "mean_rgb": [
+        57.6,
+        74.0,
+        80.2
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_002.png",
+      "class": "dent_good",
+      "name": "dent_002.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 418208,
+      "sha256": "2083abac76e7d3df0cd61a14eb4edb62c4e4252fcda637292c3b70996cf45560",
+      "mean_rgb": [
+        56.2,
+        74.6,
+        78.6
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_003.png",
+      "class": "dent_good",
+      "name": "dent_003.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 421792,
+      "sha256": "87d56d45ff9814349be02a5ef4dd6e455e40b42e9914afdcba834efaaddd5419",
+      "mean_rgb": [
+        60.3,
+        76.6,
+        80.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_004.png",
+      "class": "dent_good",
+      "name": "dent_004.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 488190,
+      "sha256": "55f6c7120ba93c16fd80e4380cb1234bd518d6c45c7035c01caee69a9404d994",
+      "mean_rgb": [
+        80.0,
+        99.7,
+        106.0
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_005.png",
+      "class": "dent_good",
+      "name": "dent_005.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 468716,
+      "sha256": "8bdfb0150c69e910f424e13fbaf3ec4794d45e1699f48826828c317cfa4c32f0",
+      "mean_rgb": [
+        69.8,
+        90.7,
+        96.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_006.png",
+      "class": "dent_good",
+      "name": "dent_006.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 344412,
+      "sha256": "fdb0227dd78636193e0615bf69a550d5046d0bd409d43260fa178ea4c62c3f15",
+      "mean_rgb": [
+        71.5,
+        94.7,
+        114.7
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_007.png",
+      "class": "dent_good",
+      "name": "dent_007.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 470759,
+      "sha256": "cfa90bc672a86745c00453a2f9a11f112ab7d3bbfd62c7122ebb5482388b1f53",
+      "mean_rgb": [
+        77.8,
+        99.4,
+        103.8
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_008.png",
+      "class": "dent_good",
+      "name": "dent_008.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 499531,
+      "sha256": "b47c4730483a33563bcbdc5ae2ed4ad857f6110a95d1ceed0894ec6398fd31d1",
+      "mean_rgb": [
+        79.3,
+        101.5,
+        105.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_009.png",
+      "class": "dent_good",
+      "name": "dent_009.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 512485,
+      "sha256": "8498ef46777edaabeb69b43429fc83e527d5e68f4fdbdb0ace24641af3fe9ee8",
+      "mean_rgb": [
+        66.4,
+        89.2,
+        95.5
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/dent_good/dent_010.png",
+      "class": "dent_good",
+      "name": "dent_010.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 481723,
+      "sha256": "ea08f2b5ffa0845325ea9e78a6e00a1357b79c9c01196e17e218f5ac53844708",
+      "mean_rgb": [
+        72.4,
+        95.0,
+        104.2
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_001.png",
+      "class": "crack",
+      "name": "crack_001.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 454263,
+      "sha256": "8cb14abcbf3e1d81ecf2cf5e017b1480b70caec6648d3db223b3cec8dfd75b4f",
+      "mean_rgb": [
+        74.6,
+        97.9,
+        104.6
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_002.png",
+      "class": "crack",
+      "name": "crack_002.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 429873,
+      "sha256": "14f90e9a6b054eba26ff50a777a8ef3d3b671503c08d6acca50cbc93a4de84b8",
+      "mean_rgb": [
+        71.6,
+        96.3,
+        101.0
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_003.png",
+      "class": "crack",
+      "name": "crack_003.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 495097,
+      "sha256": "87926e033c1869ec4966a3e50a1911dae05a4acadadf96f0bbfcd290b9187e7b",
+      "mean_rgb": [
+        86.6,
+        106.7,
+        113.3
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_004.png",
+      "class": "crack",
+      "name": "crack_004.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 422038,
+      "sha256": "966ecc8e1beed849d4707428f2dee3f6318fb3793fe426c897197a795f0e9f0b",
+      "mean_rgb": [
+        68.9,
+        90.0,
+        97.0
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_005.png",
+      "class": "crack",
+      "name": "crack_005.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 434852,
+      "sha256": "3d73b9808cf679a04855ef82a37bfe3e53b5138b79ffd2dd0c7b29686547fe03",
+      "mean_rgb": [
+        68.0,
+        88.7,
+        94.6
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_006.png",
+      "class": "crack",
+      "name": "crack_006.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 498354,
+      "sha256": "60ab57ac99af1904590a1ad38779558b1c82f27709ad9040f3999acd032dafea",
+      "mean_rgb": [
+        81.2,
+        105.1,
+        114.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_007.png",
+      "class": "crack",
+      "name": "crack_007.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 518772,
+      "sha256": "c46ec5e0735d3fc3ce23456f03e4534b18abb4e3ecfa003c14987fd75c90fac4",
+      "mean_rgb": [
+        74.5,
+        99.7,
+        111.2
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_008.png",
+      "class": "crack",
+      "name": "crack_008.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 385543,
+      "sha256": "73e95960023c4370e6b4055175b1cfcae0e39670d56c2e760751cc484e1f95c3",
+      "mean_rgb": [
+        62.5,
+        80.7,
+        87.8
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_009.png",
+      "class": "crack",
+      "name": "crack_009.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 517201,
+      "sha256": "0e84e642cba28fb2d6ebbc60b4d108c495905e89e138a40ed700ab2a52c1b02f",
+      "mean_rgb": [
+        79.8,
+        104.7,
+        114.2
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack/crack_010.png",
+      "class": "crack",
+      "name": "crack_010.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 436359,
+      "sha256": "2f6465e22d11361f65e33c433397045f1d4e4abe8f3ce07a9001db78f9596329",
+      "mean_rgb": [
+        62.8,
+        85.0,
+        94.0
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_001.png",
+      "class": "crack_good",
+      "name": "crack_001.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 430275,
+      "sha256": "3f0369e587706fba058e79f8f3ff85aae8c23e6b0447a82e1cdc59dfb951790b",
+      "mean_rgb": [
+        70.3,
+        98.8,
+        104.1
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_002.png",
+      "class": "crack_good",
+      "name": "crack_002.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 437517,
+      "sha256": "314d2497b11523fe291413a88e0f81a5f997ac77c35d823f807b5ab7d6979e1d",
+      "mean_rgb": [
+        75.6,
+        96.2,
+        100.8
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_003.png",
+      "class": "crack_good",
+      "name": "crack_003.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 478717,
+      "sha256": "f11c8ccde300387abce83062b73df4d14899de99a6e13a712254ac063ed5c9f8",
+      "mean_rgb": [
+        72.0,
+        97.6,
+        104.0
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_004.png",
+      "class": "crack_good",
+      "name": "crack_004.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 383768,
+      "sha256": "87d9f05807a06bf06f7edc5cfae53e5031c13c6e9f9b312c1c83a28bb9b79db9",
+      "mean_rgb": [
+        63.0,
+        86.2,
+        91.3
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_005.png",
+      "class": "crack_good",
+      "name": "crack_005.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 458667,
+      "sha256": "dc6df2b65fc383a0c4983087f931085da594d7864aac4a082f8ffd58cab2e38e",
+      "mean_rgb": [
+        69.6,
+        91.7,
+        95.7
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_006.png",
+      "class": "crack_good",
+      "name": "crack_006.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 431850,
+      "sha256": "c043b1f06ddd8656196ccabe2a450cd5238f8c9a2b2fb7df3c63680735dc75ab",
+      "mean_rgb": [
+        69.3,
+        94.0,
+        98.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_007.png",
+      "class": "crack_good",
+      "name": "crack_007.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 470751,
+      "sha256": "a4410b45075647ffbdd0fb1417345a1f167e1150c93348de1dff628b0c500f94",
+      "mean_rgb": [
+        76.4,
+        99.4,
+        103.1
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_008.png",
+      "class": "crack_good",
+      "name": "crack_008.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 471891,
+      "sha256": "f7b43f9132cb383fc8efabfc005fb440aa9147ba226c0039c3dd14d77031f3b0",
+      "mean_rgb": [
+        75.3,
+        95.5,
+        100.6
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_009.png",
+      "class": "crack_good",
+      "name": "crack_009.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 495035,
+      "sha256": "63d832933abed8ce654131fd5ee1e7095559d5034c3aefd88367d07a8b769a08",
+      "mean_rgb": [
+        82.4,
+        104.3,
+        113.3
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/crack_good/crack_010.png",
+      "class": "crack_good",
+      "name": "crack_010.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 451242,
+      "sha256": "206f4a665f54a0a63043ba983c80d8abd97cdeea12a5baede93a78bf1f31171f",
+      "mean_rgb": [
+        82.4,
+        100.9,
+        106.1
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_001.png",
+      "class": "stain",
+      "name": "stain_001.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 474369,
+      "sha256": "fdcc7e427f552ef0de28135116540ef3d3aa5f55e5636186787c9898a5f04303",
+      "mean_rgb": [
+        76.4,
+        91.6,
+        104.7
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_002.png",
+      "class": "stain",
+      "name": "stain_002.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 480388,
+      "sha256": "4b70d412edac307414d577e50166a4ad8d45821a4fdc9682b3a0833d2169060d",
+      "mean_rgb": [
+        73.7,
+        95.4,
+        122.0
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_003.png",
+      "class": "stain",
+      "name": "stain_003.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 441233,
+      "sha256": "10082d6e7b55c7c8eb29a5dae99aebd0742c60cd104d5affae31e4d32ecbd55f",
+      "mean_rgb": [
+        81.2,
+        97.9,
+        106.7
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_004.png",
+      "class": "stain",
+      "name": "stain_004.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 502687,
+      "sha256": "f2f58148a5b2b0694cd8d27fe64fbff849e3edde24ce32714db3e1e287e0bdad",
+      "mean_rgb": [
+        82.5,
+        103.2,
+        118.6
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_005.png",
+      "class": "stain",
+      "name": "stain_005.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 514508,
+      "sha256": "2d4886e8084e7a79d947e8fe31b0e2b92ddb5fa6450d6797f7d841332178cd0d",
+      "mean_rgb": [
+        82.1,
+        98.5,
+        111.3
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_006.png",
+      "class": "stain",
+      "name": "stain_006.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 429297,
+      "sha256": "8e6ddb863696dff7a3cefc624421755b94e867752fa9169e1cb2f6beae6a83f7",
+      "mean_rgb": [
+        80.8,
+        103.8,
+        109.5
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_007.png",
+      "class": "stain",
+      "name": "stain_007.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 471104,
+      "sha256": "b9cee043c951185043f5152d64cdaba59a1ab759f2161428b8447ac0e41efb08",
+      "mean_rgb": [
+        82.2,
+        104.2,
+        109.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_008.png",
+      "class": "stain",
+      "name": "stain_008.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 502715,
+      "sha256": "0321f861645f841cc374ef0b899c83ba6a321144e7394cf316e4941a12938c59",
+      "mean_rgb": [
+        82.2,
+        105.9,
+        114.1
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_009.png",
+      "class": "stain",
+      "name": "stain_009.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 474369,
+      "sha256": "fdcc7e427f552ef0de28135116540ef3d3aa5f55e5636186787c9898a5f04303",
+      "mean_rgb": [
+        76.4,
+        91.6,
+        104.7
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain/stain_010.png",
+      "class": "stain",
+      "name": "stain_010.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 480388,
+      "sha256": "4b70d412edac307414d577e50166a4ad8d45821a4fdc9682b3a0833d2169060d",
+      "mean_rgb": [
+        73.7,
+        95.4,
+        122.0
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_001.png",
+      "class": "stain_good",
+      "name": "crack_001.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 430275,
+      "sha256": "3f0369e587706fba058e79f8f3ff85aae8c23e6b0447a82e1cdc59dfb951790b",
+      "mean_rgb": [
+        70.3,
+        98.8,
+        104.1
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_002.png",
+      "class": "stain_good",
+      "name": "crack_002.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 437517,
+      "sha256": "314d2497b11523fe291413a88e0f81a5f997ac77c35d823f807b5ab7d6979e1d",
+      "mean_rgb": [
+        75.6,
+        96.2,
+        100.8
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_003.png",
+      "class": "stain_good",
+      "name": "crack_003.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 478717,
+      "sha256": "f11c8ccde300387abce83062b73df4d14899de99a6e13a712254ac063ed5c9f8",
+      "mean_rgb": [
+        72.0,
+        97.6,
+        104.0
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_004.png",
+      "class": "stain_good",
+      "name": "crack_004.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 383768,
+      "sha256": "87d9f05807a06bf06f7edc5cfae53e5031c13c6e9f9b312c1c83a28bb9b79db9",
+      "mean_rgb": [
+        63.0,
+        86.2,
+        91.3
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_005.png",
+      "class": "stain_good",
+      "name": "crack_005.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 458667,
+      "sha256": "dc6df2b65fc383a0c4983087f931085da594d7864aac4a082f8ffd58cab2e38e",
+      "mean_rgb": [
+        69.6,
+        91.7,
+        95.7
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_006.png",
+      "class": "stain_good",
+      "name": "crack_006.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 431850,
+      "sha256": "c043b1f06ddd8656196ccabe2a450cd5238f8c9a2b2fb7df3c63680735dc75ab",
+      "mean_rgb": [
+        69.3,
+        94.0,
+        98.9
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_007.png",
+      "class": "stain_good",
+      "name": "crack_007.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 470751,
+      "sha256": "a4410b45075647ffbdd0fb1417345a1f167e1150c93348de1dff628b0c500f94",
+      "mean_rgb": [
+        76.4,
+        99.4,
+        103.1
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_008.png",
+      "class": "stain_good",
+      "name": "crack_008.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 471891,
+      "sha256": "f7b43f9132cb383fc8efabfc005fb440aa9147ba226c0039c3dd14d77031f3b0",
+      "mean_rgb": [
+        75.3,
+        95.5,
+        100.6
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_009.png",
+      "class": "stain_good",
+      "name": "crack_009.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 495035,
+      "sha256": "63d832933abed8ce654131fd5ee1e7095559d5034c3aefd88367d07a8b769a08",
+      "mean_rgb": [
+        82.4,
+        104.3,
+        113.3
+      ]
+    },
+    {
+      "path": "k230/datasets/raw/stain_good/crack_010.png",
+      "class": "stain_good",
+      "name": "crack_010.png",
+      "width": 640,
+      "height": 480,
+      "mode": "RGB",
+      "bytes": 451242,
+      "sha256": "206f4a665f54a0a63043ba983c80d8abd97cdeea12a5baede93a78bf1f31171f",
+      "mean_rgb": [
+        82.4,
+        100.9,
+        106.1
+      ]
+    }
+  ]
+}

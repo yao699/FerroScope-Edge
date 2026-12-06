@@ -1,0 +1,46 @@
+T56 C5 probe on COM12
+TIME=2026-12-02T11:21:15+08:00
+PYTHON=D:\espidf\Espressif5.4\python_env\idf5.4_py3.11_env\Scripts\python.exe
+--- COMMAND: esptool --chip esp32c5 -p COM12 -b 460800 chip_id ---
+esptool.py v4.14.0
+Serial port COM12
+Connecting....
+Chip is ESP32-C5HF4 (revision v1.0)
+Features: Wi-Fi 6 (dual-band), BT 5 (LE), IEEE802.15.4, Single Core + LP Core, 240MHz, Embedded Flash 4MB (XMC), No Embedded PSRAM
+Crystal is 48MHz
+MAC: d0:cf:13:ff:fe:e1:f3:50
+BASE MAC: d0:cf:13:e1:f3:50
+MAC_EXT: ff:fe
+Using the new stub flasher.
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Warning: ESP32-C5 has no Chip ID. Reading MAC instead.
+MAC: d0:cf:13:ff:fe:e1:f3:50
+BASE MAC: d0:cf:13:e1:f3:50
+MAC_EXT: ff:fe
+Hard resetting via RTS pin...
+EXIT_CODE=0
+--- COMMAND: esptool --chip esp32c5 -p COM12 -b 460800 flash_id ---
+esptool.py v4.14.0
+Serial port COM12
+Connecting....
+Chip is ESP32-C5HF4 (revision v1.0)
+Features: Wi-Fi 6 (dual-band), BT 5 (LE), IEEE802.15.4, Single Core + LP Core, 240MHz, Embedded Flash 4MB (XMC), No Embedded PSRAM
+Crystal is 48MHz
+MAC: d0:cf:13:ff:fe:e1:f3:50
+BASE MAC: d0:cf:13:e1:f3:50
+MAC_EXT: ff:fe
+Using the new stub flasher.
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Manufacturer: 46
+Device: 4016
+Detected flash size: 4MB
+Hard resetting via RTS pin...
+EXIT_CODE=0

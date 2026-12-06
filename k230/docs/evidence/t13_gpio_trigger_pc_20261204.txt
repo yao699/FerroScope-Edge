@@ -1,0 +1,34 @@
+K230 GPIO52 hardware-trigger -> P4 -> C5 -> local MQTT -> PC host
+Date: 2026-12-04
+Network: PC 205-1_5G_13F5_WiFi / 192.168.0.106; C5 192.168.0.105
+Local broker: 127.0.0.1:1883 (aedes)
+PC host: http://127.0.0.1:8000
+
+K230 output:
+  T16_MESSAGE_ID k230-lp4-01:20250101_082625_1586470:1
+  T16_STATUS ok
+  T16_UPLOAD {"sent": true, "bytes": 1388, "reason": "ok", "attempts": 1}
+  T13_RESULT ok rc 0
+  trigger_to_capture_ms = 11
+  inference_ms = 21
+  total_ms = 2168 (cold run: stop 987 + load 869 dominant)
+  detections = 2 x crack (score 0.27588, 0.36719)
+  T13_ERROR None
+
+PC host DB:
+  received_at = 2026-12-04T16:41:26.896+08:00
+  message_id = k230-lp4-01:20250101_082625_1586470:1
+  status = ok
+  count = 2
+  labels = crack,crack
+  max_score = 0.36719
+  model = t08_full_v4_320_uint8
+  inference_ms = 21.0
+  total_ms = 2168.0
+  capture_latency_ms = 11.0
+  frames total = 19
+
+Result:
+  Hardware trigger -> capture -> inference -> P4 -> C5 -> local MQTT -> PC host
+  end-to-end works. The model still classifies this scratch sample as crack;
+  that is a model issue and is intentionally frozen until later retraining.

@@ -1,0 +1,154 @@
+# T04 host environment probe
+generated_at=2026-11-24 12:02:45 +08:00
+repo=E:\Industrial monitoring
+
+## host
+
+
+Caption        : Microsoft Windows 11 Home China
+Version        : 10.0.26200
+BuildNumber    : 26200
+OSArchitecture : 64-bit
+
+
+
+
+
+Manufacturer        : LENOVO
+Model               : 83JJ
+TotalPhysicalMemory : 25551560704
+
+
+
+LAPTOP-ONU0NS2U
+
+## git
+main
+60ae78d03a9097350e113db86bfc1b28e8d7d897
+R  SCH_CanMV-K230-LP4-V3.0_20240509_2026-11-24.pdf -> hardware/k230/SCH_CanMV-K230-LP4-V3.0_20240509_2026-11-24.pdf
+R  WTDKP4C5-S1_IO引脚资源与项目分配表.xlsx -> hardware/wtdk/WTDKP4C5-S1_IO引脚资源与项目分配表.xlsx
+?? AGENTS.md
+?? AI_Agent_Constitution.md
+?? docs/DECISIONS.md
+?? docs/governance/
+?? docs/hardware/reports/2026-11-24_K230_WTDK_IO_review.md
+?? docs/hardware/reports/2026-11-24_T02_hardware_baseline.md
+?? esp32p4/docs/
+?? esp32p4/hello_world/
+?? esp32p4/psram_test/
+?? hardware/IO_PIN_MAP.md
+?? hardware/docs/
+?? hardware/k230/IO_PIN_MAP.md
+?? hardware/wtdk/IO_PIN_MAP_WTDKP4C5-S1.md
+?? k230/camera_lcd/
+?? k230/docs/
+
+## python
+C:\Espressif\tools\python\python.exe
+Python 3.11.15
+executable=C:\Espressif\tools\python\python.exe
+Pillow=12.2.0
+ -V:3.13 *        D:\Python\python.exe
+ -V:Astral/CPython3.14.3 C:\Users\小妖\AppData\Roaming\uv\python\cpython-3.14.3-windows-x86_64-none\python.exe
+ -V:Astral/CPython3.12.13 C:\Users\小妖\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe
+
+## serial ports (Win32_SerialPort)
+
+DeviceID Description                         PNPDeviceID                                                                                             
+-------- -----------                         -----------                                                                                             
+COM4     Standard Serial over Bluetooth link BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000004         
+COM14    Standard Serial over Bluetooth link BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000005         
+COM8     Standard Serial over Bluetooth link BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000008         
+COM10    Standard Serial over Bluetooth link BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\7&1F8B301F&0&00251200D4C4_C00000000        
+COM9     Standard Serial over Bluetooth link BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&000105D6_PID&000A\7&1F8B301F&0&B0F00C3EE51B_C00000000
+COM3     Standard Serial over Bluetooth link BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&000105D6_PID&000A\7&1F8B301F&0&B0F00C70DB76_C00000000
+
+## serial ports (PnP class Ports)
+
+Status FriendlyName       InstanceId                                                                                              
+------ ------------       ----------                                                                                              
+OK     蓝牙链接上的标准串行 (COM9)  BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&000105D6_PID&000A\7&1F8B301F&0&B0F00C3EE51B_C00000000
+OK     蓝牙链接上的标准串行 (COM3)  BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&000105D6_PID&000A\7&1F8B301F&0&B0F00C70DB76_C00000000
+OK     蓝牙链接上的标准串行 (COM10) BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\7&1F8B301F&0&00251200D4C4_C00000000        
+OK     蓝牙链接上的标准串行 (COM4)  BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000004         
+OK     蓝牙链接上的标准串行 (COM14) BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000005         
+OK     蓝牙链接上的标准串行 (COM8)  BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000008
+
+## K230/CanMV/USB-serial candidates
+(no output)
+
+## volumes (looking for the CanMV virtual U disk)
+
+DriveLetter FileSystemLabel FileSystem         Size SizeRemaining
+----------- --------------- ----------         ---- -------------
+          E 新加卷             NTFS       512107737088  104328241152
+          D Data            NTFS       187598630912   51494064128
+          C Windows-SSD     NTFS       322123591680   32334684160
+            WINRE_DRV       NTFS         2097147904    1044377600
+
+## docker
+ERROR: The term 'docker' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+
+## wsl
+wsl.exe : �|�~~b
+At E:\Industrial monitoring\k230\camera_lcd\host\probe_host.ps1:92 char:5
++     wsl.exe -l -v
++     ~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (�|�~~b:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+N0Rc�[�v_0
+
+
+
+
+## tool versions
+git version 2.48.1.windows.1
+curl 8.22.0 (Windows) libcurl/8.22.0 Schannel zlib/1.3.2 WinIDN WinLDAP
+
+## k230 workspace files
+
+FullName                                                                                                      Length
+--------                                                                                                      ------
+E:\Industrial monitoring\k230\.gitkeep                                                                             0
+E:\Industrial monitoring\k230\camera_lcd\app_common.py                                                          5607
+E:\Industrial monitoring\k230\camera_lcd\capture_samples.py                                                     9381
+E:\Industrial monitoring\k230\camera_lcd\cli_utils.py                                                           2581
+E:\Industrial monitoring\k230\camera_lcd\config.py                                                              1439
+E:\Industrial monitoring\k230\camera_lcd\fps_stats.py                                                           5200
+E:\Industrial monitoring\k230\camera_lcd\preview_lcd.py                                                         5162
+E:\Industrial monitoring\k230\camera_lcd\host\canmv_serial_log.py                                               4770
+E:\Industrial monitoring\k230\camera_lcd\host\fetch_firmware.ps1                                                2853
+E:\Industrial monitoring\k230\camera_lcd\host\probe_host.ps1                                                    3457
+E:\Industrial monitoring\k230\camera_lcd\host\verify_samples.py                                                 8536
+E:\Industrial monitoring\k230\camera_lcd\tests\test_t04_logic.py                                                4100
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\run_sim.py                                           5166
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\stubs\media\display.py                               1126
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\stubs\media\media.py                                  340
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\stubs\media\sensor.py                                2432
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\stubs\media\__init__.py                                77
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\stubs\media\__pycache__\display.cpython-311.pyc      2426
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\stubs\media\__pycache__\media.cpython-311.pyc        1056
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\stubs\media\__pycache__\sensor.cpython-311.pyc       5894
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\stubs\media\__pycache__\__init__.cpython-311.pyc      276
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\_out\synthetic_800x480.jpg                           6629
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\_out\verify_report.json                              1132
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\_out\logs\capture_20261124_120042_937.csv              45
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\_out\logs\capture_20261124_120042_937_summary.json   1518
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\_out\logs\preview_20261124_120040_500.csv              81
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\_out\logs\preview_20261124_120040_500_summary.json   1239
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\_out\samples\k230_sample_01_20261124_120042.jpg      6629
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\_out\samples\k230_sample_02_20261124_120042.jpg      6629
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\_out\samples\k230_sample_03_20261124_120042.jpg      6629
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\_out\samples\manifest.csv                             585
+E:\Industrial monitoring\k230\camera_lcd\tests\offline_sim\_out\samples\manifest.jsonl                           983
+E:\Industrial monitoring\k230\camera_lcd\tests\__pycache__\test_t04_logic.cpython-311.pyc                       9392
+E:\Industrial monitoring\k230\camera_lcd\__pycache__\app_common.cpython-311.pyc                                11149
+E:\Industrial monitoring\k230\camera_lcd\__pycache__\cli_utils.cpython-311.pyc                                  4184
+E:\Industrial monitoring\k230\camera_lcd\__pycache__\config.cpython-311.pyc                                     1142
+E:\Industrial monitoring\k230\camera_lcd\__pycache__\fps_stats.cpython-311.pyc                                  7841
+E:\Industrial monitoring\k230\docs\evidence\host_env_probe_20261124.txt                                         9939
+
+## interpretation
+Absence of a K230 CDC/UART port and a CanMV volume means no board was attached.
+Nothing in this probe is a substitute for the on-board T04 acceptance run.

@@ -1,0 +1,25 @@
+# T38 采集前场景检查（真实 OV5647 单帧）
+
+- 日期：2026-11-27（Asia/Shanghai）
+- 板卡：01Studio CanMV-K230-LP4-V3.0
+- 摄像头：板载 OV5647，CSI2，`find sensor ov5647_csi2, type 13, output 1920x1080@30`
+- 连接：USB CDC `COM16`，CanMV v1.8-85-g80daa49
+- 采集命令：`python -m mpremote connect COM16 exec "exec(open('/sdcard/snap_one.py').read())"`
+- 脚本：`k230/datasets/raw/_tools/snap_one.py`（单帧，不初始化 LCD）
+- 输出：800×480 RGB565 JPEG，38,882 B
+- 文件：`k230/datasets/raw/_tools/t38_preview.jpg`
+- SHA-256：`8FB44E1E514350ED6B27251CEB6B8642A0A34029921041CFD0F6733F81822E34`
+- 图像统计（Pillow）：RGB 均值 113.6/115.4/113.2，RGB 标准差 10.9/10.2/10.3，
+  灰度标准差 10.3，边缘均值 2.46。
+
+## 判断
+
+该帧是真实板载 OV5647 输出，摄像头链路正常。但画面纹理/对比度很低，统计特征与
+空场景或失焦画面一致，**不能据此确认有金属零件或可辨缺陷**。当前无法视觉确认
+scratch/dent/crack/stain 中任何一类，因此不开始 20 张数据集采集，也不用空场景凑数。
+
+## 下一步（需要用户）
+
+1. 把真实金属零件放到 K230 摄像头下，确认画面清晰、缺陷可见；
+2. 告知实际类别（scratch/dent/crack/stain，或“未知/未分类”）；
+3. 再运行批量采集，保存到 `k230/datasets/raw/manual_20261127/`。

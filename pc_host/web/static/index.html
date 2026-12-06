@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>工业视觉 · 智能监测台</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">IV</div>
+      <div class="brand-text">
+        <strong>工业视觉</strong>
+        <span>EDGE VISION CONSOLE</span>
+      </div>
+    </div>
+
+    <div class="site-card">
+      <span id="source-orb" class="orb"></span>
+      <div class="site-meta">
+        <span>数据源</span>
+        <strong id="source">数据源：-</strong>
+      </div>
+    </div>
+
+    <nav class="side-nav" aria-label="主导航">
+      <button data-tab="user" class="nav-item active">
+        <span class="nav-ico">◉</span><span>监测概览</span>
+      </button>
+      <button data-tab="frames" class="nav-item dev-nav">
+        <span class="nav-ico">▦</span><span>帧记录</span>
+      </button>
+      <button data-tab="alerts" class="nav-item dev-nav">
+        <span class="nav-ico">△</span><span>告警</span>
+      </button>
+      <button data-tab="events" class="nav-item dev-nav">
+        <span class="nav-ico">↯</span><span>数据源事件</span>
+      </button>
+      <button data-tab="stats" class="nav-item dev-nav">
+        <span class="nav-ico">▥</span><span>统计</span>
+      </button>
+      <button data-tab="perf" class="nav-item dev-nav">
+        <span class="nav-ico">⚡</span><span>性能</span>
+      </button>
+      <button data-tab="report" class="nav-item dev-nav">
+        <span class="nav-ico">▤</span><span>报表</span>
+      </button>
+    </nav>
+
+    <div class="side-foot">
+      <div id="ws" class="pill bad">实时连接：连接中</div>
+      <button id="sound" class="ghost">声音：关</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="title-block">
+        <p class="eyebrow">K230 · P4 · C5 / INDUSTRIAL INSPECTION</p>
+        <h1>智能视觉监测台</h1>
+      </div>
+      <div class="top-actions">
+        <span id="clock" class="clock">--:--:--</span>
+        <span id="alert-badge" class="pill bad" hidden>告警 0</span>
+        <button id="settings-open" class="ghost dev-only">设置</button>
+        <button id="demo" class="ghost">演示模式</button>
+        <span class="userbox">
+          <span id="who" class="who">现场用户</span>
+          <span id="role-pill" class="pill">用户模式</span>
+          <button id="logout" class="ghost logout">退出</button>
+        </span>
+      </div>
+    </header>
+
+    <section class="kpis dev-only" aria-label="关键指标">
+      <article class="kpi">
+        <span class="kpi-label">总帧数</span>
+        <strong id="c-total" class="kpi-value">0</strong>
+        <span class="kpi-foot">累计接收</span>
+      </article>
+      <article class="kpi good">
+        <span class="kpi-label">有效帧</span>
+        <strong id="c-valid" class="kpi-value">0</strong>
+        <span class="kpi-foot">协议校验通过</span>
+      </article>
+      <article class="kpi danger">
+        <span class="kpi-label">无效帧</span>
+        <strong id="c-invalid" class="kpi-value">0</strong>
+        <span class="kpi-foot">字段 / 校验错误</span>
+      </article>
+      <article class="kpi dup">
+        <span class="kpi-label">重复投递</span>
+        <strong id="c-duplicates" class="kpi-value">0</strong>
+        <span class="kpi-foot">同一 message_id 已去重</span>
+      </article>
+      <article class="kpi wide">
+        <span class="kpi-label">推理耗时 p50 / p95</span>
+        <strong id="c-latency" class="kpi-value small">-</strong>
+        <canvas id="kpi-spark" class="spark" aria-label="推理延迟趋势"></canvas>
+      </article>
+      <article class="kpi wide">
+        <span class="kpi-label">检测状态 / 类别</span>
+        <strong id="c-status" class="kpi-text">-</strong>
+      </article>
+    </section>
+
+    <section class="toolbar dev-only" aria-label="筛选与操作">
+      <label>状态
+        <select id="f-status">
+          <option value="">全部</option>
+          <option value="ok">检测到</option>
+          <option value="no_detection">未检测到</option>
+        </select>
+      </label>
+      <label>类别
+        <select id="f-label">
+          <option value="">全部</option>
+          <option value="scratch">划痕</option>
+          <option value="dent">凹坑</option>
+          <option value="crack">裂纹</option>
+          <option value="stain">污渍</option>
+        </select>
+      </label>
+      <label>模型 <input id="f-model" placeholder="精确模型名"></label>
+      <label>最低分数 <input id="f-min" type="number" step="0.01" placeholder="0.0"></label>
+      <label>起始时间 <input id="f-since" placeholder="2026-12-04T10:00:00+08:00"></label>
+      <label class="grow">搜索 <input id="f-q" placeholder="帧编号 / 类别 / 模型 / 错误码"></label>
+      <div class="tool-actions">
+        <button id="apply" class="primary">应用</button>
+        <button id="load-older" disabled>加载更早</button>
+        <button id="pause">暂停</button>
+        <button id="clear">清空视图</button>
+        <button id="export">导出 CSV</button>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <main class="content">
+        <section id="tab-user" class="tab panel active user-dashboard">
+          <div class="user-hero">
+            <div>
+              <p class="eyebrow">LINE STATUS / 产线监测</p>
+              <h2 id="u-status">正在等待检测数据</h2>
+              <p id="u-status-detail" class="muted">系统已启动，等待第一件产品进入检测区。</p>
+            </div>
+            <div class="user-live">
+              <span id="u-source-orb" class="orb"></span>
+              <span>采集链路</span>
+              <strong id="u-source">等待连接</strong>
+            </div>
+          </div>
+
+          <div class="user-kpis">
+            <article><span>本次班次检测</span><strong id="u-total">0</strong><em>件</em></article>
+            <article class="ok"><span>合格</span><strong id="u-good">0</strong><em>件</em></article>
+            <article class="bad"><span>发现缺陷</span><strong id="u-defect">0</strong><em>件</em></article>
+            <article><span>缺陷率</span><strong id="u-rate">0.0</strong><em>%</em></article>
+          </div>
+
+          <div class="user-grid">
+            <article class="last-result">
+              <div class="panel-head"><h2>最近一次检测</h2><span id="u-last-time" class="muted">--</span></div>
+              <div class="last-main">
+                <span id="u-last-result" class="result-badge neutral">等待中</span>
+                <div>
+                  <strong id="u-last-label">暂无结果</strong>
+                  <p id="u-last-score" class="muted">置信度 --</p>
+                </div>
+              </div>
+              <p class="muted small">只显示判定结果与缺陷类型，不展示原始帧和内部编号。</p>
+            </article>
+
+            <article>
+              <div class="panel-head"><h2>缺陷类型分布</h2><span class="muted">本班次</span></div>
+              <div id="u-dist" class="user-dist"></div>
+            </article>
+
+            <article>
+              <div class="panel-head"><h2>设备状态</h2><span class="muted">采集 / 通信 / 上位机</span></div>
+              <div class="device-list">
+                <div><span class="dot ok"></span>K230 视觉采集<b id="u-dev-k230">待确认</b></div>
+                <div><span class="dot ok"></span>P4 / C5 通信桥<b id="u-dev-bridge">待确认</b></div>
+                <div><span class="dot ok"></span>PC 上位机<b class="ok-text">运行中</b></div>
+                <div><span class="dot"></span>待处理告警<b id="u-alerts">0</b></div>
+              </div>
+            </article>
+
+            <article class="recent-card">
+              <div class="panel-head"><h2>最近结果</h2><span id="u-updated" class="muted">--</span></div>
+              <div id="u-recent" class="recent-list"></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="tab-frames" class="tab panel">
+          <div class="panel-head">
+            <h2>实时帧记录</h2>
+            <span class="muted">点击任意行查看完整 JSON</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr>
+                <th>时间</th><th>状态</th><th>类别</th><th>分数</th>
+                <th>推理(ms)</th><th>触发</th><th>模型</th><th>帧编号</th>
+                <th>有效</th><th>错误码</th>
+              </tr></thead>
+              <tbody id="frames"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="tab-alerts" class="tab panel">
+          <div class="panel-head"><h2>告警记录</h2><span class="muted">规则可在设置中调整</span></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>时间</th><th>类型</th><th>级别</th><th>详情</th></tr></thead>
+              <tbody id="alerts"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="tab-events" class="tab panel">
+          <div class="panel-head"><h2>数据源事件</h2><span class="muted">连接 / 断开 / 恢复</span></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>时间</th><th>数据源</th><th>状态</th><th>详情</th></tr></thead>
+              <tbody id="events"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="tab-stats" class="tab panel">
+          <div class="panel-head">
+            <h2>小时统计</h2>
+            <div class="inline-tools">
+              <select id="stats-hours">
+                <option value="6">最近 6 小时</option>
+                <option value="24" selected>最近 24 小时</option>
+                <option value="72">最近 72 小时</option>
+                <option value="168">最近 7 天</option>
+              </select>
+              <button id="refresh-stats">刷新</button>
+              <button id="stats-export">导出小时统计</button>
+            </div>
+          </div>
+          <canvas id="stats-chart" class="chart" aria-label="小时统计图"></canvas>
+          <div id="stats-bars" class="stats-bars" hidden></div>
+        </section>
+
+        <section id="tab-perf" class="tab panel">
+          <div class="panel-head">
+            <h2>性能指标</h2>
+            <div class="inline-tools">
+              <select id="perf-hours">
+                <option value="1">最近 1 小时</option>
+                <option value="6">最近 6 小时</option>
+                <option value="24" selected>最近 24 小时</option>
+                <option value="72">最近 72 小时</option>
+              </select>
+              <button id="refresh-perf">刷新</button>
+            </div>
+          </div>
+          <div class="perf-grid">
+            <article class="perf-card"><span>实测吞吐</span><strong id="p-fps">-</strong><small>帧/秒（有效帧，受触发频率限制）</small></article>
+            <article class="perf-card"><span>帧间隔 p50 / p95</span><strong id="p-interval">-</strong><small>毫秒</small></article>
+            <article class="perf-card"><span>推理 p50 / p95</span><strong id="p-inference">-</strong><small>毫秒</small></article>
+            <article class="perf-card"><span>端到端 p50 / p95</span><strong id="p-total">-</strong><small>毫秒（含冷启动）</small></article>
+            <article class="perf-card"><span>触发→采集 p50 / p95</span><strong id="p-capture">-</strong><small>毫秒</small></article>
+            <article class="perf-card"><span>样本数 / 时间跨度</span><strong id="p-span">-</strong><small>有效帧 / 秒</small></article>
+          </div>
+          <p id="perf-meta" class="muted">等待数据…</p>
+        </section>
+
+        <section id="tab-report" class="tab panel">
+          <div class="panel-head">
+            <h2>运行报表</h2>
+            <button id="refresh-report">刷新报表</button>
+          </div>
+          <pre id="report">（未加载）</pre>
+        </section>
+      </main>
+
+      <aside class="rail dev-only">
+        <section class="panel rail-panel">
+          <div class="panel-head"><h2>状态分布</h2><span class="muted">全部帧</span></div>
+          <canvas id="donut" class="donut" aria-label="状态分布"></canvas>
+          <div id="donut-legend" class="legend"></div>
+        </section>
+
+        <section class="panel rail-panel">
+          <div class="panel-head"><h2>帧吞吐</h2><span class="muted">最近 60 秒</span></div>
+          <canvas id="throughput" class="chart small" aria-label="帧吞吐"></canvas>
+        </section>
+
+        <section class="panel rail-panel">
+          <div class="panel-head"><h2>实时动态</h2><span class="muted">最近 6 条</span></div>
+          <ul id="live-feed" class="live-feed"><li class="muted">等待数据...</li></ul>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <span id="footer">就绪</span>
+      <span>只做接收 / 存储 / 展示；模型在 K230 端。</span>
+    </footer>
+  </div>
+</div>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-card">
+    <div class="modal-head">
+      <strong>帧详情</strong>
+      <button id="modal-close">关闭</button>
+    </div>
+    <pre id="modal-body">加载中...</pre>
+  </div>
+</div>
+
+<div id="settings-modal" class="modal" hidden>
+  <div class="modal-card settings-card">
+    <div class="modal-head">
+      <strong>告警与导出设置</strong>
+      <button id="settings-close">关闭</button>
+    </div>
+    <div class="settings-body">
+      <label>连续未检测帧数 <input id="s-no-det" type="number" min="1" max="1000"></label>
+      <label>连续低置信帧数 <input id="s-low-n" type="number" min="1" max="1000"></label>
+      <label>低置信阈值 <input id="s-low-score" type="number" min="0" max="1" step="0.01"></label>
+      <label>数据源超时（秒） <input id="s-stale" type="number" min="1" max="3600"></label>
+      <label>告警冷却（秒） <input id="s-cooldown" type="number" min="0" max="3600"></label>
+      <label>自动导出间隔（分钟，0=关闭） <input id="s-auto" type="number" min="0" max="1440"></label>
+      <p class="muted">保存后立即生效；自动导出写入 pc_host/storage/exports/。</p>
+    </div>
+    <div class="modal-head">
+      <span id="settings-msg" class="muted"></span>
+      <button id="settings-save" class="primary">保存设置</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

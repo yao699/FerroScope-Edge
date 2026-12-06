@@ -1,0 +1,81 @@
+{
+  "model": "t08_full_v9d_3class_512",
+  "weights": "algorithm/train/runs/t08_full_v9d_3class_512/weights/best.pt",
+  "train_epochs": 26,
+  "train_seconds": 338.6,
+  "val": {
+    "map50": 0.56582,
+    "map50_95": 0.42074,
+    "precision": 0.96762,
+    "recall": 0.49832
+  },
+  "test": {
+    "images": 25,
+    "instances": 19,
+    "map50": 0.820757922871325,
+    "map50_95": 0.6002626956853763,
+    "scratch": {
+      "p": 0.929,
+      "r": 0.857,
+      "map50": 0.86,
+      "map50_95": 0.64
+    },
+    "dent": {
+      "p": 1.0,
+      "r": 0.7,
+      "map50": 0.785,
+      "map50_95": 0.547
+    },
+    "stain": {
+      "p": 0.9,
+      "r": 0.8,
+      "map50": 0.817,
+      "map50_95": 0.613
+    }
+  },
+  "new_data_conf025": {
+    "good": {
+      "images": 60,
+      "with_boxes": 0,
+      "boxes": 0
+    },
+    "scratch": {
+      "images": 50,
+      "with_boxes": 50,
+      "boxes": 50
+    },
+    "dent": {
+      "images": 30,
+      "with_boxes": 30,
+      "boxes": 30
+    },
+    "stain": {
+      "images": 40,
+      "with_boxes": 40,
+      "boxes": 40
+    }
+  },
+  "new_data_conf050": {
+    "good": {
+      "images": 60,
+      "with_boxes": 0,
+      "boxes": 0
+    },
+    "scratch": {
+      "images": 50,
+      "with_boxes": 50,
+      "boxes": 50
+    },
+    "dent": {
+      "images": 30,
+      "with_boxes": 23,
+      "boxes": 23
+    },
+    "stain": {
+      "images": 40,
+      "with_boxes": 40,
+      "boxes": 40
+    }
+  },
+  "note": "v9d adds 5 light-on scratch frames (3 lit + 2 low-light) to v9b; test uses 25 images; val is early-stop val split."
+}

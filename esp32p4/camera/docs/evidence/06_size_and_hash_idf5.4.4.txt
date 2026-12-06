@@ -1,0 +1,87 @@
+SIZE_AND_HASH_START 2026-11-25T14:19:32.7513357+08:00
+PROJECT=E:\Industrial monitoring\esp32p4\camera
+IDF_VERSION ESP-IDF v5.4-dirty
+SIZE Executing action: size
+SIZE Running ninja in directory 'E:\Industrial monitoring\esp32p4\camera\build'
+SIZE Executing "ninja all"...
+SIZE [1/4] C:\WINDOWS\system32\cmd.exe /C "cd /D "E:\Industrial monitoring\esp32p4\camera\build\esp-idf\esptool_py" && D:\espidf\Espressif5.4\python_env\idf5.4_py3.11_env\Scripts\python.exe D:/espidf/Espressif5.4/frameworks/esp-idf-v5.4/components/partition_table/check_sizes.py --offset 0x8000 partition --type app "E:/Industrial monitoring/esp32p4/camera/build/partition_table/partition-table.bin" "E:/Industrial monitoring/esp32p4/camera/build/esp32p4_camera_capture.bin""
+SIZE 
+SIZE esp32p4_camera_capture.bin binary size 0x4cfd0 bytes. Smallest app partition is 0x100000 bytes. 0xb3030 bytes (70%) free.
+SIZE 
+SIZE 
+SIZE [2/4] Performing build step for 'bootloader'
+SIZE 
+SIZE [1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D "E:\Industrial monitoring\esp32p4\camera\build\bootloader\esp-idf\esptool_py" && D:\espidf\Espressif5.4\python_env\idf5.4_py3.11_env\Scripts\python.exe D:/espidf/Espressif5.4/frameworks/esp-idf-v5.4/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x2000 "E:/Industrial monitoring/esp32p4/camera/build/bootloader/bootloader.bin""
+SIZE 
+SIZE 
+SIZE Bootloader binary size 0x56f0 bytes. 0x910 bytes (9%) free.
+SIZE 
+SIZE 
+SIZE 
+SIZE [3/4] No install step for 'bootloader'
+SIZE 
+SIZE [4/4] Completed 'bootloader'
+SIZE 
+SIZE Running ninja in directory 'E:\Industrial monitoring\esp32p4\camera\build'
+SIZE Executing "ninja size"...
+SIZE [0/1] C:\WINDOWS\system32\cmd.exe /C "cd /D "E:\Industrial monitoring\esp32p4\camera\build" && D:\espidf\Espressif5.4\tools\cmake\3.30.2\bin\cmake.exe -D IDF_SIZE_TOOL=D:/espidf/Espressif5.4/python_env/idf5.4_py3.11_env/Scripts/python.exe;-m;esp_idf_size -D "MAP_FILE=E:/Industrial monitoring/esp32p4/camera/build/esp32p4_camera_capture.map" -D OUTPUT_JSON= -P D:/espidf/Espressif5.4/frameworks/esp-idf-v5.4/tools/cmake/run_size_tool.cmake"
+SIZE 
+SIZE_EXIT=0
+--- build/size_idf544.json ---
+{
+    "dram_data": 0,
+    "dram_bss": 0,
+    "dram_rodata": 0,
+    "dram_other": 0,
+    "used_dram": 0,
+    "dram_total": 0,
+    "used_dram_ratio": 0,
+    "dram_remain": 0,
+    "iram_vectors": 0,
+    "iram_text": 0,
+    "iram_other": 0,
+    "used_iram": 0,
+    "iram_total": 0,
+    "used_iram_ratio": 0,
+    "iram_remain": 0,
+    "diram_data": 10409,
+    "diram_bss": 6216,
+    "diram_text": 70638,
+    "diram_vectors": 0,
+    "diram_rodata": 0,
+    "diram_other": 3,
+    "diram_total": 576464,
+    "used_diram": 87266,
+    "used_diram_ratio": 0.15138152599295013,
+    "diram_remain": 489198,
+    "flash_code": 164914,
+    "flash_rodata": 68652,
+    "flash_other": 508,
+    "used_flash_non_ram": 234074,
+    "total_size": 315121
+}
+
+BIN_PATH=E:\Industrial monitoring\esp32p4\camera\build\esp32p4_camera_capture.bin
+BIN_BYTES=315344
+BIN_SHA256=BF5882491FC43DCD90EDBF9AF68419A7D68527F1D3BE3247C0963A0CB4E21FBE
+BOOTLOADER_BYTES=22256
+BOOTLOADER_SHA256=6306F136B8D638D29D24802D58F69F89691E6CC5044835A1609A928D51DF6F29
+SDKCONFIG_SHA256=B7F367F70AE3DC248680766CBF0AC5C109F5E9605EEA169E5AE404F863159915
+GIT_HEAD=7b6d3f2553a65786849b0dea3d63c4b1c07cf8d7
+--- sdkconfig selected ---
+CFG CONFIG_IDF_TARGET="esp32p4"
+CFG CONFIG_ESPTOOLPY_FLASHSIZE="16MB"
+CFG CONFIG_CAMERA_CAPTURE_SAMPLE_COUNT=10
+CFG CONFIG_CAMERA_CAPTURE_SOAK_SECONDS=300
+CFG CONFIG_CAMERA_CAPTURE_JPEG_QUALITY=80
+CFG CONFIG_CAMERA_CAPTURE_FRAME_BUFFERS=3
+CFG CONFIG_CAMERA_CAPTURE_SCCB_SDA=6
+CFG CONFIG_CAMERA_CAPTURE_SCCB_SCL=7
+CFG CONFIG_SPIRAM=y
+CFG CONFIG_SPIRAM_MODE_HEX=y
+CFG CONFIG_SPIRAM_SPEED_200M=y
+CFG CONFIG_SPIRAM_USE_MALLOC=y
+CFG CONFIG_ESP_CONSOLE_UART_BAUDRATE=115200
+CFG CONFIG_FREERTOS_HZ=1000
+CFG CONFIG_CAMERA_OV5645=y
+SIZE_AND_HASH_END 2026-11-25T14:19:41.3750595+08:00

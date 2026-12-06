@@ -1,0 +1,46 @@
+FLASH_START=2026-11-24T12:20:06.8651354+08:00 PORT=COM12
+Executing action: flash
+Running ninja in directory 'E:\Industrial monitoring\esp32p4\psram_test\build'
+Executing "ninja flash"...
+[1/5] cmd.exe /C "cd /D "E:\Industrial monitoring\esp32p4\psram_test\build\esp-idf\esptool_py" && D:\espidf\Espressif5.4\python_env\idf5.3_py3.11_env\Scripts\python.exe D:/espidf/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 partition --type app "E:/Industrial monitoring/esp32p4/psram_test/build/partition_table/partition-table.bin" "E:/Industrial monitoring/esp32p4/psram_test/build/psram_test.bin""
+psram_test.bin binary size 0x33ba0 bytes. Smallest app partition is 0x100000 bytes. 0xcc460 bytes (80%) free.
+
+[2/5] Performing build step for 'bootloader'
+[1/1] cmd.exe /C "cd /D "E:\Industrial monitoring\esp32p4\psram_test\build\bootloader\esp-idf\esptool_py" && D:\espidf\Espressif5.4\python_env\idf5.3_py3.11_env\Scripts\python.exe D:/espidf/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x2000 "E:/Industrial monitoring/esp32p4/psram_test/build/bootloader/bootloader.bin""
+
+Bootloader binary size 0x5450 bytes. 0xbb0 bytes (12%) free.
+
+
+
+[2/3] cmd.exe /C "cd /D D:\espidf\Espressif\frameworks\esp-idf-v5.3.1\components\esptool_py && D:\espidf\Espressif5.4\tools\cmake\3.24.0\bin\cmake.exe -D IDF_PATH=D:/espidf/Espressif/frameworks/esp-idf-v5.3.1 -D SERIAL_TOOL=D:/espidf/Espressif5.4/python_env/idf5.3_py3.11_env/Scripts/python.exe;;D:/espidf/Espressif/frameworks/esp-idf-v5.3.1/components/esptool_py/esptool/esptool.py;--chip;esp32p4 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -esptool.py --chip esp32p4 -p COM12 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x2000 bootloader/bootloader.bin 0x10000 psram_test.bin 0x8000 partition_table/partition-table.bin
+
+esptool.py v4.11.0
+
+Serial port COM12
+
+Connecting....
+
+Chip is ESP32-P4 (revision v1.3)
+
+Features: High-Performance MCU
+
+Crystal is 40MHz
+
+MAC: e8:f6:0a:e0:1a:c3
+
+Uploading stub...
+
+Running stub...
+
+Stub running...
+
+Changing baud rate to 460800
+
+Changed.
+
+Configuring flash size...
+
+
+
+A fatal error occurred: bootloader/bootloader.bin requires chip revision in range [v0.1 - v0.99] (this chip is revision v1.3). Use --force to flash anyway.
+

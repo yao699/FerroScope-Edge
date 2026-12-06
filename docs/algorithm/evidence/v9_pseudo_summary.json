@@ -1,0 +1,9 @@
+{
+  "pseudo_images": 180,
+  "pseudo_images_with_boxes": 27,
+  "boxes": {
+    "scratch": 7,
+    "dent": 20
+  },
+  "note": "v4 pseudo-labels, class-filtered; good empty; scratch duplicated to class 2"
+}

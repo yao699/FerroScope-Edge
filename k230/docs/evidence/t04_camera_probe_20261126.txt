@@ -1,0 +1,23 @@
+T04 摄像头实机探测证据（CanMV IDE / USB CDC）
+采集日期：2026-11-26（Asia/Shanghai）
+板卡：01Studio CanMV-K230-LP4-V3.0，板载 OV5647（CSI2/I2C4）
+运行方式：CanMV IDE 通过 USB CDC 连接板卡 REPL，运行 k230/camera_lcd/ide_probe_camera.py
+说明：COM 口号从略；本文件逐字保存用户回传的 IDE 输出，未改写、未补造字段。
+固件（运行输出自报）：CanMV v1.8-85-g80daa49 (based on Micropython e00a144) on 2026-11-26; k230_canmv_v3p0 with K230
+LCD：未接 FFC，本次探测不初始化、不访问 LCD。
+
+--- 原始输出开始 ---
+find sensor ov5647_csi2, type 13, output 1920x1080@30
+deprecated function
+sensor(0), mode 0, buffer_num 4, buffer_size 0
+deprecated function
+T04_CAMERA_PROBE {'task': 'T04', 'sensor_id': 2, 'image_height': 480, 'ok': True, 'probe': 'camera_only', 'board': '01Studio CanMV-K230-LP4-V3.0', 'lcd_used': False, 'image_width': 800, 'pixformat': 'RGB565', 'expected_sensor': 'OV5647 onboard CSI2/I2C4', 'height': 480, 'width': 800}
+CanMV v1.8-85-g80daa49(based on Micropython e00a144) on 2026-11-26; k230_canmv_v3p0 with K230
+--- 原始输出结束 ---
+
+结论（仅限摄像头/环境）：
+- 摄像头 PASS：驱动识别到 ov5647_csi2（type 13，传感器输出 1920x1080@30）；脚本绑定 sensor_id=2，抓帧成功，ok=True。
+- 采集参数：800x480，RGB565；返回 width=800、height=480、image_width=800、image_height=480。
+- 固件实际运行版本为 CanMV v1.8-85；与仓库固定的 v1.0 镜像不是同一版本，已在报告“遗留/差异”中单列。
+- LCD 未接 FFC：本次没有任何 LCD 初始化、预览、花屏或帧率证据，保持 UNVERIFIED。
+- 未采集 10 张实机样张，未测实机 FPS/曝光；这些项目仍未完成。

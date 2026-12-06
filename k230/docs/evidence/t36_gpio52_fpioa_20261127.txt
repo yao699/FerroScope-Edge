@@ -1,0 +1,40 @@
+T36 GPIO52 / FPIOA runtime evidence
+Date: 2026-11-27 13:42 +08:00
+Host: Windows, repository E:\Industrial monitoring
+Board: 01Studio CanMV-K230-LP4-V3.0
+Firmware observed: CanMV v1.8-85-g80daa49 (MicroPython e00a144, 2026-11-26)
+Connection: USB CDC REPL, COM16, 115200 8N1 (mpremote 1.29.0)
+Scope: runtime pin-function query only. No dts/schematic source was available;
+therefore the DTS/board-level reservation of GPIO52 remains UNVERIFIED.
+
+Enumeration (PowerShell):
+  Get-CimInstance Win32_SerialPort -> COM16, USB Serial Device, Status OK
+  Get-PnpDevice -> CanMV WPD USB\VID_1209&PID_ABD1&MI_02, Status OK
+                   USB 串行设备 (COM16) USB\VID_1209&PID_ABD1&MI_00, Status OK
+                   USB-Enhanced-SERIAL CH343 (COM12), Status OK
+
+Commands and actual output:
+  python -m mpremote connect COM16 exec "from machine import Pin; print('PIN_VALUE', Pin(52, Pin.IN, Pin.PULL_UP).value())"
+  PIN_VALUE 1
+
+  python -m mpremote connect COM16 exec "from machine import FPIOA; f=FPIOA(); print('PIN_FUNC', f.get_pin_func(52)); print('UART3_RTS', f.get_pin_num(FPIOA.UART3_RTS)); print('PWM4', f.get_pin_num(FPIOA.PWM4)); print('IIC3_SCL', f.get_pin_num(FPIOA.IIC3_SCL))"
+  PIN_FUNC 52
+  UART3_RTS None
+  PWM4 None
+  IIC3_SCL 36
+
+  python -m mpremote connect COM16 exec "from machine import FPIOA; print(FPIOA().help(52))"
+  |pin num          |52                                                          |
+  |current config   |GPIO52,ie:1,oe:0,pd:0,pu:0,msc:0-3.3,ds:7,st:1,sl:0,di:1    |
+  |can be function  |GPIO52/UART3_RTS/PWM4/IIC3_SCL/RESV                         |
+  None
+
+Interpretation:
+- GPIO52 currently reads 1 with an internal pull-up; it is currently mapped to
+  GPIO52 (function id 52), not owned by UART3_RTS, PWM4 or IIC3_SCL.
+- The runtime allows GPIO52 / UART3_RTS / PWM4 / IIC3_SCL / RESV. UART3_RTS and
+  PWM4 have no currently assigned pin; IIC3_SCL is on pin 36.
+- This proves the runtime state at the time of the query, not the board DTS or
+  schematic reservation. Do not claim DTS-level exclusivity.
+- `probe_pin.py` re-applies `FPIOA.GPIO52` and configures input pull-up before
+  any read; the pin remains configurable with `--pin`.

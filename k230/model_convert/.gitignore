@@ -1,0 +1,7 @@
+.venv/
+artifacts/
+logs/*.log
+*.onnx
+*.kmodel
+__pycache__/
+*.pyc

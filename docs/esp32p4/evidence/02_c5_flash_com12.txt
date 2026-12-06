@@ -1,0 +1,26 @@
+T56 C5 flash on COM12
+TIME=2026-12-02T11:21:34+08:00
+BUILD_DIR=E:\Industrial monitoring\esp32p4\comm\c5_mqtt_bridge\build
+COMMAND=esptool --chip esp32c5 -p COM12 -b 460800 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 4MB 0x2000 bootloader/bootloader.bin 0x8000 partition_table/partition-table.bin 0x10000 c5_mqtt_bridge.bin
+esptool.py v4.14.0
+Serial port COM12
+Connecting....
+Chip is ESP32-C5HF4 (revision v1.0)
+Features: Wi-Fi 6 (dual-band), BT 5 (LE), IEEE802.15.4, Single Core + LP Core, 240MHz, Embedded Flash 4MB (XMC), No Embedded PSRAM
+Crystal is 48MHz
+MAC: d0:cf:13:ff:fe:e1:f3:50
+BASE MAC: d0:cf:13:e1:f3:50
+MAC_EXT: ff:fe
+Using the new stub flasher.
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+
+A fatal error occurred: bootloader/bootloader.bin requires chip revision v0.99 or lower (this chip is revision v1.0). Use --force to flash anyway.
+EXIT_CODE=2
+BIN_SHA256=A1D8F1DDAD36A1248127EE8594D40FE47CDE18C7F105311D378C4FDD7927D6A5
+BIN_BYTES=185600
+BOOTLOADER_SHA256=F1D9BDC4D3124E8C873A6D47D2F0426D86FE7B55D4B2BA6C13D62547A278390E

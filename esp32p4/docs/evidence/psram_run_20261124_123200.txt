@@ -1,0 +1,168 @@
+# capture_start=2026-11-24T12:32:40.746421
+# port=COM12 baud=115200 seconds=660.0
+ESP-ROM:esp32p4-eco2-20240710
+Build:Jul 10 2024
+rst:0x1 (POWERON),boot:0x11f (SPI_FAST_FLASH_BOOT)
+SPI mode:DIO, clock div:1
+load:0x4ff33ce0,len:0x1674
+load:0x4ff2abd0,len:0xe7c
+load:0x4ff2cbd0,len:0x3344
+entry 0x4ff2abda
+I (25) boot: ESP-IDF v5.4.4 2nd stage bootloader
+I (26) boot: compile time Nov 24 2026 12:27:24
+I (26) boot: Multicore bootloader
+I (27) boot: chip revision: v1.3
+I (29) boot: efuse block revision: v0.3
+I (32) boot.esp32p4: SPI Speed      : 80MHz
+I (36) boot.esp32p4: SPI Mode       : DIO
+I (40) boot.esp32p4: SPI Flash Size : 16MB
+I (44) boot: Enabling RNG early entropy source...
+I (48) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (70) boot:  2 factory          factory app      00 00 00010000 00100000
+I (78) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=40020020 size=0adbch ( 44476) map
+I (96) esp_image: segment 1: paddr=0001ade4 vaddr=30100000 size=00068h (   104) load
+I (98) esp_image: segment 2: paddr=0001ae54 vaddr=4ff00000 size=051c4h ( 20932) load
+I (107) esp_image: segment 3: paddr=00020020 vaddr=40000020 size=164dch ( 91356) map
+I (126) esp_image: segment 4: paddr=00036504 vaddr=4ff051c4 size=0a8f8h ( 43256) load
+I (136) esp_image: segment 5: paddr=00040e04 vaddr=4ff0fb00 size=02d7ch ( 11644) load
+I (143) boot: Loaded app from partition at offset 0x10000
+I (143) boot: Disabling RNG early entropy source...
+[0;32mI (156) hex_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (156) hex_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (157) hex_psram: DriveStr.    : 0x00 (25 Ohm)[0m
+[0;32mI (160) hex_psram: dev id       : 0x03 (generation 4)[0m
+[0;32mI (166) hex_psram: density      : 0x07 (256 Mbit)[0m
+[0;32mI (171) hex_psram: good-die     : 0x06 (Pass)[0m
+[0;32mI (176) hex_psram: SRF          : 0x02 (Slow Refresh)[0m
+[0;32mI (182) hex_psram: BurstType    : 0x00 ( Wrap)[0m
+[0;32mI (187) hex_psram: BurstLen     : 0x03 (2048 Byte)[0m
+[0;32mI (192) hex_psram: BitMode      : 0x01 (X16 Mode)[0m
+[0;32mI (198) hex_psram: Readlatency  : 0x04 (14 cycles@Fixed)[0m
+[0;32mI (204) hex_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (209) MSPI DQS: tuning success, best phase id is 0[0m
+[0;32mI (382) MSPI DQS: tuning success, best delayline id is 17[0m
+[0;32mI (383) esp_psram: Found 32MB PSRAM device[0m
+[0;32mI (383) esp_psram: Speed: 200MHz[0m
+[0;32mI (386) hex_psram: psram CS IO is dedicated[0m
+[0;32mI (391) cpu_start: Multicore app[0m
+[0;32mI (1301) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1310) cpu_start: GPIO 38 and 37 are used as console UART I/O pins[0m
+[0;32mI (1310) cpu_start: Pro cpu start user code[0m
+[0;32mI (1310) cpu_start: cpu freq: 360000000 Hz[0m
+[0;32mI (1315) app_init: Application information:[0m
+[0;32mI (1320) app_init: Project name:     psram_test[0m
+[0;32mI (1325) app_init: App version:      7b6d3f2-dirty[0m
+[0;32mI (1331) app_init: Compile time:     Nov 24 2026 12:26:25[0m
+[0;32mI (1337) app_init: ELF file SHA256:  9c4390abf...[0m
+[0;32mI (1342) app_init: ESP-IDF:          v5.4.4[0m
+[0;32mI (1347) efuse_init: Min chip rev:     v0.1[0m
+[0;32mI (1352) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (1357) efuse_init: Chip rev:         v1.3[0m
+[0;32mI (1362) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1369) heap_init: At 4FF14040 len 00026F80 (155 KiB): RETENT_RAM[0m
+[0;32mI (1376) heap_init: At 4FF3AFC0 len 00004BF0 (18 KiB): RAM[0m
+[0;32mI (1382) heap_init: At 4FF40000 len 00060000 (384 KiB): RAM[0m
+[0;32mI (1388) heap_init: At 50108080 len 00007F80 (31 KiB): RTCRAM[0m
+[0;32mI (1395) heap_init: At 30100068 len 00001F98 (7 KiB): TCM[0m
+[0;32mI (1401) esp_psram: Adding pool of 32768K of PSRAM memory to heap allocator[0m
+[0;32mI (1409) spi_flash: detected chip: generic[0m
+[0;32mI (1413) spi_flash: flash io: dio[0m
+[0;32mI (1418) main_task: Started on CPU0[0m
+[0;32mI (1458) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1458) main_task: Calling app_main()[0m
+[0;32mI (1458) psram_test: ================================================================[0m
+[0;32mI (1468) psram_test:  ESP32-P4 PSRAM validation firmware[0m
+[0;32mI (1478) psram_test:  build        : Nov 24 2026 12:32:23[0m
+[0;32mI (1478) psram_test:  IDF version  : v5.4.4[0m
+[0;32mI (1488) psram_test:  chip         : ESP32-P4 (model=18, rev=103, cores=2, features=0x00000000)[0m
+[0;32mI (1498) psram_test:  flash        : 16777216 bytes (16 MiB)[0m
+[0;32mI (1498) psram_test:  psram init   : yes[0m
+[0;32mI (1508) psram_test:  psram size   : 33554432 bytes (32 MiB) [physical, from bootloader][0m
+[0;32mI (1518) psram_test:  psram heap   : total=33554432 bytes (32 MiB), free=33551708 bytes, largest=33030144 bytes[0m
+[0;32mI (1528) psram_test:  psram config : mode=HEX speed=200 MHz memtest=1[0m
+[0;32mI (1528) psram_test:  board match  : 32 MiB PSRAM -> WT01P4C5-S1-N16R32[0m
+[0;32mI (1538) psram_test: PSRAM_INFO:initialized=1;physical_bytes=33554432;heap_total=33554432;heap_free=33551708;largest_block=33030144;flash_bytes=16777216;idf=v5.4.4[0m
+[0;32mI (1558) psram_test: capacity: probing 8048 pages (32964608 bytes, 31.44 MiB)[0m
+[0;32mI (1578) psram_test: PSRAM_TEST:capacity;pages=8048;bytes=32964608;errors=0;status=PASS[0m
+[0;32mI (1578) psram_test: patterns: 1048576 bytes, 6 data patterns + walking-one[0m
+[0;32mI (1618) psram_test: patterns: pattern 0 (0x00) errors=0[0m
+[0;32mI (1648) psram_test: patterns: pattern 1 (0xFF) errors=0[0m
+[0;32mI (1678) psram_test: patterns: pattern 2 (0x55) errors=0[0m
+[0;32mI (1708) psram_test: patterns: pattern 3 (0xAA) errors=0[0m
+[0;32mI (1748) psram_test: patterns: pattern 4 (increment) errors=0[0m
+[0;32mI (1778) psram_test: patterns: pattern 5 (address-xor) errors=0[0m
+[0;32mI (1808) psram_test: PSRAM_TEST:patterns;bytes=1048576;errors=0;status=PASS[0m
+[0;32mI (1808) psram_test: bandwidth: buffer=4194304 bytes per direction, 3 rounds, cache writeback/invalidate included[0m
+[0;32mI (1988) psram_test: bandwidth: round 1 write=85.83 MB/s read=97.33 MB/s memcpy=57.36 MB/s checksum=0x4b6e9188[0m
+[0;32mI (2148) psram_test: bandwidth: round 2 write=85.91 MB/s read=97.32 MB/s memcpy=57.39 MB/s checksum=0x4b6e9188[0m
+[0;32mI (2318) psram_test: bandwidth: round 3 write=85.86 MB/s read=97.33 MB/s memcpy=57.40 MB/s checksum=0x4b6e9188[0m
+[0;32mI (2318) psram_test: PSRAM_TEST:bandwidth;bytes=4194304;write_avg=85.87;write_best=85.91;read_avg=97.33;read_best=97.33;copy_avg=57.38;copy_best=57.40;status=PASS[0m
+[0;32mI (2328) psram_test: stability: block=262144 bytes, duration=600 s, error criterion = 0[0m
+[0;32mI (12338) psram_test: stability: elapsed=10 s iterations=1232 verified=308.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (22348) psram_test: stability: elapsed=20 s iterations=2464 verified=616.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (32348) psram_test: stability: elapsed=30 s iterations=3694 verified=923.50 MiB errors=0 cache_errors=0[0m
+[0;32mI (42338) psram_test: stability: elapsed=40 s iterations=4925 verified=1231.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (52338) psram_test: stability: elapsed=50 s iterations=6155 verified=1538.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (62348) psram_test: stability: elapsed=60 s iterations=7387 verified=1846.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (72348) psram_test: stability: elapsed=70 s iterations=8617 verified=2154.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (82338) psram_test: stability: elapsed=80 s iterations=9848 verified=2462.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (92338) psram_test: stability: elapsed=90 s iterations=11078 verified=2769.50 MiB errors=0 cache_errors=0[0m
+[0;32mI (102338) psram_test: stability: elapsed=100 s iterations=12309 verified=3077.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (112348) psram_test: stability: elapsed=110 s iterations=13540 verified=3385.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (122338) psram_test: stability: elapsed=120 s iterations=14771 verified=3692.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (132338) psram_test: stability: elapsed=130 s iterations=16001 verified=4000.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (142338) psram_test: stability: elapsed=140 s iterations=17232 verified=4308.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (152348) psram_test: stability: elapsed=150 s iterations=18464 verified=4616.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (162348) psram_test: stability: elapsed=160 s iterations=19694 verified=4923.50 MiB errors=0 cache_errors=0[0m
+[0;32mI (172338) psram_test: stability: elapsed=170 s iterations=20925 verified=5231.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (182338) psram_test: stability: elapsed=180 s iterations=22155 verified=5538.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (192348) psram_test: stability: elapsed=190 s iterations=23387 verified=5846.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (202348) psram_test: stability: elapsed=200 s iterations=24617 verified=6154.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (212338) psram_test: stability: elapsed=210 s iterations=25848 verified=6462.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (222338) psram_test: stability: elapsed=220 s iterations=27078 verified=6769.50 MiB errors=0 cache_errors=0[0m
+[0;32mI (232338) psram_test: stability: elapsed=230 s iterations=28309 verified=7077.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (242348) psram_test: stability: elapsed=240 s iterations=29540 verified=7385.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (252338) psram_test: stability: elapsed=250 s iterations=30771 verified=7692.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (262338) psram_test: stability: elapsed=260 s iterations=32001 verified=8000.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (272338) psram_test: stability: elapsed=270 s iterations=33232 verified=8308.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (282348) psram_test: stability: elapsed=280 s iterations=34464 verified=8616.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (292348) psram_test: stability: elapsed=290 s iterations=35694 verified=8923.50 MiB errors=0 cache_errors=0[0m
+[0;32mI (302338) psram_test: stability: elapsed=300 s iterations=36925 verified=9231.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (312338) psram_test: stability: elapsed=310 s iterations=38155 verified=9538.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (322348) psram_test: stability: elapsed=320 s iterations=39387 verified=9846.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (332348) psram_test: stability: elapsed=330 s iterations=40617 verified=10154.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (342338) psram_test: stability: elapsed=340 s iterations=41848 verified=10462.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (352338) psram_test: stability: elapsed=350 s iterations=43078 verified=10769.50 MiB errors=0 cache_errors=0[0m
+[0;32mI (362338) psram_test: stability: elapsed=360 s iterations=44309 verified=11077.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (372348) psram_test: stability: elapsed=370 s iterations=45540 verified=11385.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (382338) psram_test: stability: elapsed=380 s iterations=46771 verified=11692.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (392338) psram_test: stability: elapsed=390 s iterations=48001 verified=12000.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (402338) psram_test: stability: elapsed=400 s iterations=49232 verified=12308.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (412348) psram_test: stability: elapsed=410 s iterations=50464 verified=12616.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (422348) psram_test: stability: elapsed=420 s iterations=51694 verified=12923.50 MiB errors=0 cache_errors=0[0m
+[0;32mI (432338) psram_test: stability: elapsed=430 s iterations=52925 verified=13231.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (442338) psram_test: stability: elapsed=440 s iterations=54155 verified=13538.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (452348) psram_test: stability: elapsed=450 s iterations=55387 verified=13846.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (462348) psram_test: stability: elapsed=460 s iterations=56617 verified=14154.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (472338) psram_test: stability: elapsed=470 s iterations=57848 verified=14462.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (482338) psram_test: stability: elapsed=480 s iterations=59078 verified=14769.50 MiB errors=0 cache_errors=0[0m
+[0;32mI (492338) psram_test: stability: elapsed=490 s iterations=60309 verified=15077.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (502348) psram_test: stability: elapsed=500 s iterations=61540 verified=15385.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (512338) psram_test: stability: elapsed=510 s iterations=62771 verified=15692.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (522338) psram_test: stability: elapsed=520 s iterations=64001 verified=16000.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (532338) psram_test: stability: elapsed=530 s iterations=65232 verified=16308.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (542348) psram_test: stability: elapsed=540 s iterations=66464 verified=16616.00 MiB errors=0 cache_errors=0[0m
+[0;32mI (552348) psram_test: stability: elapsed=550 s iterations=67694 verified=16923.50 MiB errors=0 cache_errors=0[0m
+[0;32mI (562338) psram_test: stability: elapsed=560 s iterations=68925 verified=17231.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (572338) psram_test: stability: elapsed=570 s iterations=70155 verified=17538.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (582348) psram_test: stability: elapsed=580 s iterations=71387 verified=17846.75 MiB errors=0 cache_errors=0[0m
+[0;32mI (592348) psram_test: stability: elapsed=590 s iterations=72617 verified=18154.25 MiB errors=0 cache_errors=0[0m
+[0;32mI (602438) psram_test: PSRAM_STRESS_RESULT:block_bytes=262144;duration_s=600;iterations=73847;verified_bytes=19358547968;errors=0;cache_errors=0;retention_errors=0;status=PASS[0m
+[0;32mI (602448) psram_test: PSRAM_SUMMARY:capacity_ok=1;patterns_ok=1;bandwidth_ok=1;stability_ok=1;status=PASS[0m
+[0;32mI (602458) psram_test: PSRAM_TEST_DONE status=PASS[0m
+# capture_end=2026-11-24T12:43:40.685484
+# elapsed_s=660.1 bytes=14536 lines=164

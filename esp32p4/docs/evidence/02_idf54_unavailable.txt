@@ -1,0 +1,9 @@
+IDF54_CHECK_START=2026-11-24T12:10:24.5075348+08:00
+IDF54_PATH=D:\espidf\Espressif5.4\frameworks\esp-idf-v5.4
+=== dot-source export.ps1 ===
+System.Management.Automation.RemoteException
+ERROR: ESP-IDF Python virtual environment not found. Please run the install script to set it up before proceeding.
+管道元素中的“.”后面的表达式生成无效的对象。该表达式必须生成命令名称、脚本块或 CommandInfo 对象。
+IDF54_EXPORT_EXIT=1
+python_env_present=False
+decision=use ESP-IDF v5.3.1 at D:\espidf\Espressif\frameworks\esp-idf-v5.3.1

@@ -1,0 +1,12 @@
+{
+  "train_images": 259,
+  "val_images": 14,
+  "test_images": 7,
+  "new_label_boxes": {
+    "1": 45,
+    "0": 50,
+    "2": 50,
+    "3": 40
+  },
+  "note": "new v2 labels human-reviewed; scratch duplicated 0->2; stain 2->3"
+}

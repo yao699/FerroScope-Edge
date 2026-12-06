@@ -1,0 +1,51 @@
+HOST_TOOL_TEST_START 2026-11-24T12:36:59.7165195+08:00
+PYTHON=D:\espidf\Espressif5.4\python_env\idf5.3_py3.11_env\Scripts\python.exe
+PY_VERSION Python 3.11.15
+CMD: python capture_serial.py --help
+OUT usage: capture_serial.py [-h] --port PORT [--baud BAUD] [--out OUT]
+OUT                          [--count COUNT] [--timeout TIMEOUT]
+OUT 
+OUT Capture JPEG frames streamed by esp32p4/camera over UART0.
+OUT 
+OUT Protocol (little endian, see main/camera_capture.c):
+OUT 
+OUT     uint32 magic       = 0x314D4143 ("CAM1")
+OUT     uint16 version     = 1
+OUT     uint16 index
+OUT     uint16 width
+OUT     uint16 height
+OUT     uint32 jpeg_size
+OUT     uint32 crc32       CRC-32 (zlib) of the JPEG payload
+OUT     uint32 rgb_size
+OUT     uint32 timestamp_ms
+OUT     <jpeg_size bytes JPEG, SOI..EOI>
+OUT     uint32 end_magic   = 0x31444E45 ("END1")
+OUT 
+OUT Example:
+OUT     python capture_serial.py --port COM7 --out samples --count 10 --timeout 120
+OUT 
+OUT Exit codes: 0 = requested samples saved and CRC valid; 2 = device reported
+OUT CAMERA_RESULT status=FAIL; 3 = timeout/incomplete; 4 = serial error.
+OUT 
+OUT options:
+OUT   -h, --help         show this help message and exit
+OUT   --port PORT        serial port, e.g. COM7 or /dev/ttyACM0
+OUT   --baud BAUD
+OUT   --out OUT          output directory for JPEG samples
+OUT   --count COUNT      number of frames to save
+OUT   --timeout TIMEOUT  overall capture timeout in seconds
+HELP_EXIT=0
+CMD: python capture_serial.py --port COM99 --count 1 --timeout 1
+OUT ERROR: cannot open COM99: could not open port 'COM99': FileNotFoundError(2, 'ϵͳ�Ҳ���ָ�����ļ���', None, 2)
+BAD_PORT_EXIT=4
+CMD: python test_capture_serial.py
+OUT test_incomplete_stream_returns_none (__main__.ProtocolTest.test_incomplete_stream_returns_none) ... ok
+OUT test_reads_frame_after_text_logs (__main__.ProtocolTest.test_reads_frame_after_text_logs) ... ok
+OUT test_rejects_bad_end_marker (__main__.ProtocolTest.test_rejects_bad_end_marker) ... ok
+OUT System.Management.Automation.RemoteException
+OUT ----------------------------------------------------------------------
+OUT Ran 3 tests in 0.000s
+OUT System.Management.Automation.RemoteException
+OUT OK
+UNITTEST_EXIT=0
+HOST_TOOL_TEST_END 2026-11-24T12:37:00.3879273+08:00

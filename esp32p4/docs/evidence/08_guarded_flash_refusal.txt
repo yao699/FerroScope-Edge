@@ -1,0 +1,11 @@
+GUARD_TEST_START=2026-11-24T12:11:13.1119640+08:00
+COMMAND=flash_and_capture.ps1 -Port COM99 (nonexistent port)
+Serial port COM99 does not exist on this host; refusing to flash.
+At E:\Industrial monitoring\esp32p4\scripts\flash_and_capture.ps1:44 char:5
++     throw "Serial port $Port does not exist on this host; refusing to ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Serial port COM...using to flash.:String) [], RuntimeException
+    + FullyQualifiedErrorId : Serial port COM99 does not exist on this host; refusing to flash.
+ 
+GUARD_EXIT=1
+EXPECTED=non-zero; script must refuse before invoking esptool

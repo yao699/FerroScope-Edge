@@ -1,0 +1,3 @@
+# PC host runtime extras (not needed for replay-only)
+paho-mqtt==2.2.0
+pyserial==3.5

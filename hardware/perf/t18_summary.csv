@@ -1,0 +1,22 @@
+metric,value,unit,status,note
+inference_samples,102,samples,measured,34 model loads x 3 kpu.run; no camera/preprocess/NMS
+inference_min_ms,18.567,ms,measured,all 102 samples
+inference_median_ms,18.778,ms,measured,all 102 samples
+inference_mean_ms,18.8486,ms,measured,all 102 samples
+inference_p95_ms,19.011,ms,measured,all 102 samples
+inference_max_ms,20.692,ms,measured,all 102 samples
+inference_warm_mean_ms,18.7114,ms,measured,68 samples excluding first run after each load
+inference_warm_median_ms,18.686,ms,measured,68 samples excluding first run after each load
+model_load_min_ms,727.729,ms,measured,34 loads
+model_load_mean_ms,728.616,ms,measured,34 loads
+model_load_max_ms,730.223,ms,measured,34 loads
+mem_free_after_load_max,1042528,B,measured,first load; later loads ~1034592 B
+mem_free_after_load_min,1034592,B,measured,rounds 2-34
+mem_free_after_3runs_first,1027136,B,measured,round 1 after 3 runs
+mem_free_after_3runs_last,1019200,B,measured,round 34 after 3 runs
+end_to_end_fps,,fps,blocked,D-016 power limit; T53 had 0 valid steady runs; no 300-frame run
+capture_only_fps,29.175,fps,referenced,T39 800x480 RGB565 30 frames; not end-to-end
+software_trigger_to_capture_ms,10-11,ms,referenced,T13 software_bench; not photoelectric
+hardware_trigger_latency,,ms,blocked,no photoelectric sensor connected; T37 BLOCKED
+power,,W,blocked,no USB power meter/INA219; no external 5V/2A supply
+temperature,,C,blocked,no IR thermometer/thermocouple; board sensor not exposed

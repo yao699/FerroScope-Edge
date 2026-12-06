@@ -1,0 +1,291 @@
+{
+  "weights": "E:\\Industrial monitoring\\algorithm\\train\\runs\\t08_full_v5_e120\\weights\\best.pt",
+  "data": "E:\\Industrial monitoring\\algorithm\\artifacts\\full_v5_dataset\\data.yaml",
+  "conf": 0.25,
+  "test": {
+    "map50": 0.4975,
+    "map50_95": 0.174125,
+    "per_class": {
+      "scratch": {
+        "p": 0.0,
+        "r": 0.0,
+        "map50": 0.0,
+        "map50_95": 0.0
+      },
+      "dent": {
+        "p": 1.0,
+        "r": 1.0,
+        "map50": 0.995,
+        "map50_95": 0.398
+      },
+      "crack": {
+        "p": 1.0,
+        "r": 1.0,
+        "map50": 0.995,
+        "map50_95": 0.2985
+      },
+      "stain": {
+        "p": 0.0,
+        "r": 0.0,
+        "map50": 0.0,
+        "map50_95": 0.0
+      }
+    }
+  },
+  "good": {
+    "images": 30,
+    "boxes": 11,
+    "class_counts": {
+      "scratch": 8,
+      "stain": 3
+    },
+    "per_image": {
+      "good_crack_001.png": [],
+      "good_crack_002.png": [],
+      "good_crack_003.png": [
+        "scratch",
+        "scratch"
+      ],
+      "good_crack_004.png": [],
+      "good_crack_005.png": [
+        "scratch"
+      ],
+      "good_crack_006.png": [],
+      "good_crack_007.png": [
+        "scratch",
+        "scratch",
+        "scratch"
+      ],
+      "good_crack_008.png": [],
+      "good_crack_009.png": [],
+      "good_crack_010.png": [
+        "stain",
+        "stain"
+      ],
+      "good_dent_001.png": [],
+      "good_dent_002.png": [],
+      "good_dent_003.png": [],
+      "good_dent_004.png": [
+        "stain"
+      ],
+      "good_dent_005.png": [],
+      "good_dent_006.png": [],
+      "good_dent_007.png": [],
+      "good_dent_008.png": [],
+      "good_dent_009.png": [],
+      "good_dent_010.png": [],
+      "good_scratch_001.png": [],
+      "good_scratch_002.png": [],
+      "good_scratch_003.png": [],
+      "good_scratch_004.png": [
+        "scratch"
+      ],
+      "good_scratch_005.png": [],
+      "good_scratch_006.png": [],
+      "good_scratch_007.png": [
+        "scratch"
+      ],
+      "good_scratch_008.png": [],
+      "good_scratch_009.png": [],
+      "good_scratch_010.png": []
+    }
+  },
+  "clean": {
+    "images": 10,
+    "boxes": 7,
+    "class_counts": {
+      "scratch": 7
+    },
+    "per_image": {
+      "t13_20250101_081300_780983.jpg": [],
+      "t13_20250101_081305_786345.jpg": [],
+      "t13_20250101_081311_791755.jpg": [],
+      "t13_20250101_081413_853679.jpg": [
+        "scratch"
+      ],
+      "t13_20250101_081420_860557.jpg": [
+        "scratch"
+      ],
+      "t13_20250101_081426_867449.jpg": [
+        "scratch"
+      ],
+      "t13_20250101_081433_874320.jpg": [
+        "scratch"
+      ],
+      "t13_20250101_081440_881159.jpg": [
+        "scratch"
+      ],
+      "t13_20250101_081447_888052.jpg": [
+        "scratch"
+      ],
+      "t13_20250101_081454_894935.jpg": [
+        "scratch"
+      ]
+    }
+  },
+  "per_class_folders": {
+    "scratch": {
+      "images": 10,
+      "boxes": 18,
+      "class_counts": {
+        "scratch": 18
+      },
+      "per_image": {
+        "scratch_001.png": [
+          "scratch"
+        ],
+        "scratch_002.png": [
+          "scratch",
+          "scratch"
+        ],
+        "scratch_003.png": [
+          "scratch"
+        ],
+        "scratch_004.png": [
+          "scratch",
+          "scratch",
+          "scratch",
+          "scratch",
+          "scratch",
+          "scratch"
+        ],
+        "scratch_005.png": [
+          "scratch"
+        ],
+        "scratch_006.png": [
+          "scratch"
+        ],
+        "scratch_007.png": [
+          "scratch"
+        ],
+        "scratch_008.png": [
+          "scratch",
+          "scratch",
+          "scratch"
+        ],
+        "scratch_009.png": [
+          "scratch"
+        ],
+        "scratch_010.png": [
+          "scratch"
+        ]
+      }
+    },
+    "dent": {
+      "images": 10,
+      "boxes": 11,
+      "class_counts": {
+        "dent": 11
+      },
+      "per_image": {
+        "dent_001.png": [
+          "dent"
+        ],
+        "dent_002.png": [
+          "dent"
+        ],
+        "dent_003.png": [
+          "dent"
+        ],
+        "dent_004.png": [
+          "dent"
+        ],
+        "dent_005.png": [
+          "dent"
+        ],
+        "dent_006.png": [
+          "dent",
+          "dent"
+        ],
+        "dent_007.png": [
+          "dent"
+        ],
+        "dent_008.png": [
+          "dent"
+        ],
+        "dent_009.png": [
+          "dent"
+        ],
+        "dent_010.png": [
+          "dent"
+        ]
+      }
+    },
+    "crack": {
+      "images": 10,
+      "boxes": 9,
+      "class_counts": {
+        "scratch": 1,
+        "crack": 8
+      },
+      "per_image": {
+        "crack_001.png": [
+          "scratch"
+        ],
+        "crack_002.png": [
+          "crack"
+        ],
+        "crack_003.png": [
+          "crack"
+        ],
+        "crack_004.png": [
+          "crack"
+        ],
+        "crack_005.png": [
+          "crack"
+        ],
+        "crack_006.png": [],
+        "crack_007.png": [
+          "crack"
+        ],
+        "crack_008.png": [
+          "crack",
+          "crack"
+        ],
+        "crack_009.png": [],
+        "crack_010.png": [
+          "crack"
+        ]
+      }
+    },
+    "stain": {
+      "images": 10,
+      "boxes": 11,
+      "class_counts": {
+        "stain": 11
+      },
+      "per_image": {
+        "stain_001.png": [
+          "stain"
+        ],
+        "stain_002.png": [
+          "stain"
+        ],
+        "stain_003.png": [
+          "stain"
+        ],
+        "stain_004.png": [],
+        "stain_005.png": [
+          "stain",
+          "stain"
+        ],
+        "stain_006.png": [
+          "stain"
+        ],
+        "stain_007.png": [
+          "stain",
+          "stain"
+        ],
+        "stain_008.png": [
+          "stain"
+        ],
+        "stain_009.png": [
+          "stain"
+        ],
+        "stain_010.png": [
+          "stain"
+        ]
+      }
+    }
+  }
+}

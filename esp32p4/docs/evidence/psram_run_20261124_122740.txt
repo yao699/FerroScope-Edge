@@ -1,0 +1,105 @@
+# capture_start=2026-11-24T12:27:50.317094
+# port=COM12 baud=115200 seconds=660.0
+ESP-ROM:esp32p4-eco2-20240710
+Build:Jul 10 2024
+rst:0x1 (POWERON),boot:0x31f (SPI_FAST_FLASH_BOOT)
+SPI mode:DIO, clock div:1
+load:0x4ff33ce0,len:0x1674
+load:0x4ff2abd0,len:0xe7c
+load:0x4ff2cbd0,len:0x3344
+entry 0x4ff2abda
+I (25) boot: ESP-IDF v5.4.4 2nd stage bootloader
+I (26) boot: compile time Nov 24 2026 12:27:24
+I (26) boot: Multicore bootloader
+I (27) boot: chip revision: v1.3
+I (29) boot: efuse block revision: v0.3
+I (32) boot.esp32p4: SPI Speed      : 80MHz
+I (36) boot.esp32p4: SPI Mode       : DIO
+I (40) boot.esp32p4: SPI Flash Size : 16MB
+I (44) boot: Enabling RNG early entropy source...
+I (48) boot: Partition Table:
+I (51) boot: ## Label            Usage          Type ST Offset   Length
+I (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (70) boot:  2 factory          factory app      00 00 00010000 00100000
+I (78) boot: End of partition table
+I (80) esp_image: segment 0: paddr=00010020 vaddr=40020020 size=0adbch ( 44476) map
+I (96) esp_image: segment 1: paddr=0001ade4 vaddr=30100000 size=00068h (   104) load
+I (98) esp_image: segment 2: paddr=0001ae54 vaddr=4ff00000 size=051c4h ( 20932) load
+I (107) esp_image: segment 3: paddr=00020020 vaddr=40000020 size=164d4h ( 91348) map
+I (126) esp_image: segment 4: paddr=000364fc vaddr=4ff051c4 size=0a8f8h ( 43256) load
+I (136) esp_image: segment 5: paddr=00040dfc vaddr=4ff0fb00 size=02d7ch ( 11644) load
+I (143) boot: Loaded app from partition at offset 0x10000
+I (144) boot: Disabling RNG early entropy source...
+[0;32mI (156) hex_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (156) hex_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (157) hex_psram: DriveStr.    : 0x00 (25 Ohm)[0m
+[0;32mI (160) hex_psram: dev id       : 0x03 (generation 4)[0m
+[0;32mI (166) hex_psram: density      : 0x07 (256 Mbit)[0m
+[0;32mI (171) hex_psram: good-die     : 0x06 (Pass)[0m
+[0;32mI (176) hex_psram: SRF          : 0x02 (Slow Refresh)[0m
+[0;32mI (182) hex_psram: BurstType    : 0x00 ( Wrap)[0m
+[0;32mI (187) hex_psram: BurstLen     : 0x03 (2048 Byte)[0m
+[0;32mI (192) hex_psram: BitMode      : 0x01 (X16 Mode)[0m
+[0;32mI (198) hex_psram: Readlatency  : 0x04 (14 cycles@Fixed)[0m
+[0;32mI (204) hex_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (209) MSPI DQS: tuning success, best phase id is 0[0m
+[0;32mI (383) MSPI DQS: tuning success, best delayline id is 17[0m
+[0;32mI (383) esp_psram: Found 32MB PSRAM device[0m
+[0;32mI (383) esp_psram: Speed: 200MHz[0m
+[0;32mI (386) hex_psram: psram CS IO is dedicated[0m
+[0;32mI (391) cpu_start: Multicore app[0m
+[0;32mI (1301) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1310) cpu_start: GPIO 38 and 37 are used as console UART I/O pins[0m
+[0;32mI (1310) cpu_start: Pro cpu start user code[0m
+[0;32mI (1310) cpu_start: cpu freq: 360000000 Hz[0m
+[0;32mI (1315) app_init: Application information:[0m
+[0;32mI (1320) app_init: Project name:     psram_test[0m
+[0;32mI (1325) app_init: App version:      7b6d3f2-dirty[0m
+[0;32mI (1331) app_init: Compile time:     Nov 24 2026 12:26:25[0m
+[0;32mI (1337) app_init: ELF file SHA256:  0b5a7f675...[0m
+[0;32mI (1342) app_init: ESP-IDF:          v5.4.4[0m
+[0;32mI (1347) efuse_init: Min chip rev:     v0.1[0m
+[0;32mI (1352) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (1357) efuse_init: Chip rev:         v1.3[0m
+[0;32mI (1362) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1369) heap_init: At 4FF14040 len 00026F80 (155 KiB): RETENT_RAM[0m
+[0;32mI (1376) heap_init: At 4FF3AFC0 len 00004BF0 (18 KiB): RAM[0m
+[0;32mI (1382) heap_init: At 4FF40000 len 00060000 (384 KiB): RAM[0m
+[0;32mI (1388) heap_init: At 50108080 len 00007F80 (31 KiB): RTCRAM[0m
+[0;32mI (1395) heap_init: At 30100068 len 00001F98 (7 KiB): TCM[0m
+[0;32mI (1401) esp_psram: Adding pool of 32768K of PSRAM memory to heap allocator[0m
+[0;32mI (1409) spi_flash: detected chip: generic[0m
+[0;32mI (1413) spi_flash: flash io: dio[0m
+[0;32mI (1418) main_task: Started on CPU0[0m
+[0;32mI (1458) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1458) main_task: Calling app_main()[0m
+[0;32mI (1458) psram_test: ================================================================[0m
+[0;32mI (1468) psram_test:  ESP32-P4 PSRAM validation firmware[0m
+[0;32mI (1478) psram_test:  build        : Nov 24 2026 12:27:11[0m
+[0;32mI (1478) psram_test:  IDF version  : v5.4.4[0m
+[0;32mI (1488) psram_test:  chip         : ESP32-P4 (model=18, rev=103, cores=2, features=0x00000000)[0m
+[0;32mI (1498) psram_test:  flash        : 16777216 bytes (16 MiB)[0m
+[0;32mI (1498) psram_test:  psram init   : yes[0m
+[0;32mI (1508) psram_test:  psram size   : 33554432 bytes (32 MiB) [physical, from bootloader][0m
+[0;32mI (1518) psram_test:  psram heap   : total=33554432 bytes (32 MiB), free=33551708 bytes, largest=33030144 bytes[0m
+[0;32mI (1528) psram_test:  psram config : mode=HEX speed=200 MHz memtest=1[0m
+[0;32mI (1528) psram_test:  board match  : 32 MiB PSRAM -> WT01P4C5-S1-N16R32[0m
+[0;32mI (1538) psram_test: PSRAM_INFO:initialized=1;physical_bytes=33554432;heap_total=33554432;heap_free=33551708;largest_block=33030144;flash_bytes=16777216;idf=v5.4.4[0m
+[0;31mE (1558) psram_test: PSRAM allocation failed: 33030144 bytes[0m
+[0;32mI (1558) psram_test: patterns: 1048576 bytes, 6 data patterns + walking-one[0m
+[0;32mI (1598) psram_test: patterns: pattern 0 (0x00) errors=0[0m
+[0;32mI (1628) psram_test: patterns: pattern 1 (0xFF) errors=0[0m
+[0;32mI (1658) psram_test: patterns: pattern 2 (0x55) errors=0[0m
+[0;32mI (1698) psram_test: patterns: pattern 3 (0xAA) errors=0[0m
+[0;32mI (1728) psram_test: patterns: pattern 4 (increment) errors=0[0m
+[0;32mI (1758) psram_test: patterns: pattern 5 (address-xor) errors=0[0m
+[0;32mI (1798) psram_test: PSRAM_TEST:patterns;bytes=1048576;errors=0;status=PASS[0m
+[0;32mI (1798) psram_test: bandwidth: buffer=4194304 bytes per direction, 3 rounds, cache writeback/invalidate included[0m
+[0;32mI (1968) psram_test: bandwidth: round 1 write=85.89 MB/s read=97.33 MB/s memcpy=57.23 MB/s checksum=0xc8b809a2[0m
+[0;32mI (2138) psram_test: bandwidth: round 2 write=85.88 MB/s read=97.32 MB/s memcpy=57.20 MB/s checksum=0xc8b809a2[0m
+[0;32mI (2308) psram_test: bandwidth: round 3 write=85.84 MB/s read=97.33 MB/s memcpy=57.22 MB/s checksum=0xc8b809a2[0m
+[0;32mI (2308) psram_test: PSRAM_TEST:bandwidth;bytes=4194304;write_avg=85.87;write_best=85.89;read_avg=97.33;read_best=97.33;copy_avg=57.21;copy_best=57.23;status=PASS[0m
+[0;31mE (2318) psram_test: stability: skipped because capacity/patterns failed[0m
+[0;32mI (2328) psram_test: PSRAM_SUMMARY:capacity_ok=0;patterns_ok=1;bandwidth_ok=1;stability_ok=0;status=FAIL[0m
+[0;32mI (2338) psram_test: PSRAM_TEST_DONE status=FAIL[0m

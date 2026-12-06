@@ -1,0 +1,30 @@
+K230 GPIO52 hardware-triggered T13 run
+Date: 2026-12-04
+Board: K230 CanMV (COM16), model /sdcard/kpu_pipeline/models/t08_full_v4_320_uint8.kmodel
+Trigger: GPIO52 falling edge, pin 52, E3F-DS30C4 via optocoupler
+
+Result:
+  T16_MESSAGE_ID k230-lp4-01:20250101_081032_632829:1
+  T16_STATUS ok
+  T16_UPLOAD {"sent": true, "bytes": 1605, "reason": "ok", "attempts": 1}
+  T13_RESULT ok rc 0
+  trigger_to_capture_ms = 11
+  snapshot_ms = 0
+  convert_ms = 9
+  chw_ms = 2
+  preprocess_ms = 1
+  inference_ms = 19
+  postprocess_ms = 0
+  save_ms = 143
+  stop_ms = 987
+  load_ms = 870
+  total_ms = 2160
+  detections = 4 x crack (score 0.27588..0.38574)
+  T13_ERROR None
+
+Note:
+  This proves the hardware trigger -> snapshot -> T13 -> UART upload path works.
+  The 4 crack detections on the scratch sample are a model classification issue,
+  not a trigger issue. Model is frozen until later retraining.
+  At the time of this run the PC host/broker was not running, so the MQTT frame
+  was not persisted by the PC host; a repeat run is needed for end-to-end PC evidence.

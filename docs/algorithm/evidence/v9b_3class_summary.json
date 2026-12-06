@@ -1,0 +1,21 @@
+{
+  "train": 379,
+  "val": 32,
+  "test": 25,
+  "new_split": {
+    "test/dent": 3,
+    "test/good": 6,
+    "test/scratch": 5,
+    "test/stain": 4,
+    "train/dent": 24,
+    "train/good": 48,
+    "train/scratch": 40,
+    "train/stain": 32,
+    "val/dent": 3,
+    "val/good": 6,
+    "val/scratch": 5,
+    "val/stain": 4
+  },
+  "hard_negative_train": 60,
+  "hard_negative_copies": 120
+}

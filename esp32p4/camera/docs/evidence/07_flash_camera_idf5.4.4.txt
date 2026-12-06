@@ -1,0 +1,116 @@
+FLASH_START 2026-11-27T12:58:13.9805302+08:00
+PORT=COM12
+PROJECT=E:\Industrial monitoring\esp32p4\camera
+IDF_VERSION ESP-IDF v5.4-dirty
+FLASH Executing action: flash
+FLASH Running ninja in directory 'E:\Industrial monitoring\esp32p4\camera\build'
+FLASH Executing "ninja flash"...
+FLASH [1/5] C:\WINDOWS\system32\cmd.exe /C "cd /D "E:\Industrial monitoring\esp32p4\camera\build\esp-idf\esptool_py" && D:\espidf\Espressif5.4\python_env\idf5.4_py3.11_env\Scripts\python.exe D:/espidf/Espressif5.4/frameworks/esp-idf-v5.4/components/partition_table/check_sizes.py --offset 0x8000 partition --type app "E:/Industrial monitoring/esp32p4/camera/build/partition_table/partition-table.bin" "E:/Industrial monitoring/esp32p4/camera/build/esp32p4_camera_capture.bin""
+FLASH 
+FLASH esp32p4_camera_capture.bin binary size 0x4cfd0 bytes. Smallest app partition is 0x100000 bytes. 0xb3030 bytes (70%) free.
+FLASH 
+FLASH 
+FLASH [2/5] Performing build step for 'bootloader'
+FLASH 
+FLASH [1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D "E:\Industrial monitoring\esp32p4\camera\build\bootloader\esp-idf\esptool_py" && D:\espidf\Espressif5.4\python_env\idf5.4_py3.11_env\Scripts\python.exe D:/espidf/Espressif5.4/frameworks/esp-idf-v5.4/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x2000 "E:/Industrial monitoring/esp32p4/camera/build/bootloader/bootloader.bin""
+FLASH 
+FLASH 
+FLASH Bootloader binary size 0x56f0 bytes. 0x910 bytes (9%) free.
+FLASH 
+FLASH 
+FLASH 
+FLASH [3/5] No install step for 'bootloader'
+FLASH 
+FLASH [4/5] Completed 'bootloader'
+FLASH 
+FLASH [4/5] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\espidf\Espressif5.4\frameworks\esp-idf-v5.4\components\esptool_py && D:\espidf\Espressif5.4\tools\cmake\3.30.2\bin\cmake.exe -D IDF_PATH=D:/espidf/Espressif5.4/frameworks/esp-idf-v5.4 -D SERIAL_TOOL=D:/espidf/Espressif5.4/python_env/idf5.4_py3.11_env/Scripts/python.exe;;D:/espidf/Espressif5.4/frameworks/esp-idf-v5.4/components/esptool_py/esptool/esptool.py;--chip;esp32p4 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D "WORKING_DIRECTORY=E:/Industrial monitoring/esp32p4/camera/build" -P D:/espidf/Espressif5.4/frameworks/esp-idf-v5.4/components/esptool_py/run_serial_tool.cmake"
+FLASH 
+FLASH esptool.py --chip esp32p4 -p COM12 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x2000 bootloader/bootloader.bin 0x10000 esp32p4_camera_capture.bin 0x8000 partition_table/partition-table.bin
+FLASH 
+FLASH esptool.py v4.14.0
+FLASH 
+FLASH Serial port COM12
+FLASH 
+FLASH Connecting....
+FLASH 
+FLASH Chip is ESP32-P4 (revision v1.3)
+FLASH 
+FLASH Features: High-Performance MCU
+FLASH 
+FLASH Crystal is 40MHz
+FLASH 
+FLASH MAC: e8:f6:0a:e0:1a:c3
+FLASH 
+FLASH Uploading stub...
+FLASH 
+FLASH Running stub...
+FLASH 
+FLASH Stub running...
+FLASH 
+FLASH Changing baud rate to 460800
+FLASH 
+FLASH Changed.
+FLASH 
+FLASH Configuring flash size...
+FLASH 
+FLASH Flash will be erased from 0x00002000 to 0x00007fff...
+FLASH 
+FLASH Flash will be erased from 0x00010000 to 0x0005cfff...
+FLASH 
+FLASH Flash will be erased from 0x00008000 to 0x00008fff...
+FLASH 
+FLASH SHA digest in image updated
+FLASH 
+FLASH Compressed 22256 bytes to 13703...
+FLASH 
+FLASH Writing at 0x00002000... (100 %)
+FLASH 
+FLASH Wrote 22256 bytes (13703 compressed) at 0x00002000 in 0.6 seconds (effective 286.3 kbit/s)...
+FLASH 
+FLASH Hash of data verified.
+FLASH 
+FLASH Compressed 315344 bytes to 170643...
+FLASH 
+FLASH Writing at 0x00010000... (9 %)
+FLASH 
+FLASH Writing at 0x0001d2a9... (18 %)
+FLASH 
+FLASH Writing at 0x00024a73... (27 %)
+FLASH 
+FLASH Writing at 0x0002ae2f... (36 %)
+FLASH 
+FLASH Writing at 0x00030f40... (45 %)
+FLASH 
+FLASH Writing at 0x00037392... (54 %)
+FLASH 
+FLASH Writing at 0x0003dc96... (63 %)
+FLASH 
+FLASH Writing at 0x000450bf... (72 %)
+FLASH 
+FLASH Writing at 0x0004b95b... (81 %)
+FLASH 
+FLASH Writing at 0x0005233d... (90 %)
+FLASH 
+FLASH Writing at 0x00059079... (100 %)
+FLASH 
+FLASH Wrote 315344 bytes (170643 compressed) at 0x00010000 in 4.1 seconds (effective 608.5 kbit/s)...
+FLASH 
+FLASH Hash of data verified.
+FLASH 
+FLASH Compressed 3072 bytes to 103...
+FLASH 
+FLASH Writing at 0x00008000... (100 %)
+FLASH 
+FLASH Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.1 seconds (effective 472.1 kbit/s)...
+FLASH 
+FLASH Hash of data verified.
+FLASH 
+FLASH 
+FLASH 
+FLASH Leaving...
+FLASH 
+FLASH Hard resetting via RTS pin...
+FLASH 
+FLASH Done
+FLASH_EXIT=0
+FLASH_END 2026-11-27T12:58:30.0911814+08:00

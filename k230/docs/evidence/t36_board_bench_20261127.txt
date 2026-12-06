@@ -1,0 +1,39 @@
+T36 on-board logic bench evidence
+Date: 2026-11-27 13:42 +08:00
+Board: 01Studio CanMV-K230-LP4-V3.0
+Firmware: CanMV v1.8-85-g80daa49 (MicroPython e00a144, 2026-11-26)
+Connection: COM16 USB CDC REPL
+Deployed files: /sdcard/trigger/trigger_logic.py (8588 B at bench time),
+                /sdcard/trigger/tests/bench_trigger_logic.py (2109 B),
+                /sdcard/trigger/board_pin.py (1703 B),
+                /sdcard/trigger/probe_pin.py (1824 B),
+                /sdcard/trigger/cli_utils.py (2581 B)
+Note: after this bench, trigger_logic.py gained only the 5..20 ms debounce
+range check (final host file 8702 B). COM16 disappeared before the final
+redeploy, so the final 8702 B build was NOT re-run on the board. The new rule is
+covered by the host unit test test_rejects_unsafe_config; this bench remains
+evidence for the state machine, not for the final build's board deployment.
+
+Command:
+  python -m mpremote connect COM16 exec "exec(open('/sdcard/trigger/tests/bench_trigger_logic.py').read())"
+
+Output:
+  T36_BENCH_OK {"cases": 4, "logic": "trigger_logic"}
+
+Command:
+  python -m mpremote connect COM16 exec "import sys; sys.path.append('/sdcard/trigger'); import probe_pin; probe_pin.main(['--watch-seconds','2'])"
+
+Output:
+  T36_PIN {"pull": "up", "function_before": 52, "pin": 52, "function_set": 52, "function_after": 52, "initial_level": 1, "edge": "falling", "active_level": 0}
+  T36_PIN_WATCH_START {"seconds": 2.0, "level": 1}
+  T36_PIN_WATCH_END {"level": 1}
+  T36_PIN_DONE
+
+Interpretation:
+- The four logic bench cases (jitter rejection, 20 consecutive occlusions,
+  no-trigger timeout, 2**30 tick wrap) pass on the board's MicroPython runtime.
+- GPIO52 maps to GPIO52, is input with pull-up, and stayed high for the 2 s
+  watch window. No photoelectric sensor was connected, so this is NOT an
+  electrical trigger test, NOT a capture test, and NOT a hardware PASS.
+- t37 must verify the real sensor output levels, edge, debounce timing and
+  camera capture latency on the physical rig.

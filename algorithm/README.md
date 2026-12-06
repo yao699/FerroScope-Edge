@@ -17,10 +17,12 @@ algorithm/
 │   ├── validate_dataset.py          # 数据校验、划分泄漏检测、统计
 │   ├── annotate_yolo.py             # 人工画框 / 标签审计（无框不臆造）
 │   ├── split_manifest.py            # 标注前按 manifest 做 70/20/10 分组划分计划
+│   ├── prepare_annotation.py        # 写入 split/label_status + 队列 + LabelImg 模板
 │   └── split_dataset.py             # T07：确定性分组划分 + 触发/许可门 + 数据卡
 ├── tests/
 │   ├── test_datatools.py            # 转换器与校验器单元测试（pytest）
 │   ├── test_manifest_split.py       # 标注工具 + manifest 划分计划测试
+│   ├── test_prepare_annotation.py   # 队列/状态/LabelImg 模板测试
 │   └── test_split_dataset.py        # 划分构建器单元测试（合成夹具，无需实机图）
 ├── docs/
 │   ├── env_report.md                # T05 环境核验报告（版本、GPU、ONNX、限制）
@@ -84,15 +86,23 @@ $py = "algorithm\.venv\Scripts\python.exe"
 & $py algorithm\scripts\validate_dataset.py --root dataset --splits train,val,test `
   --data dataset\dataset.yaml --json dataset\stats.json
 
-# 标注审计（scratch 未画框时 exit 1，作为“尚未标注”门禁）
+# 标注审计（68 张未画框时 exit 1，作为“尚未标注”门禁）
 & $py algorithm\scripts\annotate_yolo.py `
-  --images dataset\raw\k230_ov5647\batch_20261129_30_manual\images `
-  --labels dataset\raw\k230_ov5647\batch_20261129_30_manual\labels --summary
+  --images dataset\raw\k230_ov5647\v1_20261130\images `
+  --labels dataset\raw\k230_ov5647\v1_20261130\labels --summary
 
 # 标注前的划分计划（不复制图片、不写标签）
 & $py algorithm\scripts\split_manifest.py `
-  --manifest dataset\manifests\scratch_good_v0.csv `
-  --out dataset\splits --label-status pending
+  --manifest dataset\manifests\k230_80_v1.csv `
+  --out dataset\splits --label-status unlabelled
+
+# 写回 split/label_status，生成标注队列 + LabelImg 模板（仍不写标签）
+& $py algorithm\scripts\prepare_annotation.py `
+  --manifest dataset\manifests\k230_80_v1.csv `
+  --assignments dataset\splits\assignments.csv `
+  --out-manifest dataset\manifests\k230_80_v1.csv `
+  --queue dataset\annotation_queue.csv --labelimg-dir dataset\labelimg `
+  --uncertain "scratch_004.png,good_scratch_006.png,good_scratch_009.png,good_scratch_010.png"
 
 # T07 划分构建（t36 触发采集完成后使用；未冻结时数据卡为 DRAFT）
 & $py algorithm\scripts\split_dataset.py `

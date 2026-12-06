@@ -1,0 +1,77 @@
+CAPTURE_START=2026-11-30T15:55:30
+PORT=COM12
+BAUD=115200
+SECONDS=12.0
+[   0.532] ESP-ROM:esp32p4-eco2-20240710
+[   0.532] Build:Jul 10 2024
+[   0.532] rst:0x1 (POWERON),boot:0x31f (SPI_FAST_FLASH_BOOT)
+[   0.532] SPI mode:DIO, clock div:1
+[   0.532] load:0x4ff33ce0,len:0x162c
+[   0.532] load:0x4ff2abd0,len:0xd70
+[   0.532] load:0x4ff2cbd0,len:0x32fc
+[   0.532] entry 0x4ff2abda
+[   0.532] I (25) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader
+[   0.532] I (26) boot: compile time Nov 30 2026 15:54:25
+[   0.532] I (26) boot: Multicore bootloader
+[   0.532] I (28) boot: chip revision: v1.3
+[   0.532] I (30) boot: efuse block revision: v0.3
+[   0.532] I (33) boot.esp32p4: SPI Speed      : 80MHz
+[   0.532] I (37) boot.esp32p4: SPI Mode       : DIO
+[   0.532] I (41) boot.esp32p4: SPI Flash Size : 16MB
+[   0.532] I (45) boot: Enabling RNG early entropy source...
+[   0.532] I (49) boot: Partition Table:
+[   0.532] I (52) boot: ## Label            Usage          Type ST Offset   Length
+[   0.532] I (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+[   0.532] I (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+[   0.532] I (71) boot:  2 factory          factory app      00 00 00010000 00100000
+[   0.532] I (79) boot: End of partition table
+[   0.532] I (81) esp_image: segment 0: paddr=00010020 vaddr=40030020 size=0b780h ( 46976) map
+[   0.532] I (97) esp_image: segment 1: paddr=0001b7a8 vaddr=30100000 size=00044h (    68) load
+[   0.532] I (99) esp_image: segment 2: paddr=0001b7f4 vaddr=4ff00000 size=04824h ( 18468) load
+[   0.532] I (108) esp_image: segment 3: paddr=00020020 vaddr=40000020 size=258b0h (153776) map
+[   0.532] I (137) esp_image: segment 4: paddr=000458d8 vaddr=4ff04824 size=0a158h ( 41304) load
+[   0.532] I (147) esp_image: segment 5: paddr=0004fa38 vaddr=4ff0e980 size=01c34h (  7220) load
+[   0.532] I (153) boot: Loaded app from partition at offset 0x10000
+[   0.532] I (153) boot: Disabling RNG early entropy source...
+[   0.532] I (165) cpu_start: Multicore app
+[   0.532] I (173) cpu_start: Pro cpu start user code
+[   0.532] I (174) cpu_start: cpu freq: 360000000 Hz
+[   0.532] I (174) app_init: Application information:
+[   0.532] I (174) app_init: Project name:     p4_uart_smoke
+[   0.532] I (178) app_init: App version:      4cda1ef-dirty
+[   0.532] I (182) app_init: Compile time:     Nov 30 2026 15:53:47
+[   0.532] I (187) app_init: ELF file SHA256:  38cc95f90...
+[   0.532] I (192) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND
+[   0.532] I (197) efuse_init: Min chip rev:     v0.1
+[   0.532] I (200) efuse_init: Max chip rev:     v1.99 
+[   0.532] I (204) efuse_init: Chip rev:         v1.3
+[   0.532] I (208) heap_init: Initializing. RAM available for dynamic allocation:
+[   0.532] I (215) heap_init: At 4FF11E50 len 00029170 (164 KiB): RAM
+[   0.532] I (220) heap_init: At 4FF3AFC0 len 00004BF0 (18 KiB): RAM
+[   0.532] I (225) heap_init: At 4FF40000 len 00060000 (384 KiB): RAM
+[   0.532] I (230) heap_init: At 50108080 len 00007F80 (31 KiB): RTCRAM
+[   0.532] I (235) heap_init: At 30100044 len 00001FBC (7 KiB): TCM
+[   0.532] I (241) spi_flash: detected chip: generic
+[   0.532] I (244) spi_flash: flash io: dio
+[   0.532] I (248) main_task: Started on CPU0
+[   0.532] I (291) main_task: Calling app_main()
+[   0.532] I (291) P4_UART: P4_UART_SMOKE config tx_gpio=10 rx_gpio=11 baud=115200 period_ms=1000 timeout_ms=10000
+[   0.532] W (293) P4_UART: pins are DRAFT; J2 wiring is not approved and not verified
+[   0.532] I (300) main_task: Returned from app_main()
+[   0.532] I (320) P4_UART: P4_TX seq=1 uptime_ms=78 crc=353B
+[   0.532] I (320) P4_UART: P4_UART_STATS tx=1 rx=0 cmd=0 crc_err=0 timeout=0 last_rtt_ms=-1 min_rtt_ms=-1 max_rtt_ms=-1 link=NO_RESPONSE
+[   1.547] I (1325) P4_UART: P4_TX seq=2 uptime_ms=1083 crc=B78C
+[   2.547] I (2325) P4_UART: P4_TX seq=3 uptime_ms=2083 crc=69F0
+[   3.547] I (3325) P4_UART: P4_TX seq=4 uptime_ms=3083 crc=D705
+[   4.547] I (4325) P4_UART: P4_TX seq=5 uptime_ms=4083 crc=C388
+[   5.563] I (5325) P4_UART: P4_TX seq=6 uptime_ms=5083 crc=7BDC
+[   5.563] I (5325) P4_UART: P4_UART_STATS tx=6 rx=0 cmd=0 crc_err=0 timeout=0 last_rtt_ms=-1 min_rtt_ms=-1 max_rtt_ms=-1 link=NO_RESPONSE
+[   6.563] I (6330) P4_UART: P4_TX seq=7 uptime_ms=6088 crc=14CB
+[   7.547] I (7330) P4_UART: P4_TX seq=8 uptime_ms=7088 crc=A77C
+[   8.547] I (8330) P4_UART: P4_TX seq=9 uptime_ms=8088 crc=3632
+[   9.547] I (9330) P4_UART: P4_TX seq=10 uptime_ms=9088 crc=868E
+[  10.547] I (10330) P4_UART: P4_TX seq=11 uptime_ms=10088 crc=DBF8
+[  10.547] I (10330) P4_UART: P4_UART_STATS tx=11 rx=0 cmd=0 crc_err=0 timeout=0 last_rtt_ms=-1 min_rtt_ms=-1 max_rtt_ms=-1 link=NO_RESPONSE
+[  11.547] I (11335) P4_UART: P4_TX seq=12 uptime_ms=11093 crc=F794
+CAPTURE_END=2026-11-30T15:55:42
+CAPTURE_SECONDS=12.172

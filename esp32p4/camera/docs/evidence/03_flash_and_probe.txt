@@ -1,0 +1,37 @@
+FLASH_ATTEMPT_START=2026-11-24T12:33:15.3042720+08:00
+Executing action: flash
+Serial port COM9
+COM9 failed to connect: Could not open COM9, the port is busy or doesn't exist.
+(could not open port 'COM9': OSError(22, '信号灯超时时间已到', None, 121))
+
+Serial port COM8
+Connecting...
+COM8 failed to connect: Write timeout
+Serial port COM4
+Connecting...
+COM4 failed to connect: Write timeout
+Serial port COM3
+Connecting.......................
+COM3 failed to connect: Failed to connect to Espressif device: No serial data received.
+For troubleshooting steps visit: https://docs.espressif.com/projects/esptool/en/latest/troubleshooting.html
+Serial port COM14
+No serial ports found. Connect a device, or use '-p PORT' option to set a specific port.
+Connecting...
+COM14 failed to connect: Write timeout
+Serial port COM12
+COM12 failed to connect: Could not open COM12, the port is busy or doesn't exist.
+(could not open port 'COM12': PermissionError(13, '拒绝访问。', None, 5))
+
+Serial port COM10
+COM10 failed to connect: Could not open COM10, the port is busy or doesn't exist.
+(could not open port 'COM10': OSError(22, '信号灯超时时间已到', None, 121))
+
+FLASH_EXIT=2
+--- pyserial port list ---
+COM9	蓝牙链接上的标准串行 (COM9)	VID=None	PID=None
+COM3	蓝牙链接上的标准串行 (COM3)	VID=None	PID=None
+COM10	蓝牙链接上的标准串行 (COM10)	VID=None	PID=None
+COM4	蓝牙链接上的标准串行 (COM4)	VID=None	PID=None
+COM14	蓝牙链接上的标准串行 (COM14)	VID=None	PID=None
+COM8	蓝牙链接上的标准串行 (COM8)	VID=None	PID=None
+COM12	USB-Enhanced-SERIAL CH343 (COM12)	VID=6790	PID=21971

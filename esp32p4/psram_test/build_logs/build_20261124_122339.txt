@@ -1,0 +1,29 @@
+BUILD_START=2026-11-24T12:23:48.4285761+08:00
+PROJECT=E:\Industrial monitoring\esp32p4\psram_test
+IDF_PATH=D:\espidf\v5.4.4\esp-idf
+IDF_TOOLS_PATH=D:\espidf\Espressif5.4
+Executing action: fullclean
+Executing action: remove_managed_components
+Done
+FULLCLEAN_EXIT=0
+Executing action: all (aliases: build)
+Running cmake in directory 'E:\Industrial monitoring\esp32p4\psram_test\build'
+Executing "cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=D:\espidf\Espressif5.4\python_env\idf5.4_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=0 'E:\Industrial monitoring\esp32p4\psram_test'"...
+-- IDF_TARGET is not set, guessed 'esp32p4' from sdkconfig 'E:/Industrial monitoring/esp32p4/psram_test/sdkconfig'
+-- Found Git: C:/Program Files/Git/cmd/git.exe (found version "2.48.1.windows.1")
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: D:/espidf/Espressif5.4/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: D:/espidf/Espressif5.4/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/espidf/Espressif5.4/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Building ESP-IDF components for target esp32p4
+-- Project sdkconfig file E:/Industrial monitoring/esp32p4/psram_test/sdkconfig

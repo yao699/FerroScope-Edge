@@ -1,0 +1,29 @@
+menu "PSRAM validation configuration"
+
+    config PSRAM_TEST_STRESS_SECONDS
+        int "Stability test duration (seconds)"
+        range 10 86400
+        default 600
+        help
+            Duration of the continuous read/write stability test.  The
+            acceptance criterion for T03 is 600 seconds (10 minutes) with
+            zero errors.
+
+    config PSRAM_TEST_BLOCK_KB
+        int "Stability test block size (KiB)"
+        range 16 4096
+        default 256
+        help
+            Size of the PSRAM buffer repeatedly written and verified during
+            the stability test.  The buffer is cache-line aligned.
+
+    config PSRAM_TEST_BANDWIDTH_KB
+        int "Bandwidth test buffer size per direction (KiB)"
+        range 256 16384
+        default 4096
+        help
+            Requested size of each of the two buffers used for the
+            memset / read / memcpy bandwidth measurement.  The firmware
+            shrinks this automatically when PSRAM heap is too small.
+
+endmenu

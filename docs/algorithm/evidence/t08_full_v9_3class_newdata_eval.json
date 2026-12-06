@@ -1,0 +1,101 @@
+{
+  "model": "algorithm/train/runs/t08_full_v9_3class_e60/weights/best.pt",
+  "note": "new 180 review images are all in train; test split is old data",
+  "test_old": {
+    "images": 7,
+    "instances": 4,
+    "map50": 0.6817592592592593,
+    "map50_95": 0.27961111111111114,
+    "per_class": {
+      "scratch": {
+        "p": 1.0,
+        "r": 0.0,
+        "map50": 0.0553
+      },
+      "dent": {
+        "p": 0.666,
+        "r": 1.0,
+        "map50": 0.995
+      },
+      "stain": {
+        "p": 0.94,
+        "r": 1.0,
+        "map50": 0.995
+      }
+    }
+  },
+  "new_data_conf_0.25": {
+    "good": {
+      "images": 60,
+      "boxes": 52,
+      "images_with_boxes": 39,
+      "classes": {
+        "stain": 43,
+        "scratch": 9
+      }
+    },
+    "scratch": {
+      "images": 50,
+      "boxes": 51,
+      "images_with_boxes": 50,
+      "classes": {
+        "scratch": 51
+      }
+    },
+    "dent": {
+      "images": 30,
+      "boxes": 49,
+      "images_with_boxes": 30,
+      "classes": {
+        "dent": 20,
+        "stain": 26,
+        "scratch": 3
+      }
+    },
+    "stain": {
+      "images": 40,
+      "boxes": 53,
+      "images_with_boxes": 40,
+      "classes": {
+        "stain": 53
+      }
+    }
+  },
+  "new_data_conf_0.50": {
+    "good": {
+      "images": 60,
+      "boxes": 25,
+      "images_with_boxes": 25,
+      "classes": {
+        "stain": 24,
+        "scratch": 1
+      }
+    },
+    "scratch": {
+      "images": 50,
+      "boxes": 50,
+      "images_with_boxes": 50,
+      "classes": {
+        "scratch": 50
+      }
+    },
+    "dent": {
+      "images": 30,
+      "boxes": 42,
+      "images_with_boxes": 30,
+      "classes": {
+        "dent": 20,
+        "stain": 22
+      }
+    },
+    "stain": {
+      "images": 40,
+      "boxes": 50,
+      "images_with_boxes": 40,
+      "classes": {
+        "stain": 50
+      }
+    }
+  },
+  "verdict": "not deployable: good false positives remain 25/60 at conf 0.50; stain overfires"
+}

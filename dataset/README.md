@@ -2,22 +2,26 @@
 
 > 负责人：algorithm_agent　｜　构建任务：T07（依赖 T05 工具链；触发采集 t35→t36→t37）
 
-## 当前状态（2026-11-30）
+## 当前状态（2026-11-30，v1 数据 intake）
 
 | 项目 | 状态 |
 | --- | --- |
 | 触发采集（t36/t37） | **未完成**，尚无“一触发一图”的实机样张 |
-| 当前样本 | **20 张 K230 手动采集**：scratch 10 + good 10；`trigger=false` |
-| 最终数据集 | **BLOCKED** — 不冻结、不用于训练 |
-| 已交付 | 目录/标注规范、标注工具、manifest、确定性划分、校验器、数据卡（DRAFT） |
-| 标签状态 | good 10 张空标签（负样本）；scratch 10 张待标注；框总数 0 |
-| 类别覆盖 | scratch/good 有；dent/crack/stain 均为 0 |
-| 非触发数据 | 只允许放 `dataset/raw/non_trigger/`，不得进入最终训练集 |
+| 用户交付 | **80 张 K230 手动采集 PNG**（8 目录 × 10） |
+| 去重后采用 | **68 张**：scratch 10、dent 10、crack 10、stain 8、good 30 |
+| 排除 | 12 张：`stain_good` 10 张与 `crack_good` 逐字节相同（错拷）；stain_009/010 为重复帧 |
+| 最终数据集 | **BLOCKED** — 不冻结、不用于训练；全部 `trigger=false` |
+| 已交付 | 统一 good 目录、manifest（含 split/label_status）、排除清单、确定性划分计划、标注队列、LabelImg 模板、数据卡（DRAFT） |
+| 标签状态 | **64 张 `unlabelled` + 4 张 `uncertain`**；框总数 0；不把未标注图当空标签负样本 |
+| 类别覆盖 | 四类都有样本，但 stain 仅 8 张（缺口 2）；dent/crack/stain 视觉复核未完成 |
+| 非触发数据 | 本批全部 `trigger=false`，只用于工具链/标注试点/划分计划 |
 
-当前 20 张图的来源、划分与限制见 [`DATA_CARD.md`](DATA_CARD.md)（`DRAFT — NOT FOR TRAINING`）。
-原因与解阻路径见 `docs/algorithm/reports/2026-11-27_T07_dataset_BLOCKED.md` 和
-`docs/algorithm/reports/2026-11-30_T07_dataset_v0.md`。在 t36 完成并用触发图片重建之前，
-`dataset/DATA_CARD.md` 只能是 `DRAFT — NOT FOR TRAINING`。
+当前 68 张的清单、划分与限制见 [`DATA_CARD.md`](DATA_CARD.md)
+（`DRAFT — NOT FOR TRAINING`）。原始盘点和去除原因见
+`docs/algorithm/reports/2026-11-30_T07_dataset_v1_intake.md`、`manifests/excluded_v1.csv`；
+历史 v0 见 `docs/algorithm/reports/2026-11-30_T07_dataset_v0.md`。
+在 t36 完成并用触发图片重建之前，`dataset/DATA_CARD.md` 只能是
+`DRAFT — NOT FOR TRAINING`。
 
 ## 目录约定
 
@@ -30,6 +34,8 @@ dataset/
 ├── images/{train,val,test}/   # 训练图片（不入库）
 ├── labels/{train,val,test}/   # YOLO 标签（入库），与 images 同相对路径
 ├── splits/                    # train/val/test.txt + assignments.csv（入库）
+├── annotation_queue.csv       # 标注顺序/状态/优先级（入库）
+├── labelimg/                  # classes.txt + README，不含标签（入库）
 ├── manifests/                 # 来源、许可、批次、sha256、build.json（入库）
 ├── dataset.yaml               # path/train/val/test/nc/names（入库）
 ├── stats.json                 # validate_dataset.py 输出（入库）
@@ -51,6 +57,24 @@ dataset/
    数据需要 Lead 明确批准并在报告中单列。
 6. 图片、原始数据不入库；标签、划分、统计、manifest 入库。大文件用 Git LFS 或外部
    存储，在 manifest 中记录路径、大小与 sha256。
+
+## 标注前队列（v1，不生成标签）
+
+```powershell
+$py = "algorithm\.venv\Scripts\python.exe"
+& $py algorithm\scripts\split_manifest.py `
+  --manifest dataset\manifests\k230_80_v1.csv `
+  --out dataset\splits --label-status unlabelled
+& $py algorithm\scripts\prepare_annotation.py `
+  --manifest dataset\manifests\k230_80_v1.csv `
+  --assignments dataset\splits\assignments.csv `
+  --out-manifest dataset\manifests\k230_80_v1.csv `
+  --queue dataset\annotation_queue.csv --labelimg-dir dataset\labelimg `
+  --uncertain "scratch_004.png,good_scratch_006.png,good_scratch_009.png,good_scratch_010.png"
+```
+
+这条链只产生清单/划分/队列/LabelImg 模板，**不写任何 `.txt` 标签**；空标签不能当作
+“已标注负样本”。
 
 ## 构建（t36 完成后）
 

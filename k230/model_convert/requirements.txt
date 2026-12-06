@@ -1,0 +1,16 @@
+# T45 feasibility environment (Python 3.12, Windows x64)
+# The export stage uses algorithm/.venv (T05 recipe); stages 2-4 use this venv.
+
+# Generic NNCase compiler from PyPI. It alone has only the "cpu" target.
+nncase==2.11.0
+onnx==1.23.2
+onnxruntime==1.32.0
+
+# nncase-kpu 2.11.0 is NOT on PyPI for Windows. setup_env.ps1 downloads this
+# pinned GitHub wheel and extracts the K230 plugin:
+#   https://github.com/kendryte/nncase/releases/download/v2.11.0/
+#   nncase_kpu-2.11.0-py2.py3-none-win_amd64.whl
+#   SHA-256 D62AFE4EF25A5C0046C9F06A5165E7AA97F14B3F64180005E4C2B58D182A88F8
+
+# Runtime requirement for the NNCase compiler: .NET 8/9 is sufficient only with
+# DOTNET_ROLL_FORWARD=LatestMajor (the compiler itself targets .NET 7).

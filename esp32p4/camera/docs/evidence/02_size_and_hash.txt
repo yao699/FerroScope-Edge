@@ -1,0 +1,63 @@
+SIZE_AND_HASH_START 2026-11-24T12:42:26.9449894+08:00
+PROJECT=E:\Industrial monitoring\esp32p4\camera
+CMD: idf.py --no-ccache -C <project> size --format json --output-file build/size.json
+SIZE_JSON_EXIT=0
+--- build/size.json (verbatim) ---
+{
+    "dram_data": 0,
+    "dram_bss": 0,
+    "dram_rodata": 0,
+    "dram_other": 0,
+    "used_dram": 0,
+    "dram_total": 0,
+    "used_dram_ratio": 0,
+    "dram_remain": 0,
+    "iram_vectors": 0,
+    "iram_text": 0,
+    "iram_other": 0,
+    "used_iram": 0,
+    "iram_total": 0,
+    "used_iram_ratio": 0,
+    "iram_remain": 0,
+    "diram_data": 9213,
+    "diram_bss": 6172,
+    "diram_text": 68166,
+    "diram_vectors": 0,
+    "diram_rodata": 0,
+    "diram_other": 3,
+    "diram_total": 576464,
+    "used_diram": 83554,
+    "used_diram_ratio": 0.14494226872796914,
+    "diram_remain": 492910,
+    "flash_code": 154912,
+    "flash_rodata": 67816,
+    "flash_other": 496,
+    "used_flash_non_ram": 223224,
+    "total_size": 300603
+}
+
+--- artifacts ---
+BIN_PATH=E:\Industrial monitoring\esp32p4\camera\build\esp32p4_camera_capture.bin
+BIN_BYTES=300816
+BIN_SHA256=FD112B38876A469231B464B58F5036CE7C568AFCBCCF834D7211C94987E175EB
+SDKCONFIG_PATH=E:\Industrial monitoring\esp32p4\camera\sdkconfig
+SDKCONFIG_SHA256=24821F290312BDE94F82777AB1A09B8C02DBDF49EB5D32C967AB9C2987A4766D
+GIT_HEAD=7b6d3f2553a65786849b0dea3d63c4b1c07cf8d7
+GIT_BRANCH=main
+--- sdkconfig selected ---
+CFG CONFIG_IDF_TARGET="esp32p4"
+CFG CONFIG_ESPTOOLPY_FLASHSIZE="16MB"
+CFG CONFIG_CAMERA_CAPTURE_SAMPLE_COUNT=10
+CFG CONFIG_CAMERA_CAPTURE_SOAK_SECONDS=300
+CFG CONFIG_CAMERA_CAPTURE_JPEG_QUALITY=80
+CFG CONFIG_CAMERA_CAPTURE_FRAME_BUFFERS=3
+CFG CONFIG_CAMERA_CAPTURE_SCCB_SDA=6
+CFG CONFIG_CAMERA_CAPTURE_SCCB_SCL=7
+CFG CONFIG_SPIRAM=y
+CFG CONFIG_SPIRAM_MODE_HEX=y
+CFG CONFIG_SPIRAM_SPEED_200M=y
+CFG CONFIG_SPIRAM_USE_MALLOC=y
+CFG CONFIG_ESP_CONSOLE_UART_BAUDRATE=115200
+CFG CONFIG_FREERTOS_HZ=1000
+CFG CONFIG_CAMERA_OV5645=y
+SIZE_AND_HASH_END 2026-11-24T12:42:27.1809305+08:00

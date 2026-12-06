@@ -1,0 +1,52 @@
+menu "P4 camera capture test"
+
+    config CAMERA_CAPTURE_SAMPLE_COUNT
+        int "Number of JPEG sample images to capture and stream"
+        default 10
+        range 1 100
+        help
+            The first N frames are JPEG-encoded and streamed over UART0
+            using the framed binary protocol documented in README.md.
+
+    config CAMERA_CAPTURE_SOAK_SECONDS
+        int "Continuous capture soak duration (seconds)"
+        default 300
+        range 30 3600
+        help
+            Capture continues for this long after the sample images have been
+            sent. Set to 30 or more; the acceptance target is 300 s.
+
+    config CAMERA_CAPTURE_JPEG_QUALITY
+        int "JPEG quality (1-100)"
+        default 80
+        range 1 100
+
+    config CAMERA_CAPTURE_FRAME_BUFFERS
+        int "Number of PSRAM frame buffers"
+        default 3
+        range 2 4
+        help
+            1280x960 RGB565 frames are 2,457,600 bytes each. Three buffers
+            need ~7.4 MB of PSRAM; four need ~9.8 MB.
+
+    config CAMERA_CAPTURE_CSI_BYTE_SWAP
+        bool "Enable CSI byte swap"
+        default n
+        help
+            Depends on the camera module wiring and the OV5645 RGB565 byte
+            order. Must be verified on hardware; no board was available when
+            this project was created.
+
+    config CAMERA_CAPTURE_SCCB_SDA
+        int "SCCB SDA GPIO"
+        default 6
+        help
+            WTDKP4C5-S1 schematic: ESP_I2C_SDA -> P4 GPIO6 (J2-24).
+
+    config CAMERA_CAPTURE_SCCB_SCL
+        int "SCCB SCL GPIO"
+        default 7
+        help
+            WTDKP4C5-S1 schematic: ESP_I2C_SCL -> P4 GPIO7 (J2-26).
+
+endmenu

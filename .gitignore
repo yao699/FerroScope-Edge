@@ -59,6 +59,8 @@ out/
 *.bin
 *.hex
 sdkconfig.old
+# Local-only: contains Wi-Fi credentials; never commit
+esp32p4/comm/c5_mqtt_bridge/sdkconfig
 compile_commands.json
 
 # ---------- 模型权重与导出模型（用 manifest + 外部存储，见 docs） ----------
@@ -162,3 +164,28 @@ desktop.ini
 !docs/**/reports/**
 !docs/**/assets/**
 !docs/**/evidence/**
+# ---------- Portable C-drive archive (large binaries; not source) ----------
+/portable/espressif_dist/
+/portable/drivers/
+
+# ---------- Local web venv (not committed) ----------
+/pc_host/.venv/
+
+# ---------- Local runtime / generated data (added 2026-12-06 for GitHub publish) ----------
+/pc_host/storage/*.jsonl
+/pc_host/storage/*.csv
+/pc_host/storage/web_config.json
+/k230/datasets/**/*.jpg
+/k230/datasets/**/*.jpeg
+/k230/datasets/**/*.png
+/k230/datasets/**/*.bmp
+/build_*/
+/Microsoft/
+/pip/
+/runs/
+/.dsh-vision-router/
+/_tmp_*
+/portable/
+**/build_*/
+**/managed_components/
+*.npy

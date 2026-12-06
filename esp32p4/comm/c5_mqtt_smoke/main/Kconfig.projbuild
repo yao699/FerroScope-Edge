@@ -1,0 +1,46 @@
+menu "P4/C5 transport smoke (C5 side)"
+
+    config COMM_C5_WIFI_SSID
+        string "Wi-Fi SSID"
+        default "CHANGE_ME"
+        help
+            Leave empty to build a firmware that only runs the UART loop
+            and reports C5_MQTT status=BLOCKED. Do not commit real
+            credentials; set them locally in sdkconfig or at build time.
+
+    config COMM_C5_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+        help
+            Do not commit real credentials.
+
+    config COMM_C5_MQTT_URI
+        string "MQTT broker URI"
+        default "mqtt://test.mosquitto.org:1883"
+
+    config COMM_C5_TOPIC_PREFIX
+        string "MQTT topic prefix"
+        default "ivdp/c5/smoke"
+
+    config COMM_C5_UART_TX_GPIO
+        int "C5 UART1 TX GPIO"
+        range 0 28
+        default 27
+        help
+            C5 GPIO27 = J2-10 (C5_IO27). UART1 is routed through the
+            GPIO matrix because C5 UART1 has no fixed I/O MUX pins.
+            DRAFT assignment; wiring needs hardware/Lead approval.
+
+    config COMM_C5_UART_RX_GPIO
+        int "C5 UART1 RX GPIO"
+        range 0 28
+        default 26
+        help
+            C5 GPIO26 = J2-12 (C5_IO26).
+
+    config COMM_C5_UART_BAUD
+        int "C5 UART1 baud rate"
+        range 9600 921600
+        default 115200
+
+endmenu

@@ -1,0 +1,8 @@
+T67 C5 5.5 BRIDGE BOOT SUMMARY
+BOOT_LOG=docs/esp32p4/evidence/t67/07_bridge_boot.txt
+TG1_WDT_MATCHES=0
+RESET_MARKERS=1
+C5_BRIDGE_READY=1
+C5_BRIDGE_CONFIG=1
+C5_WIFI_BLOCKED=1
+CONCLUSION=app boots and runs under IDF 5.5; Wi-Fi intentionally blocked by empty SSID; UART end-to-end not tested

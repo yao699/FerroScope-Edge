@@ -1,0 +1,53 @@
+{
+  "schema": "k230.detection.v1",
+  "message_id": "k230-lp4-01:7",
+  "device": {
+    "device_id": "k230-lp4-01",
+    "board": "01Studio CanMV-K230-LP4-V3.0",
+    "firmware": "CanMV v1.8-85"
+  },
+  "model": {
+    "name": "yolo11n-k230-uint8",
+    "version": "t08-v1",
+    "class_names": ["scratch", "dent", "crack", "stain"],
+    "input_size": [320, 320],
+    "quantization": "uint8"
+  },
+  "capture": {
+    "trigger_source": "gpio",
+    "trigger_id": 7,
+    "trigger_timestamp": "2026-12-01T15:30:00.123+08:00",
+    "clock_synced": true,
+    "capture_latency_ms": 11.2,
+    "conf_threshold": 0.25,
+    "nms_iou": 0.45,
+    "image_sha256": "63a4dd5b13b5321f3b2a4e9cc41901846e266a0836c3f8bd7faf4805f89e91f2",
+    "image_bytes": 26388,
+    "roi": [400, 300]
+  },
+  "timing_ms": {
+    "load": 742,
+    "preprocess": 1,
+    "inference": 20,
+    "postprocess": 1,
+    "save": 46,
+    "trigger_to_capture": 11,
+    "total": 1856
+  },
+  "result": {
+    "status": "ok",
+    "count": 1,
+    "max_score": 0.4126,
+    "is_defect": true
+  },
+  "detections": [
+    {
+      "class_id": 2,
+      "label": "crack",
+      "score": 0.4126,
+      "bbox": [232, 156, 26, 26],
+      "bbox_space": "roi"
+    }
+  ],
+  "error": null
+}

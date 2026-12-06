@@ -1,0 +1,15 @@
+{
+  "frames_ok": 1,
+  "frames_invalid": 0,
+  "frames": [
+    {
+      "line": 3,
+      "ok": true,
+      "message_id": "k230-lp4-01:t16smoke:3",
+      "status": "ok",
+      "codes": [],
+      "bytes": 987
+    }
+  ],
+  "invalid": []
+}

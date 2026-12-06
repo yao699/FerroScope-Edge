@@ -1,0 +1,146 @@
+T56 C5 control experiment: ESP-IDF hello_world
+TIME=2026-12-02T11:37:00+08:00
+PROJECT=D:\c5_hello (ESP-IDF 5.4.4, --preview target esp32c5)
+BIN_SHA256=4E548605FF27FBBA4F65977BD2F86C65B15610310370C81F8B771B0E1DBD7003
+BIN_BYTES=151504
+FLASH_COMMAND=python -m esptool --chip esp32c5 -p COM12 -b 460800 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 2MB 0x2000 bootloader/bootloader.bin 0x8000 partition_table/partition-table.bin 0x10000 hello_world.bin
+FLASH_EXIT=0 (Hash of data verified)
+CAPTURE=COM12 115200 8N1, 10 s, reset pulse via DTR/RTS
+EXPECTED=Hello world! (not observed)
+RESULT=TG1_WDT_HPSYS reset before app_main; same as c5_mqtt_bridge
+--- boot log ---
+.0
+
+I (182) heap_init: Initializing. RAM available for dynamic allocation:
+
+I (189) heap_init: At 4080CCC0 len 0004FCE0 (319 KiB): RAM
+
+I (194) heap_init: At 4085C9A0 len 00002B58 (10 KiB): RAM
+
+I (199) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM
+
+I (205) spi_flash: detected chip: generic
+
+I (208) spi_flash: flash io: dio
+
+W (211) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+
+I (223) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+
+I (230) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+
+I (236) coexist: coex firmware version: 49a8cdc
+
+I (255) coexist: coexist rom version 78e5c6e42
+
+ESP-ROM:esp32c5-eco2-20250121
+
+Build:Jan 21 2025
+
+rst:0x8 (TG1_WDT_HPSYS),boot:0x38 (SPI_FAST_FLASH_BOOT)
+
+Core0 Saved PC:0x40800232
+
+SPI mode:DIO, clock div:1
+
+load:0x40855ab0,len:0x16dc
+
+load:0x4084c7a0,len:0xce4
+
+load:0x4084e9a0,len:0x2fa8
+
+entry 0x4084c7aa
+
+I (28) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader
+
+I (28) boot: compile time Dec  2 2026 11:35:06
+
+I (29) boot: chip revision: v1.0
+
+I (29) boot: efuse block revision: v0.3
+
+I (33) boot.esp32c5: SPI Speed      : 80MHz
+
+I (36) boot.esp32c5: SPI Mode       : DIO
+
+I (40) boot.esp32c5: SPI Flash Size : 2MB
+
+W (44) boot.esp32c5: PRO CPU has been reset by WDT.
+
+I (49) boot: Enabling RNG early entropy source...
+
+I (53) boot: Partition Table:
+
+I (56) boot: ## Label            Usage          Type ST Offset   Length
+
+I (62) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+
+I (68) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+
+I (75) boot:  2 factory          factory app      00 00 00010000 00100000
+
+I (82) boot: End of partition table
+
+I (85) esp_image: segment 0: paddr=00010020 vaddr=42020020 size=08994h ( 35220) map
+
+I (98) esp_image: segment 1: paddr=000189bc vaddr=40800000 size=0765ch ( 30300) load
+
+I (105) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=108e4h ( 67812) map
+
+I (118) esp_image: segment 3: paddr=0003090c vaddr=4080765c size=02f30h ( 12080) load
+
+I (121) esp_image: segment 4: paddr=00033844 vaddr=4080a600 size=01764h (  5988) load
+
+I (126) boot: Loaded app from partition at offset 0x10000
+
+I (127) boot: Disabling RNG early entropy source...
+
+I (143) cpu_start: Unicore app
+
+W (152) clk: esp_perip_clk_init() has not been implemented yet
+
+I (157) cpu_start: Pro cpu start user code
+
+I (157) cpu_start: cpu freq: 240000000 Hz
+
+I (158) app_init: Application information:
+
+I (158) app_init: Project name:     hello_world
+
+I (162) app_init: App version:      1
+
+I (165) app_init: Compile time:     Dec  2 2026 11:34:23
+
+I (170) app_init: ELF file SHA256:  0b48d2a42...
+
+I (174) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND
+
+I (179) efuse_init: Min chip rev:     v0.0
+
+I (183) efuse_init: Max chip rev:     v1.0 
+
+I (187) efuse_init: Chip rev:         v1.0
+
+I (191) heap_init: Initializing. RAM available for dynamic allocation:
+
+I (197) heap_init: At 4080CCC0 len 0004FCE0 (319 KiB): RAM
+
+I (202) heap_init: At 4085C9A0 len 00002B58 (10 KiB): RAM
+
+I (207) heap_init: At 50000000 len 00003FE8 (15 KiB): RTCRAM
+
+I (214) spi_flash: detected chip: generic
+
+I (217) spi_flash: flash io: dio
+
+W (220) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+
+I (232) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+
+I (238) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+
+I (245) coexist: coex firmware version: 49a8cdc
+
+I (263) coexist: coexist rom version 78e5c6e42
+
+

@@ -1,0 +1,28 @@
+FLASH_ATTEMPT_START=2026-11-24T12:11:19.0092154+08:00
+COMMAND=idf.py --no-ccache flash (no -p; auto-detect)
+NOTE=no board attached; failure is expected and is evidence of absence, not a firmware defect
+Executing action: flash
+Serial port COM9
+COM9 failed to connect: Could not open COM9, the port is busy or doesn't exist.
+(could not open port 'COM9': OSError(22, '信号灯超时时间已到', None, 121))
+
+Serial port COM8
+Connecting...
+COM8 failed to connect: Write timeout
+Serial port COM4
+Connecting...
+COM4 failed to connect: Write timeout
+Serial port COM3
+Connecting.......................
+COM3 failed to connect: Failed to connect to Espressif device: No serial data received.
+For troubleshooting steps visit: https://docs.espressif.com/projects/esptool/en/latest/troubleshooting.html
+Serial port COM14
+No serial ports found. Connect a device, or use '-p PORT' option to set a specific port.
+Connecting...
+COM14 failed to connect: Write timeout
+Serial port COM10
+COM10 failed to connect: Could not open COM10, the port is busy or doesn't exist.
+(could not open port 'COM10': OSError(22, '信号灯超时时间已到', None, 121))
+
+FLASH_EXIT=2
+FLASH_ATTEMPT_END=2026-11-24T12:12:07.8548675+08:00

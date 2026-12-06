@@ -1,0 +1,71 @@
+{
+  "test": {
+    "map50": 0.6817592592592593,
+    "map50_95": 0.27961111111111114,
+    "per_class": {
+      "scratch": {
+        "p": 1.0,
+        "r": 0.0,
+        "map50": 0.05527777777777777,
+        "map50_95": 0.017958333333333333
+      },
+      "dent": {
+        "p": 0.6659838357518558,
+        "r": 1.0,
+        "map50": 0.995,
+        "map50_95": 0.223875
+      },
+      "stain": {
+        "p": 0.9396335198274849,
+        "r": 1.0,
+        "map50": 0.995,
+        "map50_95": 0.597
+      }
+    }
+  },
+  "good": {
+    "boxes": 0,
+    "images_with_boxes": 0,
+    "class_counts": {
+      "scratch": 0,
+      "dent": 0,
+      "stain": 0
+    }
+  },
+  "clean": {
+    "boxes": 0,
+    "images_with_boxes": 0,
+    "class_counts": {
+      "scratch": 0,
+      "dent": 0,
+      "stain": 0
+    }
+  },
+  "scratch_folder": {
+    "boxes": 0,
+    "images_with_boxes": 0,
+    "class_counts": {
+      "scratch": 0,
+      "dent": 0,
+      "stain": 0
+    }
+  },
+  "dent_folder": {
+    "boxes": 0,
+    "images_with_boxes": 0,
+    "class_counts": {
+      "scratch": 0,
+      "dent": 0,
+      "stain": 0
+    }
+  },
+  "stain_folder": {
+    "boxes": 0,
+    "images_with_boxes": 0,
+    "class_counts": {
+      "scratch": 0,
+      "dent": 0,
+      "stain": 0
+    }
+  }
+}

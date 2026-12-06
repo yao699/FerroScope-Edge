@@ -1,0 +1,43 @@
+SIZE_START=2026-11-24T12:14:11.6775225+08:00
+GIT_HEAD=7b6d3f2553a65786849b0dea3d63c4b1c07cf8d7
+COMMAND=python "D:\espidf\Espressif\frameworks\esp-idf-v5.3.1\tools\idf.py" --no-ccache size
+Executing action: size
+Running ninja in directory 'E:\Industrial monitoring\esp32p4\psram_test\build'
+Executing "ninja all"...
+[1/4] cmd.exe /C "cd /D "E:\Industrial monitoring\esp32p4\psram_test\build\esp-idf\esptool_py" && D:\espidf\Espressif5.4\python_env\idf5.3_py3.11_env\Scripts\python.exe D:/espidf/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 partition --type app "E:/Industrial monitoring/esp32p4/psram_test/build/partition_table/partition-table.bin" "E:/Industrial monitoring/esp32p4/psram_test/build/psram_test.bin""
+psram_test.bin binary size 0x33ba0 bytes. Smallest app partition is 0x100000 bytes. 0xcc460 bytes (80%) free.
+[2/4] Performing build step for 'bootloader'
+[1/1] cmd.exe /C "cd /D "E:\Industrial monitoring\esp32p4\psram_test\build\bootloader\esp-idf\esptool_py" && D:\espidf\Espressif5.4\python_env\idf5.3_py3.11_env\Scripts\python.exe D:/espidf/Espressif/frameworks/esp-idf-v5.3.1/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x2000 "E:/Industrial monitoring/esp32p4/psram_test/build/bootloader/bootloader.bin""
+Bootloader binary size 0x5450 bytes. 0xbb0 bytes (12%) free.
+Running ninja in directory 'E:\Industrial monitoring\esp32p4\psram_test\build'
+Executing "ninja size"...
+                            Memory Type Usage Summary                             
+┌─────────────────────┬──────────────┬──────────┬────────────────┬───────────────┐
+│ Memory Type/Section │ Used [bytes] │ Used [%] │ Remain [bytes] │ Total [bytes] │
+├─────────────────────┼──────────────┼──────────┼────────────────┼───────────────┤
+│ Flash               │       142906 │          │                │               │
+│    .text            │        97762 │          │                │               │
+│    .rodata          │        44648 │          │                │               │
+│    .appdesc         │          256 │          │                │               │
+│    .init_array      │          240 │          │                │               │
+│ DIRAM               │        74803 │    12.98 │         501661 │        576464 │
+│    .text            │        59618 │    10.34 │                │               │
+│    .data            │         9141 │     1.59 │                │               │
+│    .bss             │         6044 │     1.05 │                │               │
+│ HP core RAM         │           90 │      1.1 │           8102 │          8192 │
+│    .data            │           60 │     0.73 │                │               │
+│    .text            │           30 │     0.37 │                │               │
+│ LP RAM              │           24 │     0.07 │          32744 │         32768 │
+│    .rtc_reserved    │           24 │     0.07 │                │               │
+└─────────────────────┴──────────────┴──────────┴────────────────┴───────────────┘
+Total image size: 211515 bytes (.bin may be padded larger)
+Note: The reported total sizes may be smaller than those in the technical reference manual due to reserved memory and application configuration. The total flash size available for the application is not included by default, as it cannot be reliably determined due to the presence of other data like the bootloader, partition table, and application partition size.
+[0/1] cmd.exe /C "cd /D "E:\Industrial monitoring\esp32p4\psram_test\build" && D:\espidf\Espressif5.4\tools\cmake\3.24.0\bin\cmake.exe -D IDF_SIZE_TOOL=D:/espidf/Espressif5.4/python_env/idf5.3_py3.11_env/Scripts/python.exe;-m;esp_idf_size -D "MAP_FILE=E:/Industrial monitoring/esp32p4/psram_test/build/psram_test.map" -D OUTPUT_JSON= -P D:/espidf/Espressif/frameworks/esp-idf-v5.3.1/tools/cmake/run_size_tool.cmake"
+SIZE_EXIT=0
+=== artifacts ===
+E:\Industrial monitoring\esp32p4\psram_test\build\psram_test.bin	211872 bytes	SHA256=4A5D1987122564064577DDBF12A894FED772C45553E95E717564085F1426A23D
+E:\Industrial monitoring\esp32p4\psram_test\build\psram_test.elf	4131016 bytes	SHA256=4C771CD64F34D080F6AC8D7BD91F0799323A8A796DA3B9E02807CA89E8242F01
+E:\Industrial monitoring\esp32p4\psram_test\build\bootloader\bootloader.bin	21584 bytes	SHA256=AA3FFB3EECF14D02F6139B36D2AB10DE25798E76390EDD2278A2AEA7F1189997
+E:\Industrial monitoring\esp32p4\psram_test\build\partition_table\partition-table.bin	3072 bytes	SHA256=7F00B6C042A89B15B0CAC534F82ED988CAF29278FF5700B0C511EB1B5BB7C820
+SDKCONFIG_SHA256=A483501FE5D05D8DB037F356CA502D8305B03750FB2E26413B542088486BEA76
+SIZE_END=2026-11-24T12:14:15.2548325+08:00

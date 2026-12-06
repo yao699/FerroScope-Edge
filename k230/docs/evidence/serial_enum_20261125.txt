@@ -1,0 +1,89 @@
+﻿K230 T04 serial enumeration 2026-11-25T14:22:55.5260518+08:00
+
+== Get-PnpDevice -Class Ports ==
+
+
+Status       : OK
+Class        : Ports
+FriendlyName : USB-Enhanced-SERIAL-B CH342 (COM13)
+InstanceId   : USB\VID_1A86&PID_55D2&MI_02\6&41F77AD&0&0002
+
+Status       : OK
+Class        : Ports
+FriendlyName : USB-Enhanced-SERIAL-A CH342 (COM15)
+InstanceId   : USB\VID_1A86&PID_55D2&MI_00\6&41F77AD&0&0000
+
+Status       : OK
+Class        : Ports
+FriendlyName : 蓝牙链接上的标准串行 (COM9)
+InstanceId   : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&000105D6_PID&000A\7&1F8B301F&0&B0F00C3EE51B_C00000000
+
+Status       : OK
+Class        : Ports
+FriendlyName : 蓝牙链接上的标准串行 (COM3)
+InstanceId   : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&000105D6_PID&000A\7&1F8B301F&0&B0F00C70DB76_C00000000
+
+Status       : OK
+Class        : Ports
+FriendlyName : 蓝牙链接上的标准串行 (COM10)
+InstanceId   : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\7&1F8B301F&0&00251200D4C4_C00000000
+
+Status       : OK
+Class        : Ports
+FriendlyName : 蓝牙链接上的标准串行 (COM4)
+InstanceId   : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000004
+
+Status       : OK
+Class        : Ports
+FriendlyName : 蓝牙链接上的标准串行 (COM14)
+InstanceId   : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000005
+
+Status       : OK
+Class        : Ports
+FriendlyName : 蓝牙链接上的标准串行 (COM8)
+InstanceId   : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000008
+
+
+
+== Win32_SerialPort ==
+
+
+DeviceID    : COM4
+Name        : 蓝牙链接上的标准串行 (COM4)
+Description : Standard Serial over Bluetooth link
+PNPDeviceID : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000004
+Status      : OK
+
+DeviceID    : COM14
+Name        : 蓝牙链接上的标准串行 (COM14)
+Description : Standard Serial over Bluetooth link
+PNPDeviceID : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000005
+Status      : OK
+
+DeviceID    : COM8
+Name        : 蓝牙链接上的标准串行 (COM8)
+Description : Standard Serial over Bluetooth link
+PNPDeviceID : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&1F8B301F&0&000000000000_00000008
+Status      : OK
+
+DeviceID    : COM10
+Name        : 蓝牙链接上的标准串行 (COM10)
+Description : Standard Serial over Bluetooth link
+PNPDeviceID : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\7&1F8B301F&0&00251200D4C4_C00000000
+Status      : OK
+
+DeviceID    : COM9
+Name        : 蓝牙链接上的标准串行 (COM9)
+Description : Standard Serial over Bluetooth link
+PNPDeviceID : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&000105D6_PID&000A\7&1F8B301F&0&B0F00C3EE51B_C00000000
+Status      : OK
+
+DeviceID    : COM3
+Name        : 蓝牙链接上的标准串行 (COM3)
+Description : Standard Serial over Bluetooth link
+PNPDeviceID : BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&000105D6_PID&000A\7&1F8B301F&0&B0F00C70DB76_C00000000
+Status      : OK
+
+
+
+== CH342 USB ==

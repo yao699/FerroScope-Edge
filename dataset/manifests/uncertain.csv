@@ -1,15 +1,10 @@
-file,class,issue,status,note
-good_003.png,good,strong_reflection_band,non_defect_per_user,用户确认反射带不是缺陷；保留为负样本，不画框
-good_007.png,good,strong_reflection_band,non_defect_per_user,用户确认反射带不是缺陷；保留为负样本，不画框
-good_006.png,good,red_dot_bottom_right,non_defect_per_user,用户确认右下角红点为非缺陷伪影；保留为负样本，不画框
-good_010.png,good,red_dot_bottom_right,non_defect_per_user,用户确认右下角红点为非缺陷伪影；保留为负样本，不画框
-scratch_001.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
-scratch_002.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
-scratch_003.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
-scratch_004.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
-scratch_005.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
-scratch_006.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
-scratch_007.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
-scratch_008.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
-scratch_009.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
-scratch_010.png,scratch,annotation_pending,not_annotated,可见划痕；尚未产生 YOLO 框
+﻿file,class,issue,status,note
+scratch_004.png,scratch,low_visibility_suspected_mislabel,confirmed_by_user,用户确认算 scratch（2026-12-01）
+good_scratch_003.png,good,strong_reflection_band,non_defect_per_user,强反射带；用户确认非缺陷，保留为负样本，不画框
+good_scratch_007.png,good,strong_reflection_band,non_defect_per_user,强反射带；用户确认非缺陷，保留为负样本，不画框
+good_scratch_006.png,good,red_dot_bottom_right,non_defect_per_user,用户确认右下红点为反光，非缺陷（2026-12-01）
+good_scratch_009.png,good,red_dot_bottom_right,non_defect_per_user,用户确认右下红点为反光，非缺陷（2026-12-01）
+good_scratch_010.png,good,red_dot_bottom_right,non_defect_per_user,用户确认右下红点为反光，非缺陷（2026-12-01）
+dent_001.png,dent,visual_review_pending,not_reviewed,视觉复核未完成；本轮不宣称 dent 标注有效
+crack_001.png,crack,visual_review_pending,not_reviewed,视觉复核未完成；本轮不宣称 crack 标注有效
+stain_001.png,stain,visual_review_pending,not_reviewed,视觉复核未完成；stain 仅 8 张唯一图，缺口 2 张

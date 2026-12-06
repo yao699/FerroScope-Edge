@@ -1,0 +1,2 @@
+Activating ESP-IDF 5.4
+* Checking python version ... 3.11.15

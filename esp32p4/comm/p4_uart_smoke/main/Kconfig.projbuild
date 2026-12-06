@@ -1,0 +1,35 @@
+menu "P4/C5 UART smoke (P4 side)"
+
+    config COMM_P4_UART_TX_GPIO
+        int "P4 UART1 TX GPIO"
+        range 0 54
+        default 10
+        help
+            P4 UART1 TX. Default GPIO10 = J2-37, per
+            hardware/wtdk/IO_PIN_MAP_WTDKP4C5-S1.md.
+            This is a DRAFT pin assignment; do not power or wire
+            until hardware/Lead approves it.
+
+    config COMM_P4_UART_RX_GPIO
+        int "P4 UART1 RX GPIO"
+        range 0 54
+        default 11
+        help
+            P4 UART1 RX. Default GPIO11 = J2-30, per the WTDK IO map.
+
+    config COMM_P4_UART_BAUD
+        int "P4/C5 UART baud rate"
+        range 9600 921600
+        default 115200
+
+    config COMM_P4_SEND_PERIOD_MS
+        int "Frame period (ms)"
+        range 100 10000
+        default 1000
+
+    config COMM_P4_LINK_TIMEOUT_MS
+        int "No-reply timeout (ms)"
+        range 1000 60000
+        default 10000
+
+endmenu

@@ -1,2 +1,7 @@
-images/good_008.png
+images/crack_005.png
+images/dent_008.png
+images/good_crack_009.png
+images/good_dent_002.png
+images/good_scratch_006.png
 images/scratch_003.png
+images/stain_003.png

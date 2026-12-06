@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>登录 · 智能视觉监测台</title>
+  <link rel="stylesheet" href="/static/login.css">
+</head>
+<body>
+  <div class="login-bg"></div>
+  <main class="login-shell">
+    <section class="brand-panel">
+      <div class="brand-mark"><span></span><span></span><span></span></div>
+      <p class="eyebrow">INDUSTRIAL VISION</p>
+      <h1>智能视觉<br>缺陷监测台</h1>
+      <p class="brand-desc">K230 边缘采集 · P4/C5 通信桥 · PC 统一监测</p>
+      <div class="brand-points">
+        <div><b>01</b><span>实时链路状态</span></div>
+        <div><b>02</b><span>缺陷结果与趋势</span></div>
+        <div><b>03</b><span>可追溯运行记录</span></div>
+      </div>
+      <p class="brand-foot">Industrial Monitoring · 2026</p>
+    </section>
+
+    <section class="login-card">
+      <p class="eyebrow">SECURE ACCESS</p>
+      <h2>选择工作模式</h2>
+      <p class="muted">用户模式面向现场查看，开发者模式保留完整帧与排障能力。</p>
+
+      <div class="role-switch" role="tablist" aria-label="登录模式">
+        <button type="button" class="role active" data-role="user" data-user="user">
+          <strong>用户模式</strong>
+          <span>现场结果 · 设备状态</span>
+        </button>
+        <button type="button" class="role" data-role="developer" data-user="dev">
+          <strong>开发者模式</strong>
+          <span>原始帧 · 告警 · 报表</span>
+        </button>
+      </div>
+
+      <form id="login-form" autocomplete="off">
+        <label>账号
+          <input id="username" name="username" value="user" autocomplete="username" spellcheck="false">
+        </label>
+        <label>密码
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="输入登录密码">
+        </label>
+        <p id="login-error" class="error" role="alert"></p>
+        <button id="login-submit" class="submit" type="submit">进入监测台</button>
+      </form>
+
+      <p class="hint">演示账号：<code>user</code> / <code>dev</code>；密码由部署环境配置。</p>
+    </section>
+  </main>
+  <script>
+    const roleButtons = document.querySelectorAll(".role");
+    const username = document.getElementById("username");
+    const error = document.getElementById("login-error");
+
+    roleButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        roleButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        username.value = btn.dataset.user;
+        document.getElementById("password").focus();
+      });
+    });
+
+    document.getElementById("login-form").addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      error.textContent = "";
+      const submit = document.getElementById("login-submit");
+      submit.disabled = true;
+      submit.textContent = "正在验证…";
+      try {
+        const res = await fetch("/api/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            username: username.value.trim(),
+            password: document.getElementById("password").value,
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.detail || `登录失败（HTTP ${res.status}）`);
+        window.location.href = "/";
+      } catch (e) {
+        error.textContent = e.message;
+        submit.disabled = false;
+        submit.textContent = "进入监测台";
+      }
+    });
+  </script>
+</body>
+</html>

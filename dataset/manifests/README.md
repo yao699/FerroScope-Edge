@@ -8,15 +8,18 @@
 
 | 来源 | 数量 | 状态 |
 |---|---:|---|
-| K230 OV5647 **触发采集**图像 | 0 | 等待 t35/t36/t37；T04 只做了单帧探测 |
-| K230 OV5647 手动采集图像（非触发） | 20 | scratch 10 + good 10；`trigger=false`；见 `scratch_good_v0.csv` |
+| K230 OV5647 **触发采集**图像 | 0 | 等待 t35/t36/t37；本批全部手动采集 `trigger=false` |
+| K230 OV5647 手动采集图像（非触发），v1 去重后采用 | **68** | scratch 10、dent 10、crack 10、stain 8、good 30；见 `k230_80_v1.csv` |
+| 同批原始交付文件 | 80 | 8 目录 × 10；排除 12 张（10 张 `stain_good` 错拷 + 2 张 stain 重复帧），见 `excluded_v1.csv` |
 | 公开金属缺陷数据集 | 0 | 未下载、未核验许可；任务当前限定 K230 图像 |
 | 合成/截图/其他板卡图片 | 0 | 禁止入库 |
 
-20 张手动采集图只用于工具链与标注试点（`DRAFT — NOT FOR TRAINING`），
-**不计入**“触发采集”数量。盘点证据见
-`docs/algorithm/reports/2026-11-27_T07_dataset_BLOCKED.md` 和
-`docs/algorithm/reports/2026-11-30_T07_dataset_v0.md`。
+68 张只用于工具链、标注试点与划分计划（`DRAFT — NOT FOR TRAINING`），
+**不计入**“触发采集”数量。stain 只有 8 张唯一图（缺口 2 张），不复制补齐；
+`stain_good/` 不使用。盘点证据见
+`docs/algorithm/reports/2026-11-27_T07_dataset_BLOCKED.md`、
+`docs/algorithm/reports/2026-11-30_T07_dataset_v0.md` 和
+`docs/algorithm/reports/2026-11-30_T07_dataset_v1_intake.md`。
 本表只记录“已入库来源”，不把计划中的数量写成已有。
 
 ## 2. 文件
@@ -24,13 +27,22 @@
 | 文件 | 用途 |
 |---|---|
 | `sources.md` | 外部/内部来源登记（URL、许可、下载日期、原始 SHA-256） |
-| `scratch_good_v0.csv` | 当前 20 张 K230 手动采集图清单（含逐文件 SHA-256、split_group、标注状态） |
+| `k230_80_v1.csv` | 当前 68 张去重后的 K230 手动采集清单（含 `split`、`label_status`、逐文件 SHA-256、`split_group`、问题备注） |
+| `excluded_v1.csv` | 本批 12 张排除记录（错拷/重复帧、SHA-256、重复对象） |
+| `../annotation_queue.csv` | 68 条标注队列（顺序、`unlabelled`/`uncertain`、`priority`、图片路径） |
+| `../labelimg/classes.txt` | LabelImg 四类顺序（不含 `good`） |
+| `scratch_good_v0.csv` | 历史 v0 的 20 张清单（保留，不再作为当前数据卡依据） |
 | `capture_manifest.csv` | K230 触发采集批次清单（由采集端/人工汇总；当前尚无） |
 | `uncertain.csv` | 标注不确定项与裁决记录（`file,class,issue,status,note`） |
 | `split_manifest.json` | `split_manifest.py` 生成（在 `dataset/splits/`）：种子、比例、分组数、各 split 计数、warnings |
 | `build.json` | `split_dataset.py` 生成：冻结/校验/trigger 门禁结果 |
 
 `split_manifest.json`、`build.json` 与 `dataset/stats.json` 均由脚本生成，不手工编辑。
+
+> v1 的限制：本批没有试样/工位 ID，`split_group` 只能按单张图设置（每个组一张图），
+> 因此只能保证 **逐字节重复（SHA-256）不跨 split**，不能保证同一试样的不同角度/
+> 不同缺陷图不跨 split。该限制已写入数据卡与 T07 v1 报告，冻结前必须补 sample ID
+> 或改按批次整组。
 
 ## 3. `sources.md` 模板
 
@@ -52,7 +64,7 @@
 
 ```text
 file,class,width,height,sha256,source,captured_at,batch,scene,split_group,
-trigger,trigger_id,license,annotator,reviewed,source_path,notes
+trigger,trigger_id,license,annotator,reviewed,source_path,notes,split,label_status
 ```
 
 - `file`：相对 `dataset/raw/k230_ov5647/<batch>/images/` 的路径；
@@ -64,7 +76,10 @@ trigger,trigger_id,license,annotator,reviewed,source_path,notes
 - `source`：`k230_ov5647_canmv`（或公开数据 id）；`license/url` 对 K230 可空，
   对公开数据必填；
 - `annotator/reviewed`：标注人与复核状态（`pending/pass/fail`）；
-- `source_path`：原图在 K230 侧的相对路径，便于回溯。
+- `source_path`：原图在 K230 侧的相对路径，便于回溯；
+- `split`：由 `split_manifest.py` 写入，`train|val|test`；
+- `label_status`：`unlabelled`（无人工框）或 `uncertain`（待裁决）；不得用空框/
+  整图框冒充已标注；只有人工复核后才允许改成 `negative`/`reviewed`。
 
 ## 5. 构建门禁
 

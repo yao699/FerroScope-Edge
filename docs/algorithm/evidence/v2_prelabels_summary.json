@@ -1,0 +1,10 @@
+{
+  "images": 180,
+  "images_with_boxes": {
+    "scratch": 29,
+    "dent": 20,
+    "stain": 28
+  },
+  "total_boxes": 93,
+  "note": "prelabels for human review; scratch/dent=v8, stain=v6, good empty"
+}

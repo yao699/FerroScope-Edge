@@ -1,0 +1,38 @@
+K230 GPIO52 photoelectric trigger test
+Date: 2026-12-04
+Board: K230 CanMV (COM16)
+Sensor: E3F-DS30C4 NPN NO, 3-wire, via optocoupler module
+Wiring:
+  module VCC -> K230 JP1-3 (3.3V)
+  module GND -> K230 JP1-2 (GND)
+  module VOUT -> 1k -> K230 JP1-29 (GPIO52), 10k pull-up to 3.3V
+
+Static levels:
+  no object: GPIO52 = 1
+  object present: GPIO52 = 0
+
+20-cycle test (block 0.5 s / release 0.5 s):
+  T 1
+  T 2
+  T 3
+  T 4
+  T 5
+  T 6
+  T 7
+  T 8
+  T 9
+  T 10
+  T 11
+  T 12
+  T 13
+  T 14
+  T 15
+  T 16
+  T 17
+  T 18
+  T 19
+  T 20
+  DONE 20
+
+Result: 20/20 triggers counted, no missed/duplicate edge in this run.
+Note: this verifies GPIO52 edge counting only. It does not yet verify image capture, inference, or upload for each trigger.

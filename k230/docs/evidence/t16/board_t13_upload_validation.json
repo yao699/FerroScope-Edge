@@ -1,0 +1,15 @@
+{
+  "frames_ok": 1,
+  "frames_invalid": 0,
+  "frames": [
+    {
+      "line": 9,
+      "ok": true,
+      "message_id": "k230-lp4-01:20250101_083735_450610:1",
+      "status": "no_detection",
+      "codes": [],
+      "bytes": 1182
+    }
+  ],
+  "invalid": []
+}

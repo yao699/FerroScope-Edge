@@ -1,0 +1,1 @@
+"""Minimal CanMV media stubs for offline simulation only (never deployed)."""
